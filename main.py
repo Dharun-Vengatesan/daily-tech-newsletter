@@ -12,6 +12,7 @@ from typing import Any
 from src.curator import curate_newsletter
 from src.fetcher import fetch_all_items
 from src.mailer import send_newsletter
+from src.portal_exporter import build_portal_snapshot, write_portal_files
 from src.renderer import render_newsletter
 from src.validator import load_sent_urls, save_sent_urls, validate_items
 
@@ -227,6 +228,11 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         help="Write rendered HTML preview to PATH.",
     )
     parser.add_argument(
+        "--export-portal",
+        action="store_true",
+        help="Export portal_snapshot.json and archive.json for the subscriber-only website.",
+    )
+    parser.add_argument(
         "--skip-http-check",
         action="store_true",
         help="Skip live HTTP 200 verification on candidate URLs for faster offline/dev runs.",
@@ -309,6 +315,22 @@ def run_pipeline(args: argparse.Namespace) -> int:
         output_path.parent.mkdir(parents=True, exist_ok=True)
         output_path.write_text(html_body, encoding="utf-8")
         logger.info("Wrote HTML preview to %s", output_path)
+
+    if getattr(args, "export_portal", False):
+        snapshot = build_portal_snapshot(
+            validated_email_items=validated_items,
+            newsletter_data=newsletter_data,
+            all_raw_items=raw_items if raw_items else validated_items,
+            check_http=not args.skip_http_check,
+        )
+        snap_path, arch_path = write_portal_files(snapshot)
+        logger.info(
+            "Exported portal data to %s and %s (hackathons=%d, news=%d)",
+            snap_path,
+            arch_path,
+            len(snapshot.get("hackathons") or []),
+            len(snapshot.get("news_feed") or []),
+        )
 
     subject = str(
         newsletter_data.get("subject_line")

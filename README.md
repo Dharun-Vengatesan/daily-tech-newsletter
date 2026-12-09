@@ -178,103 +178,42 @@ If no entry is active for the current date, the Sponsor Spotlight block is omitt
 
 ---
 
-## Deploying the Web Signup Page (`web/`) Securely
+## Deploying the Subscriber-Only India Hackathon & News Portal (`web/` + `worker/`)
 
-Because `web/index.html` is a static site, **never put `EMAIL_API_KEY` inside browser JavaScript**. Instead:
+The `web/` portal provides:
+- A **locked teaser gate** for unauthenticated visitors showing live India hackathon counts and city distribution (with all external links withheld).
+- **New-user newsletter signup + 6-digit email OTP verification** via Brevo (`POST /api/register` + `POST /api/verify-otp`), adding subscribers directly to your `AUDIENCE_ID` list and issuing an `HttpOnly` 30-day session cookie.
+- **Existing-subscriber sign-in** (`POST /api/login`) verified against Brevo Contacts API.
+- **Unlocked Subscriber Dashboard** displaying all active Indian hackathons (`Happening Now`, `Closing <48h`, `Upcoming`), city/source filters, today's curated news briefing, 30-day issue archive, Builder Perks, and a Sponsor/Featured Hackathon inquiry modal.
 
-1. Host the `web/` directory on **GitHub Pages** or **Cloudflare Pages** (zero cost).
-2. Deploy the lightweight **Cloudflare Worker** below to receive `POST /subscribe` requests and forward them to Brevo or Resend using Worker Secrets.
-3. Set `data-api-url="https://your-worker.your-subdomain.workers.dev/subscribe"` on `#signup-form` in `web/index.html` (or override `window.RADAR_CONFIG.apiUrl`).
+### Deploy to Cloudflare Workers (Free Tier, Zero Cost)
 
-### Cloudflare Worker Signup Proxy Snippet
+`worker/wrangler.toml` serves both the static `web/` frontend (via `[assets]`) and the `/api/*` endpoints from one origin:
 
-Create a Worker, add secrets `EMAIL_API_KEY` and `AUDIENCE_ID` (plus `ALLOWED_ORIGIN`, e.g. `https://yourusername.github.io`), and deploy:
+1. Generate `data/portal_snapshot.json` and `data/archive.json` locally (or let GitHub Actions update them daily via `--export-portal`):
+   ```bash
+   python main.py --dry-run --export-portal
+   ```
+2. Set your Worker secrets inside `worker/`:
+   ```bash
+   cd worker
+   npx wrangler secret put EMAIL_API_KEY
+   npx wrangler secret put AUDIENCE_ID
+   npx wrangler secret put SENDER_EMAIL
+   npx wrangler secret put OWNER_EMAIL
+   npx wrangler secret put AUTH_SECRET
+   ```
+3. Deploy live:
+   ```bash
+   npx wrangler deploy
+   ```
 
-```javascript
-export default {
-  async fetch(request, env) {
-    const allowedOrigin = env.ALLOWED_ORIGIN || "*";
-    const corsHeaders = {
-      "Access-Control-Allow-Origin": allowedOrigin,
-      "Access-Control-Allow-Methods": "POST, OPTIONS",
-      "Access-Control-Allow-Headers": "Content-Type, Accept",
-      "Content-Type": "application/json"
-    };
+### Monetization Slots (`data/sponsors.json`)
 
-    if (request.method === "OPTIONS") {
-      return new Response(null, { status: 204, headers: corsHeaders });
-    }
-
-    if (request.method !== "POST") {
-      return new Response(JSON.stringify({ error: "Method not allowed" }), {
-        status: 405,
-        headers: corsHeaders
-      });
-    }
-
-    let body;
-    try {
-      body = await request.json();
-    } catch {
-      return new Response(JSON.stringify({ error: "Invalid JSON body" }), {
-        status: 400,
-        headers: corsHeaders
-      });
-    }
-
-    const email = (body.email || "").trim().toLowerCase();
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
-      return new Response(JSON.stringify({ error: "Invalid email address" }), {
-        status: 400,
-        headers: corsHeaders
-      });
-    }
-
-    // Option A: Brevo Contacts API (default)
-    const provider = (env.EMAIL_PROVIDER || "brevo").toLowerCase();
-    let apiRes;
-
-    if (provider === "resend") {
-      apiRes = await fetch(
-        `https://api.resend.com/audiences/${env.AUDIENCE_ID}/contacts`,
-        {
-          method: "POST",
-          headers: {
-            Authorization: `Bearer ${env.EMAIL_API_KEY}`,
-            "Content-Type": "application/json"
-          },
-          body: JSON.stringify({ email, unsubscribed: false })
-        }
-      );
-    } else {
-      apiRes = await fetch("https://api.brevo.com/v3/contacts", {
-        method: "POST",
-        headers: {
-          "api-key": env.EMAIL_API_KEY,
-          "Content-Type": "application/json"
-        },
-        body: JSON.stringify({
-          email,
-          listIds: [Number(env.AUDIENCE_ID)],
-          updateEnabled: true
-        })
-      });
-    }
-
-    if (!apiRes.ok) {
-      return new Response(
-        JSON.stringify({ error: "Could not complete subscription. Please try again." }),
-        { status: 502, headers: corsHeaders }
-      );
-    }
-
-    return new Response(
-      JSON.stringify({ message: "Subscribed! See you at 8:00 AM IST." }),
-      { status: 200, headers: corsHeaders }
-    );
-  }
-};
-```
+You can monetize without changing code by editing `data/sponsors.json`:
+- **`sponsors`**: Paid newsletter + portal spotlight banner (`active: true`, date window).
+- **`featured_hackathons`**: Promoted India hackathons pinned at the top of the portal directory with a gold `Featured` badge.
+- **`partner_deals`**: Builder perks and transparent affiliate/referral cards (`Builder Perks & Sponsors` tab).
 
 ---
 

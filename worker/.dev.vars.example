@@ -1,0 +1,6 @@
+EMAIL_API_KEY=your_brevo_v3_api_key_here
+AUDIENCE_ID=2
+SENDER_EMAIL=you@example.com
+OWNER_EMAIL=you@example.com
+AUTH_SECRET=replace-with-random-32-byte-secret-string
+ALLOWED_ORIGIN=*

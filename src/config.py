@@ -13,6 +13,9 @@ DATA_DIR: Path = BASE_DIR / "data"
 TEMPLATES_DIR: Path = BASE_DIR / "templates"
 SENT_URLS_PATH: Path = DATA_DIR / "sent_urls.json"
 SPONSORS_PATH: Path = DATA_DIR / "sponsors.json"
+PORTAL_SNAPSHOT_PATH: Path = DATA_DIR / "portal_snapshot.json"
+PORTAL_ARCHIVE_PATH: Path = DATA_DIR / "archive.json"
+MAX_ARCHIVE_EDITIONS: int = 30
 
 # Load environment variables from project .env if present
 load_dotenv(dotenv_path=BASE_DIR / ".env")
@@ -89,6 +92,9 @@ class Config:
     TEMPLATES_DIR = TEMPLATES_DIR
     SENT_URLS_PATH = SENT_URLS_PATH
     SPONSORS_PATH = SPONSORS_PATH
+    PORTAL_SNAPSHOT_PATH = PORTAL_SNAPSHOT_PATH
+    PORTAL_ARCHIVE_PATH = PORTAL_ARCHIVE_PATH
+    MAX_ARCHIVE_EDITIONS = MAX_ARCHIVE_EDITIONS
 
     NEWS_MAX_AGE_HOURS = NEWS_MAX_AGE_HOURS
     MAX_TECH_STORIES = MAX_TECH_STORIES

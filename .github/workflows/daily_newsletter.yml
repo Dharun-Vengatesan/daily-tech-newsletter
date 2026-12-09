@@ -46,7 +46,7 @@ jobs:
           AUDIENCE_ID: ${{ secrets.AUDIENCE_ID }}
           UNSUBSCRIBE_URL: ${{ secrets.UNSUBSCRIBE_URL }}
         run: |
-          CMD_ARGS="--output-html preview.html"
+          CMD_ARGS="--output-html preview.html --export-portal"
           if [ "${{ inputs.dry_run }}" = "true" ]; then
             CMD_ARGS="$CMD_ARGS --dry-run"
           fi
@@ -61,15 +61,15 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
 
-      - name: Commit updated sent URLs cache
+      - name: Commit updated cache and portal data
         if: ${{ inputs.dry_run != true }}
         run: |
-          if [ -n "$(git status --porcelain data/sent_urls.json)" ]; then
+          if [ -n "$(git status --porcelain data/sent_urls.json data/portal_snapshot.json data/archive.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/sent_urls.json
-            git commit -m "chore: update sent_urls.json [skip ci]"
+            git add data/sent_urls.json data/portal_snapshot.json data/archive.json
+            git commit -m "chore: update sent_urls and portal data [skip ci]"
             git push
           else
-            echo "data/sent_urls.json unchanged; skipping commit."
+            echo "Portal data and cache unchanged; skipping commit."
           fi

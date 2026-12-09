@@ -3,372 +3,426 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Daily Tech, Science & Hackathon Radar — India-first <24h tech & science briefings with places, short previews, and verified hackathon links at 8:00 AM IST.">
-  <title>Daily Tech, Science &amp; Hackathon Radar — India Briefing at 8:00 AM IST</title>
+  <meta name="description" content="Radar India — Subscriber-only live directory of upcoming and active hackathons across India, plus daily 8:00 AM IST tech and science briefings.">
+  <title>Radar India — Subscriber-Only Hackathons &amp; Daily Tech Briefing</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="Daily Tech, Science & Hackathon Radar Home">
+      <a href="#top" class="brand" aria-label="Radar India Home">
         <span class="brand-mark" aria-hidden="true">&#9670;</span>
         <span class="brand-name">Radar India</span>
       </a>
       <nav class="header-nav" aria-label="Primary navigation">
-        <a href="#what-you-get">What You Get</a>
-        <a href="#sample-issue">Sample Issue</a>
-        <a href="#how-it-works">How It Works</a>
-        <a href="#subscribe" class="nav-cta">Subscribe Free</a>
+        <a href="#preview-teaser" id="nav-teaser-link">Live Radar</a>
+        <a href="#how-it-works">How Access Works</a>
+        <button type="button" class="btn-outline" id="open-sponsor-modal-btn">
+          Feature Hackathon / Sponsor
+        </button>
+        <span id="header-subscriber-chip" class="subscriber-chip hidden">
+          <span id="header-subscriber-email"></span>
+          <button type="button" id="logout-btn" class="link-btn">Sign Out</button>
+        </span>
+        <a href="#auth-gate" class="nav-cta" id="header-unlock-cta">Unlock Free</a>
       </nav>
     </div>
   </header>
 
   <main id="top">
-    <!-- Hero & Signup -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="pill-badge">
-            <span class="pulse-dot" aria-hidden="true"></span>
-            India Edition &middot; Delivered daily at 8:00 AM IST &middot; 100% Free
-          </div>
-          <h1>
-            India-first <span class="gradient-text">Tech, Science</span> &amp;
-            <span class="gradient-text">Hackathon</span> Radar.
-          </h1>
-          <p class="hero-subtitle">
-            Every morning at 8:00 AM IST, get crisp 1&ndash;2 sentence news previews with exact
-            places across India&rsquo;s tech &amp; research hubs, paired with verified follow links
-            and open hackathons.
-          </p>
-
-          <!--
-            Configure your serverless proxy endpoint below (e.g. a Cloudflare Worker
-            forwarding safely to Brevo or Resend) via `data-api-url` or window.RADAR_CONFIG.apiUrl.
-            Never place private API keys in frontend HTML/JS.
-          -->
-          <form
-            id="signup-form"
-            class="signup-card"
-            data-api-url="https://your-worker.your-subdomain.workers.dev/subscribe"
-            novalidate
-          >
-            <label for="email-input" class="sr-only">Email address</label>
-            <div class="input-group">
-              <input
-                id="email-input"
-                name="email"
-                type="email"
-                inputmode="email"
-                autocomplete="email"
-                placeholder="you@domain.com"
-                required
-                aria-describedby="form-feedback"
-              >
-              <button type="submit" id="submit-btn" class="btn-primary">
-                <span class="btn-label">Join Free</span>
-                <span class="btn-spinner" aria-hidden="true"></span>
-              </button>
+    <!-- Guest Gate View (Shown until Subscriber Session is Verified) -->
+    <div id="guest-view">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="pill-badge">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              Subscriber-Only Portal &middot; Updated Daily at 8:00 AM IST &middot; 100% Free
             </div>
-            <div class="form-meta">
-              <span>&#10003; India-first + Global highlights</span>
-              <span>&#10003; Places &amp; short previews</span>
-              <span>&#10003; Verified follow links</span>
-            </div>
-            <div
-              id="form-feedback"
-              class="form-feedback"
-              role="status"
-              aria-live="polite"
-            ></div>
-          </form>
-        </div>
+            <h1>
+              Every active <span class="gradient-text">India Hackathon</span> &amp; daily
+              <span class="gradient-text">Tech Radar</span> &mdash; for subscribers only.
+            </h1>
+            <p class="hero-subtitle">
+              Track happening-now &amp; upcoming hackathons across Bengaluru, Chennai, Hyderabad,
+              Mumbai, IIT campuses, and online India hubs &mdash; plus daily tech &amp; science briefings.
+              Register free to join the 8:00 AM IST newsletter and unlock the live portal.
+            </p>
 
-        <!-- Sample Issue Preview Card -->
-        <aside id="sample-issue" class="preview-wrapper" aria-label="Sample newsletter issue preview">
-          <div class="preview-card">
-            <div class="preview-chrome">
-              <div class="chrome-dots" aria-hidden="true">
-                <span></span><span></span><span></span>
+            <div class="kpi-strip" aria-label="Live India Radar summary">
+              <div class="kpi-box">
+                <span class="kpi-value" id="kpi-india-hacks">--</span>
+                <span class="kpi-label">India Hackathons</span>
               </div>
-              <span class="chrome-title">India Briefing &middot; 08:00 AM IST</span>
+              <div class="kpi-box">
+                <span class="kpi-value" id="kpi-happening-now">--</span>
+                <span class="kpi-label">Happening Now</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-value" id="kpi-closing-soon">--</span>
+                <span class="kpi-label">Closing &lt;48h</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-value" id="kpi-signals">--</span>
+                <span class="kpi-label">Daily Signals</span>
+              </div>
             </div>
 
-            <div class="preview-header">
-              <p class="preview-kicker">INDIA TECH, SCIENCE &amp; HACKATHON RADAR</p>
-              <h2>Bengaluru DeepTech, ISRO Propulsion &amp; Pan-India Buildathons</h2>
-              <p class="preview-intro">
-                Short previews with verified locations and direct follow links across India and global frontiers.
-              </p>
-            </div>
+            <!-- Unified Subscriber Gate Card -->
+            <div id="auth-gate" class="signup-card">
+              <div class="auth-tabs" role="tablist" aria-label="Subscriber access mode">
+                <button
+                  type="button"
+                  id="tab-register"
+                  class="auth-tab is-active"
+                  role="tab"
+                  aria-selected="true"
+                >
+                  New User: Register Free
+                </button>
+                <button
+                  type="button"
+                  id="tab-login"
+                  class="auth-tab"
+                  role="tab"
+                  aria-selected="false"
+                >
+                  Already Subscribed? Sign In
+                </button>
+              </div>
 
-            <div class="preview-sections">
-              <!-- Tech Section -->
-              <section class="preview-section">
-                <div class="section-tag tag-tech">01 &middot; TECH NEWS</div>
-                <article class="preview-item">
-                  <div class="item-meta">
-                    <span class="source-tag">INC42</span>
-                    <span class="place-badge">&#128205; Bengaluru</span>
-                  </div>
-                  <h3>Indian Thermal Storage Startup Raises $4.2M Seed for Grid-Scale Cooling</h3>
-                  <p>The Bengaluru-based clean-tech team is deploying modular phase-change units for industrial data centres across Karnataka.</p>
-                  <a href="#sample-issue" class="follow-link">Read full story &rarr;</a>
-                </article>
-              </section>
+              <form id="auth-request-form" novalidate>
+                <div id="register-extra-fields" class="auth-fields-row">
+                  <input
+                    id="name-input"
+                    name="name"
+                    type="text"
+                    class="field-input"
+                    placeholder="Your name (optional)"
+                    autocomplete="name"
+                  >
+                  <select id="city-input" name="city" class="field-select" aria-label="Preferred city hub">
+                    <option value="">Preferred India Hub (optional)</option>
+                    <option value="Bengaluru">Bengaluru</option>
+                    <option value="Chennai">Chennai</option>
+                    <option value="Hyderabad">Hyderabad</option>
+                    <option value="Mumbai">Mumbai</option>
+                    <option value="Delhi NCR">Delhi NCR</option>
+                    <option value="Pune">Pune</option>
+                    <option value="Pan-India / Online">Pan-India / Online</option>
+                  </select>
+                </div>
 
-              <!-- Science Section -->
-              <section class="preview-section">
-                <div class="section-tag tag-science">02 &middot; SCIENCE &amp; RESEARCH</div>
-                <article class="preview-item">
-                  <div class="item-meta">
-                    <span class="source-tag">THE HINDU SCIENCE</span>
-                    <span class="place-badge">&#128205; ISRO &middot; Sriharikota</span>
-                  </div>
-                  <h3>Cryogenic Upper-Stage Restart Trials Clear Flight Qualification Benchmarks</h3>
-                  <p>Propulsion engineers validated multi-burn orbital insertion profiles ahead of upcoming commercial rideshare missions.</p>
-                  <a href="#sample-issue" class="follow-link">Read full story &rarr;</a>
-                </article>
-              </section>
+                <label for="email-input" class="sr-only">Email address</label>
+                <div class="input-group">
+                  <input
+                    id="email-input"
+                    name="email"
+                    type="email"
+                    inputmode="email"
+                    autocomplete="email"
+                    placeholder="you@domain.com"
+                    required
+                    aria-describedby="form-feedback"
+                  >
+                  <button type="submit" id="submit-btn" class="btn-primary">
+                    <span class="btn-label" id="auth-submit-label">Join &amp; Send Code</span>
+                    <span class="btn-spinner" aria-hidden="true"></span>
+                  </button>
+                </div>
 
-              <!-- Hackathons Section -->
-              <section class="preview-section">
-                <div class="section-tag tag-hack">03 &middot; UPCOMING HACKATHONS</div>
-                <article class="preview-item">
-                  <div class="item-meta">
-                    <span class="source-tag">DEVFOLIO</span>
-                    <span class="place-badge">&#128205; IIT Madras &middot; Chennai</span>
-                  </div>
-                  <h3>Build for Bharat Agentic AI &amp; FinTech Sprint</h3>
-                  <div class="hack-badges">
-                    <span class="badge">&#9200; Deadline: Dec 22</span>
-                    <span class="badge">&#127942; &#8377;5,00,000 Pool</span>
-                  </div>
-                  <p>36-hour campus + hybrid hackathon building multilingual UPI and developer tooling.</p>
-                  <a href="#sample-issue" class="follow-link">View hackathon &rarr;</a>
-                </article>
-              </section>
+                <div class="form-meta">
+                  <span>&#128274; Subscriber-only links</span>
+                  <span>&#10003; 8:00 AM IST email digest</span>
+                  <span>&#10003; Unsubscribe anytime</span>
+                </div>
+              </form>
+
+              <!-- Step 2: 6-digit OTP verification -->
+              <form id="otp-verify-form" class="otp-panel hidden" novalidate>
+                <p class="otp-title">Enter 6-Digit Portal Verification Code</p>
+                <p class="otp-subtitle" id="otp-sent-hint">
+                  We sent a verification code to your email. Enter it below to unlock the portal.
+                </p>
+                <div class="input-group">
+                  <input
+                    id="otp-input"
+                    name="otp"
+                    type="text"
+                    inputmode="numeric"
+                    pattern="[0-9]{6}"
+                    maxlength="6"
+                    class="field-input otp-input"
+                    placeholder="000000"
+                    required
+                  >
+                  <button type="submit" id="verify-otp-btn" class="btn-primary">
+                    <span class="btn-label">Unlock Portal</span>
+                    <span class="btn-spinner" aria-hidden="true"></span>
+                  </button>
+                </div>
+                <div class="otp-actions">
+                  <button type="button" id="back-to-email-btn" class="link-btn">
+                    &larr; Use a different email
+                  </button>
+                  <button type="button" id="resend-otp-btn" class="link-btn">
+                    Resend code
+                  </button>
+                </div>
+              </form>
+
+              <div
+                id="form-feedback"
+                class="form-feedback"
+                role="status"
+                aria-live="polite"
+              ></div>
             </div>
           </div>
-        </aside>
-      </div>
-    </section>
 
-    <!-- Value Props -->
-    <section id="what-you-get" class="features-section">
+          <!-- Locked Live Preview Panel -->
+          <aside id="preview-teaser" class="preview-wrapper" aria-label="Locked live preview">
+            <div class="preview-card">
+              <div class="preview-chrome">
+                <div class="chrome-dots" aria-hidden="true">
+                  <span></span><span></span><span></span>
+                </div>
+                <span class="chrome-title" id="teaser-edition-label">India Live Teaser &middot; Locked View</span>
+              </div>
+
+              <div class="preview-header">
+                <p class="preview-kicker">SUBSCRIBER-ONLY INDIA DIRECTORY</p>
+                <h2>Upcoming &amp; Happening Hackathons Across India</h2>
+                <p class="preview-intro">
+                  Registration links, full briefings, and 30-day archives unlock immediately after free email verification.
+                </p>
+              </div>
+
+              <div class="preview-sections" id="teaser-preview-list">
+                <section class="preview-section teaser-locked-card">
+                  <div class="section-tag tag-hack">&#128274; INDIA HACKATHONS</div>
+                  <article class="preview-item">
+                    <div class="item-meta">
+                      <span class="source-tag">DEVFOLIO / UNSTOP</span>
+                      <span class="place-badge">&#128205; Bengaluru &middot; Pan-India</span>
+                    </div>
+                    <h3>Live India Hackathon Directory Loading&hellip;</h3>
+                    <p class="teaser-blur">Direct apply links, prize pool details, and deadlines stay hidden until you verify your subscriber email.</p>
+                    <span class="lock-pill">&#128274; Subscribe Free to Unlock Direct Apply Links</span>
+                  </article>
+                </section>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Value Props & Access Guide -->
+      <section id="how-it-works" class="features-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">SUBSCRIBER BENEFITS</p>
+            <h2>Built for Indian developers, campus teams, and researchers.</h2>
+            <p>One free newsletter subscription unlocks both your 8:00 AM IST email and the live member web portal.</p>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-card">
+              <div class="feature-icon icon-hack" aria-hidden="true">&#127942;</div>
+              <h3>All India Hackathons</h3>
+              <p>Aggregates active events from Devfolio, Unstop, Devpost, and MLH filtered by city, online mode, and closing urgency.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon icon-tech" aria-hidden="true">&#9889;</div>
+              <h3>Daily Tech &amp; Science Feed</h3>
+              <p>75% India ecosystem coverage paired with 25% high-signal global engineering and research breakthroughs.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon icon-science" aria-hidden="true">&#128274;</div>
+              <h3>Zero-Password OTP Access</h3>
+              <p>No extra password to remember. Register once for the newsletter or sign in anytime via a 6-digit code in your inbox.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon icon-shield" aria-hidden="true">&#128176;</div>
+              <h3>Builder Perks &amp; Hosting</h3>
+              <p>Access curated free cloud credits, student packs, and verified partner perks inside the member portal.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Authenticated Subscriber Portal View -->
+    <section id="portal-view" class="portal-section hidden">
       <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">WHAT YOU GET</p>
-          <h2>Built for Indian builders, researchers, and weekend shippers.</h2>
-          <p>Every story includes a place badge, a crisp 1&ndash;2 sentence preview, and a verified HTTP-200 follow link.</p>
+        <div class="portal-banner">
+          <div>
+            <p class="eyebrow">SUBSCRIBER PORTAL UNLOCKED</p>
+            <h1 id="portal-issue-title">India Hackathons &amp; Daily Briefing</h1>
+            <p id="portal-meta-line">Loading latest edition&hellip;</p>
+          </div>
+          <div class="header-actions">
+            <button type="button" id="refresh-portal-btn" class="btn-ghost">Refresh Feed</button>
+            <button type="button" id="portal-sponsor-btn" class="btn-secondary">Promote Hackathon / Sponsor</button>
+          </div>
         </div>
 
-        <div class="features-grid">
-          <article class="feature-card">
-            <div class="feature-icon icon-tech" aria-hidden="true">&#9889;</div>
-            <h3>India-First Tech Signal</h3>
-            <p>
-              Aggregated from Inc42, YourStory, Analytics India Mag, Livemint Tech, Indian Express,
-              and top global feeds for a 75/25 India-to-global blend.
-            </p>
-          </article>
+        <div class="portal-tabs" role="tablist" aria-label="Portal sections">
+          <button type="button" class="portal-tab is-active" data-panel="hackathons">
+            India Hackathons (<span id="count-tab-hacks">0</span>)
+          </button>
+          <button type="button" class="portal-tab" data-panel="news">
+            Daily Tech &amp; Science (<span id="count-tab-news">0</span>)
+          </button>
+          <button type="button" class="portal-tab" data-panel="archive">
+            Issue Archive (<span id="count-tab-archive">0</span>)
+          </button>
+          <button type="button" class="portal-tab" data-panel="perks">
+            Builder Perks &amp; Sponsors
+          </button>
+        </div>
 
-          <article class="feature-card">
-            <div class="feature-icon icon-science" aria-hidden="true">&#128205;</div>
-            <h3>Places on Every Story</h3>
-            <p>
-              Automatically tags cities and labs &mdash; from Bengaluru, Hyderabad, and IIT campuses
-              to ISRO Sriharikota, Pan-India, and Global hubs.
-            </p>
-          </article>
+        <!-- Panel 1: Hackathons Explorer -->
+        <div id="panel-hackathons" class="portal-panel">
+          <div class="filter-bar">
+            <button type="button" class="filter-chip is-active" data-scope="india">India Hubs &amp; Online-India</button>
+            <button type="button" class="filter-chip" data-scope="all">All (India + Global)</button>
+            <button type="button" class="filter-chip is-active" data-status="all">All Status</button>
+            <button type="button" class="filter-chip" data-status="happening_now">Happening Now</button>
+            <button type="button" class="filter-chip" data-status="closing_soon">Closing &lt;48h</button>
+            <button type="button" class="filter-chip" data-status="upcoming">Upcoming</button>
 
-          <article class="feature-card">
-            <div class="feature-icon icon-hack" aria-hidden="true">&#127942;</div>
-            <h3>Devfolio, Unstop &amp; Devpost</h3>
-            <p>
-              Active India and global hackathons with expired deadlines filtered out, showing venues,
-              deadlines, and INR/USD prize pools.
-            </p>
-          </article>
+            <div class="filter-controls-right">
+              <select id="city-filter" class="field-select" aria-label="Filter by city">
+                <option value="all">All Cities / Hubs</option>
+              </select>
+              <select id="source-filter" class="field-select" aria-label="Filter by source">
+                <option value="all">All Sources</option>
+                <option value="Devfolio">Devfolio</option>
+                <option value="Unstop">Unstop</option>
+                <option value="Devpost">Devpost</option>
+                <option value="MLH">MLH</option>
+              </select>
+              <input
+                id="search-hackathons"
+                type="search"
+                class="field-input"
+                placeholder="Search hackathons, AI, Web3..."
+                aria-label="Search hackathons"
+              >
+            </div>
+          </div>
 
-          <article class="feature-card">
-            <div class="feature-icon icon-shield" aria-hidden="true">&#128737;</div>
-            <h3>Short Previews &amp; Follow Links</h3>
-            <p>
-              Skim the whole issue in under 3 minutes &mdash; every card gives a concise preview
-              followed by a direct source link verified live before sending.
-            </p>
-          </article>
+          <div id="hackathons-grid" class="cards-grid"></div>
+        </div>
+
+        <!-- Panel 2: Daily Tech & Science Feed -->
+        <div id="panel-news" class="portal-panel hidden">
+          <div id="news-hero-container"></div>
+          <div id="news-bento-container" class="bento-grid"></div>
+          <div id="news-compact-container" class="compact-list"></div>
+        </div>
+
+        <!-- Panel 3: Rolling Archive -->
+        <div id="panel-archive" class="portal-panel hidden">
+          <div class="filter-bar">
+            <label for="archive-select" style="font-weight:700;color:var(--gold-bright);">Select Past Edition:</label>
+            <select id="archive-select" class="field-select" style="max-width:320px;"></select>
+          </div>
+          <div id="archive-content"></div>
+        </div>
+
+        <!-- Panel 4: Monetization / Perks & Sponsors -->
+        <div id="panel-perks" class="portal-panel hidden">
+          <div id="perks-sponsor-container"></div>
+          <div id="perks-deals-grid" class="cards-grid" style="margin-top:18px;"></div>
         </div>
       </div>
     </section>
 
-    <!-- How It Works -->
-    <section id="how-it-works" class="pipeline-section">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">OPEN &amp; ZERO-COST ARCHITECTURE</p>
-          <h2>Automated end-to-end on free developer infrastructure.</h2>
-        </div>
-
-        <div class="steps-grid">
-          <div class="step-card">
-            <span class="step-num">01</span>
-            <h3>Fetch &amp; Tag Places</h3>
-            <p>GitHub Actions runs at 02:30 UTC (8:00 AM IST), pulls India + global RSS, Devfolio, Unstop &amp; Devpost feeds, and verifies live HTTP-200 links.</p>
-          </div>
-          <div class="step-card">
-            <span class="step-num">02</span>
-            <h3>Curate Short Previews</h3>
-            <p>Gemini 2.5 Flash (with Groq &amp; deterministic fallbacks) crafts concise 1&ndash;2 sentence previews and preserves exact source URLs.</p>
-          </div>
-          <div class="step-card">
-            <span class="step-num">03</span>
-            <h3>Deliver in Green &amp; Gold</h3>
-            <p>Renders the Loki emerald-and-gold HTML email and dispatches via Brevo or Resend straight to subscribers at 8:00 AM IST.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Bottom CTA -->
-    <section id="subscribe" class="cta-banner">
+    <!-- Bottom Monetization Banner -->
+    <section class="cta-banner">
       <div class="container cta-inner">
         <div>
-          <h2>Start your morning with the India Radar.</h2>
-          <p>One focused issue at 8:00 AM IST. No noise, no dead links, unsubscribe anytime.</p>
+          <h2>Organizing an India hackathon or hiring student builders?</h2>
+          <p>Pin your hackathon at the top of the subscriber portal &amp; reach developers every morning at 8:00 AM IST.</p>
         </div>
-        <a href="#top" class="btn-secondary" id="scroll-to-signup">Subscribe Free &uarr;</a>
+        <button type="button" class="btn-secondary" id="banner-sponsor-btn">Sponsor or Feature Event &rarr;</button>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer" id="unsubscribe">
+  <!-- Sponsor / Featured Hackathon Modal -->
+  <div id="sponsor-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="sponsor-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow" style="margin-bottom:4px;">MONETIZATION &amp; PARTNERSHIPS</p>
+          <h2 id="sponsor-modal-title">Feature Your Hackathon or Brand</h2>
+        </div>
+        <button type="button" id="close-sponsor-modal-btn" class="btn-ghost" aria-label="Close modal">Close</button>
+      </div>
+
+      <div class="rate-cards">
+        <div class="rate-card">
+          <strong>Featured Hackathon Pin</strong>
+          <span>Top pinned card on subscriber portal + Featured badge</span>
+        </div>
+        <div class="rate-card">
+          <strong>Daily Radar Spotlight</strong>
+          <span>Dedicated sponsor card in 8:00 AM IST email + website</span>
+        </div>
+        <div class="rate-card">
+          <strong>Builder Perk / Partner</strong>
+          <span>Permanent deal card inside our Builder Perks tab</span>
+        </div>
+      </div>
+
+      <form id="sponsor-inquiry-form" class="form-stack" novalidate>
+        <div class="auth-fields-row">
+          <input id="sp-name" type="text" class="field-input" placeholder="Your name *" required>
+          <input id="sp-email" type="email" class="field-input" placeholder="Work or organizer email *" required>
+        </div>
+        <div class="auth-fields-row">
+          <input id="sp-org" type="text" class="field-input" placeholder="College / Startup / Organization">
+          <select id="sp-package" class="field-select">
+            <option value="Featured Hackathon Pin">Featured Hackathon Pin</option>
+            <option value="Daily Radar Spotlight">Daily Radar Spotlight</option>
+            <option value="Weekly Combo (Email + Portal)">Weekly Combo (Email + Portal)</option>
+            <option value="Builder Perk / Affiliate Partner">Builder Perk / Affiliate Partner</option>
+          </select>
+        </div>
+        <input id="sp-url" type="url" class="field-input" placeholder="Event or product URL (https://...)">
+        <textarea id="sp-message" rows="3" class="field-textarea" placeholder="Share event dates, city, prize pool, or campaign goals *" required></textarea>
+        <button type="submit" id="sp-submit-btn" class="btn-primary">
+          <span class="btn-label">Send Sponsorship Inquiry</span>
+          <span class="btn-spinner" aria-hidden="true"></span>
+        </button>
+        <div id="sp-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
     <div class="container footer-inner">
       <p>
-        <strong>Daily Tech, Science &amp; Hackathon Radar</strong> &middot; India Edition automated briefing.
+        <strong>Radar India</strong> &middot; Subscriber-Only India Hackathons &amp; Daily 8:00 AM IST Briefing.
       </p>
       <p class="footer-note">
-        Unsubscribe links are included in every issue footer. No credentials are stored in this static page.
+        Unsubscribe links are included in every issue footer. Access verified securely via Brevo subscriber status.
       </p>
     </div>
   </footer>
 
   <script>
     /**
-     * Optional override for deployment environments.
-     * Set `apiUrl` to your deployed Cloudflare Worker / serverless signup proxy URL.
+     * When hosted via Cloudflare Workers / Pages (`wrangler`), apiBaseUrl stays empty (same-origin).
+     * When hosted separately on GitHub Pages, set `apiBaseUrl` to your deployed `https://...workers.dev` URL.
      */
     window.RADAR_CONFIG = window.RADAR_CONFIG || {
-      apiUrl: ""
+      apiBaseUrl: ""
     };
-
-    (function () {
-      const form = document.getElementById("signup-form");
-      const emailInput = document.getElementById("email-input");
-      const submitBtn = document.getElementById("submit-btn");
-      const feedback = document.getElementById("form-feedback");
-      const scrollCta = document.getElementById("scroll-to-signup");
-
-      const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-
-      function setFeedback(type, message) {
-        feedback.className = "form-feedback " + (type ? "is-" + type : "");
-        feedback.textContent = message;
-      }
-
-      function setLoading(isLoading) {
-        submitBtn.disabled = isLoading;
-        submitBtn.classList.toggle("is-loading", isLoading);
-        emailInput.disabled = isLoading;
-      }
-
-      function getApiUrl() {
-        const configured = (window.RADAR_CONFIG && window.RADAR_CONFIG.apiUrl) || "";
-        const attrUrl = form.getAttribute("data-api-url") || "";
-        return (configured || attrUrl).trim();
-      }
-
-      function isPlaceholderUrl(url) {
-        return !url || url.includes("your-worker.your-subdomain.workers.dev");
-      }
-
-      if (scrollCta) {
-        scrollCta.addEventListener("click", function (event) {
-          event.preventDefault();
-          emailInput.scrollIntoView({ behavior: "smooth", block: "center" });
-          setTimeout(function () { emailInput.focus(); }, 300);
-        });
-      }
-
-      emailInput.addEventListener("input", function () {
-        if (feedback.classList.contains("is-error")) {
-          setFeedback("", "");
-        }
-      });
-
-      form.addEventListener("submit", async function (event) {
-        event.preventDefault();
-        const email = emailInput.value.trim();
-
-        if (!email || !EMAIL_REGEX.test(email)) {
-          setFeedback("error", "Please enter a valid email address (e.g., aarav@example.com).");
-          emailInput.focus();
-          return;
-        }
-
-        const apiUrl = getApiUrl();
-        if (isPlaceholderUrl(apiUrl)) {
-          setFeedback(
-            "error",
-            "Signup endpoint is not configured yet. Deploy the Cloudflare Worker proxy from README.md and update data-api-url."
-          );
-          return;
-        }
-
-        setLoading(true);
-        setFeedback("", "");
-
-        try {
-          const response = await fetch(apiUrl, {
-            method: "POST",
-            headers: {
-              "Content-Type": "application/json",
-              "Accept": "application/json"
-            },
-            body: JSON.stringify({ email: email })
-          });
-
-          let payload = {};
-          try {
-            payload = await response.json();
-          } catch (_) {
-            payload = {};
-          }
-
-          if (!response.ok) {
-            const errorMsg =
-              payload.error ||
-              payload.message ||
-              "Subscription failed (" + response.status + "). Please try again.";
-            throw new Error(errorMsg);
-          }
-
-          form.reset();
-          setFeedback(
-            "success",
-            payload.message || "You're on the list! Watch your inbox at 8:00 AM IST."
-          );
-        } catch (err) {
-          setFeedback(
-            "error",
-            err && err.message ? err.message : "Network error. Please try again in a moment."
-          );
-        } finally {
-          setLoading(false);
-        }
-      });
-    })();
   </script>
+  <script src="app.js"></script>
 </body>
 </html>

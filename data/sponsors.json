@@ -24,5 +24,62 @@
       "cta_url": "https://example.com/acme-devtools",
       "badge": "Sponsored"
     }
+  ],
+  "featured_hackathons": [
+    {
+      "id": "sample-featured-hackathon",
+      "active": false,
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "title": "India AI Builders Summit Hack 2026",
+      "location": "Bengaluru, India",
+      "place": "Bengaluru",
+      "prize": "₹10,00,000 Pool",
+      "deadline": "2026-12-31",
+      "summary": "Flagship promoted hackathon pinned at the top of the portal directory and daily email.",
+      "cta_url": "https://example.com/featured-hack",
+      "badge": "Featured"
+    }
+  ],
+  "partner_deals": [
+    {
+      "id": "github-student-pack",
+      "active": true,
+      "start_date": "2025-01-01",
+      "end_date": "2030-12-31",
+      "name": "GitHub Student & Builder Pack",
+      "tagline": "Free domains, cloud credits, and IDE tools for Indian students",
+      "description": "Verify student status to unlock free developer credits across cloud hosts, domain registrars, and CI pipelines for weekend hackathons.",
+      "perk_value": "Free Credits",
+      "cta_text": "Explore Perks",
+      "cta_url": "https://education.github.com/pack",
+      "badge": "Builder Resource"
+    },
+    {
+      "id": "gemini-ai-studio",
+      "active": true,
+      "start_date": "2025-01-01",
+      "end_date": "2030-12-31",
+      "name": "Google AI Studio Free Tier",
+      "tagline": "Prototype Gemini 2.5 Flash agents at zero upfront cost",
+      "description": "Generous free-tier API quota ideal for rapid Devfolio and Unstop hackathon demos and structured JSON workflows.",
+      "perk_value": "Free API Tier",
+      "cta_text": "Open AI Studio",
+      "cta_url": "https://aistudio.google.com/",
+      "badge": "Builder Resource"
+    },
+    {
+      "id": "example-affiliate-slot",
+      "active": false,
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "name": "Replace With Your Partner Referral",
+      "tagline": "Earn commission on every verified developer signup",
+      "description": "Set active=true and add your partner referral URL for cloud hosting, domains, or coding interview prep.",
+      "perk_value": "Partner Offer",
+      "cta_text": "Claim Offer",
+      "cta_url": "https://example.com/partner",
+      "badge": "Partner Link"
+    }
   ]
 }

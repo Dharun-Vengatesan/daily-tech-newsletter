@@ -307,6 +307,8 @@ def _build_item(
     published_at: str = "",
     summary: str = "",
     deadline: str | None = None,
+    starts_at: str | None = None,
+    ends_at: str | None = None,
     prize: str | None = None,
     location: str | None = None,
     place: str | None = None,
@@ -325,7 +327,7 @@ def _build_item(
         )
     )
     resolved_region = region or ("global" if resolved_place in {"Global", "Online"} else "india")
-    return {
+    item: dict[str, Any] = {
         "title": title.strip(),
         "url": url.strip(),
         "source": source.strip(),
@@ -339,6 +341,11 @@ def _build_item(
         "region": resolved_region,
         "score": int(score),
     }
+    if isinstance(starts_at, str) and starts_at.strip():
+        item["starts_at"] = starts_at.strip()
+    if isinstance(ends_at, str) and ends_at.strip():
+        item["ends_at"] = ends_at.strip()
+    return item
 
 
 def _http_headers() -> dict[str, str]:
@@ -543,6 +550,8 @@ def _fetch_devpost_hackathons(session: requests.Session) -> list[dict[str, Any]]
                     published_at="",
                     summary=summary,
                     deadline=_extract_devpost_deadline(entry),
+                    starts_at=str(entry.get("start_date") or "").strip() or None,
+                    ends_at=str(entry.get("end_date") or "").strip() or None,
                     prize=prize,
                     location=location,
                     score=score,
@@ -596,6 +605,8 @@ def _parse_mlh_json_ld(block: str, base_url: str) -> list[dict[str, Any]]:
                 summary=_strip_html(rec.get("description"), max_len=300)
                 or "Official Major League Hacking season event.",
                 deadline=str(deadline) if deadline else None,
+                starts_at=str(rec.get("startDate")) if rec.get("startDate") else None,
+                ends_at=str(rec.get("endDate")) if rec.get("endDate") else None,
                 prize=None,
                 location=location or "See event page",
                 score=80,
@@ -664,7 +675,7 @@ def _fetch_devfolio_hackathons(session: requests.Session) -> list[dict[str, Any]
     try:
         resp = session.get(
             api_url,
-            params={"filter": "all", "page": 1, "limit": 15},
+            params={"filter": "all", "page": 1, "limit": 25},
             timeout=config.HTTP_TIMEOUT_SECONDS,
         )
         resp.raise_for_status()
@@ -723,6 +734,8 @@ def _fetch_devfolio_hackathons(session: requests.Session) -> list[dict[str, Any]
                     published_at="",
                     summary=summary,
                     deadline=deadline,
+                    starts_at=str(entry.get("starts_at") or "").strip() or None,
+                    ends_at=str(entry.get("ends_at") or "").strip() or None,
                     prize=None,
                     location=location,
                     region="india",
@@ -748,7 +761,7 @@ def _fetch_unstop_hackathons(session: requests.Session) -> list[dict[str, Any]]:
             params={
                 "opportunity": "hackathons",
                 "page": 1,
-                "per_page": 15,
+                "per_page": 25,
                 "oppstatus": "open",
             },
             timeout=config.HTTP_TIMEOUT_SECONDS,
@@ -814,6 +827,8 @@ def _fetch_unstop_hackathons(session: requests.Session) -> list[dict[str, Any]]:
                     published_at="",
                     summary=summary,
                     deadline=str(deadline) if deadline else None,
+                    starts_at=str(entry.get("start_date") or "").strip() or None,
+                    ends_at=str(entry.get("end_date") or "").strip() or None,
                     prize=prize,
                     location=loc_str,
                     region="india",

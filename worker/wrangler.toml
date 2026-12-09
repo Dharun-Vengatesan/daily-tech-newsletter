@@ -1,0 +1,28 @@
+name = "india-radar-portal"
+main = "src/index.js"
+compatibility_date = "2026-06-01"
+
+[assets]
+directory = "../web"
+binding = "ASSETS"
+
+[vars]
+SENDER_NAME = "Daily Tech, Science & Hackathon Radar"
+# Configure public raw URL or upload snapshot to KV (recommended for private repos)
+PORTAL_SNAPSHOT_URL = "https://raw.githubusercontent.com/Dharun-Vengatesan/daily-tech-newsletter/main/data/portal_snapshot.json"
+PORTAL_ARCHIVE_URL = "https://raw.githubusercontent.com/Dharun-Vengatesan/daily-tech-newsletter/main/data/archive.json"
+
+# Optional KV namespace for storing portal JSON completely privately:
+# [[kv_namespaces]]
+# binding = "PORTAL_KV"
+# id = "YOUR_KV_NAMESPACE_ID"
+
+# Required Cloudflare Worker Secrets (set via `npx wrangler secret put <NAME>`):
+# - EMAIL_API_KEY   (Brevo v3 API key)
+# - AUDIENCE_ID     (Brevo numeric list ID, e.g. 2)
+# - SENDER_EMAIL    (Verified Brevo sender email)
+# - AUTH_SECRET     (Random 32+ char secret for HMAC cookies & OTP signing)
+# - OWNER_EMAIL     (Your email to receive sponsor / featured-hackathon inquiries)
+# Optional:
+# - ALLOWED_ORIGIN  (If hosting web/ separately on GitHub Pages)
+# - GITHUB_TOKEN    (If using a private GitHub repo for portal JSON)

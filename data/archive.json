@@ -1,0 +1,80 @@
+{
+  "updated_at": "2026-12-09T06:38:32Z",
+  "editions": [
+    {
+      "edition_date": "2026-12-09",
+      "generated_at": "2026-12-09T06:38:32Z",
+      "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition)",
+      "intro_note": "Welcome to today's edition of the Daily Tech, Science & Hackathon Radar. We bring you a curated blend of major Indian startup movements, global AI policy shifts, and upcoming developer challenges to keep you ahead of the curve.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "Exclusive | US-based Cow Group eyes SpiceJet stake with €3 billion turnaround plan",
+          "summary": "A US-based investor group has prepared an expression of interest to acquire a major stake in SpiceJet through a Luxembourg sub-fund. The comprehensive turnaround strategy outlines a substantial capital infusion to revitalize operations.",
+          "why_it_matters": "This potential multi-billion-euro investment could completely restructure India's aviation competitive landscape and stabilize regional carrier finances.",
+          "metric_badge": "₹38.87 Cr Plan",
+          "region_tag": "Pan-India",
+          "source_name": "YourStory",
+          "url": "https://yourstory.com/2026/12/exclusive-us-based-cow-group-eyes-spicejet-stake-3-billion-turnaround-plan"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "$31M",
+            "stat_label": "Scrap Metal Funding",
+            "headline": "Circulate Capital to invest in Sree Sumangala Metals",
+            "one_line_hook": "Chennai-based Sree Sumangala secured capital to scale scrap metal processing and collection networks across India.",
+            "region_tag": "Chennai",
+            "source_name": "YourStory",
+            "url": "https://yourstory.com/2026/12/circulate-capital-to-invest-usd-31m-in-sree-sumangala-metals"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "+9.9%",
+            "stat_label": "Stock Price Jump",
+            "headline": "Swiggy shares climb amid Instamart city exit strategy",
+            "one_line_hook": "Shares of the foodtech major rallied to an intraday high following announcements of strategic operational streamlining.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/swiggy-jumps-nearly-10-amid-instamarts-plans-to-exit-10-cities/"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "Microsoft’s Brad Smith urges mandatory safety testing for advanced AI",
+            "one_line_hook": "Tech executives are calling for robust government oversight to prevent dangerous frontier models from launching prematurely.",
+            "region_tag": "Pan-India",
+            "source_name": "Indian Express Tech",
+            "url": "https://indianexpress.com/article/technology/artificial-intelligence/microsoft-brad-smith-urges-mandatory-safety-testing-advanced-ai-10997853/"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Anthropic restricts Claude from developing methods to break cryptography",
+            "one_line_hook": "Major AI labs are tightening model guardrails following new research identifying mathematical vulnerabilities in cryptographic frameworks.",
+            "region_tag": "Pan-India",
+            "source_name": "Analytics India Mag",
+            "url": "https://analyticsindiamag.com/ai-news/anthropic-restricts-claude-from-developing-methods-to-break-cryptography"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Apple Outage Hits App Store, Music, TV In India And Other Countries",
+            "one_line_hook": "A sudden platform disruption impacted digital services and storefronts for users across multiple global regions.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/apple-outage-hits-app-store-music-tv-in-india-and-other-countries/"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Scientists modify tobacco plant to create essential chemotherapy drugs",
+            "one_line_hook": "Researchers are using bioengineered plants to synthesize complex cancer medications previously limited by scarce natural yields.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Science",
+            "url": "https://www.thehindu.com/sci-tech/science/scientists-modify-tobacco-plant-to-make-chemo-drug/article71783347.ece"
+          }
+        ]
+      },
+      "total_signals": 18
+    }
+  ]
+}
