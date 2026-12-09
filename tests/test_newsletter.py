@@ -389,6 +389,63 @@ class TestFetcher:
         assert alpha["url"] == "https://mlh.io/events/hack-alpha"
         assert alpha["location"] == "Boston, MA"
 
+    def test_extract_place_and_india_hackathons_devfolio_unstop(
+        self, monkeypatch: pytest.MonkeyPatch
+    ) -> None:
+        assert fetcher.extract_place("Bengaluru startup raises seed round", source="Inc42") == "Bengaluru"
+        assert fetcher.extract_place("ISRO tests cryogenic engine", source="The Hindu Science") == "ISRO · Sriharikota"
+        assert fetcher.extract_place("IIT Madras launches AI lab", source="Livemint Tech") == "IIT Madras · Chennai"
+        assert fetcher.extract_place("New UPI security standard", source="TechCrunch") == "Pan-India"
+        assert fetcher.extract_place("Linux kernel memory update", source="Ars Technica", region="global") == "Global"
+
+        devfolio_payload = {
+            "result": [
+                {
+                    "name": "Bengaluru AI Buildathon",
+                    "slug": "blr-ai-build",
+                    "city": "Bengaluru",
+                    "state": "Karnataka",
+                    "country": "India",
+                    "is_online": False,
+                    "ends_at": "2099-12-18T18:30:00.000Z",
+                    "hackathon_setting": {"reg_ends_at": "2099-12-10T18:30:00.000Z"},
+                    "themes": [{"name": "AI/ML"}],
+                }
+            ]
+        }
+        unstop_payload = {
+            "data": {
+                "data": [
+                    {
+                        "title": "Smart India FinTech Hack",
+                        "public_url": "hackathons/smart-india-fintech-123",
+                        "end_date": "2099-12-31T12:01:00+05:30",
+                        "region": "online",
+                        "organisation": {"name": "IIT Bombay"},
+                        "prizes": [{"others": "INR 2,00,000 Pool"}],
+                        "locations": [{"city": "Mumbai", "state": "Maharashtra", "country": "India"}],
+                        "registerCount": 500,
+                    }
+                ]
+            }
+        }
+
+        def fake_session_get(self: object, url: str, **kwargs: object) -> MagicMock:
+            if config.DEVFOLIO_HACKATHONS_URL in url:
+                return _make_response(status_code=200, json_data=devfolio_payload)
+            if config.UNSTOP_HACKATHONS_URL in url:
+                return _make_response(status_code=200, json_data=unstop_payload)
+            return _make_response(status_code=404, text="Not Found")
+
+        monkeypatch.setattr(fetcher.requests.Session, "get", fake_session_get)
+        items = fetcher.fetch_hackathons()
+        by_source = {it["source"]: it for it in items}
+        assert by_source["Devfolio"]["url"] == "https://blr-ai-build.devfolio.co/"
+        assert by_source["Devfolio"]["place"] == "Bengaluru"
+        assert by_source["Unstop"]["url"] == "https://unstop.com/hackathons/smart-india-fintech-123"
+        assert by_source["Unstop"]["place"] == "IIT Bombay · Mumbai"
+        assert by_source["Unstop"]["prize"] == "INR 2,00,000 Pool"
+
     def test_fetch_hackathons_graceful_on_network_failure(
         self, monkeypatch: pytest.MonkeyPatch
     ) -> None:
@@ -488,12 +545,48 @@ class TestCurator:
         assert len(result["tech_stories"]) == 1
         assert len(result["science_stories"]) == 1
         assert len(result["hackathons"]) == 1
+        assert "place" in result["tech_stories"][0]
+        assert "why_it_matters" not in result["tech_stories"][0]
         assert result["sponsor"]["name"] == "Daily Tech Radar Community"
         assert set(result["included_urls"]) == {
             "https://tech.example.com/1",
             "https://sci.example.com/1",
             "https://devpost.com/hack1",
         }
+
+    def test_curate_india_first_blend_and_short_preview(self) -> None:
+        items = [
+            {
+                "title": f"India Story {i}",
+                "url": f"https://inc42.com/india-{i}",
+                "source": "Inc42",
+                "category": "tech",
+                "place": "Bengaluru",
+                "region": "india",
+                "summary": "First sentence here. Second sentence here. Third long sentence that should be trimmed out for brevity in the newsletter preview.",
+                "score": 80 - i,
+            }
+            for i in range(4)
+        ] + [
+            {
+                "title": f"Global Story {i}",
+                "url": f"https://techcrunch.com/global-{i}",
+                "source": "TechCrunch",
+                "category": "tech",
+                "place": "Global",
+                "region": "global",
+                "summary": "Global breakthrough.",
+                "score": 95 - i,
+            }
+            for i in range(4)
+        ]
+
+        result = curator.curate_newsletter(items, use_llm=False)
+        selected = result["tech_stories"]
+        assert len(selected) == config.MAX_TECH_STORIES
+        india_count = sum(1 for s in selected if s["place"] != "Global")
+        assert india_count >= 3
+        assert "Third long sentence" not in selected[0]["summary"]
 
     def test_curate_gemini_and_url_anti_hallucination_guard(
         self, monkeypatch: pytest.MonkeyPatch
@@ -613,7 +706,7 @@ class TestCurator:
         # All LLM URLs hallucinated -> _sanitize_llm_output returns None -> deterministic fallback
         result = curator.curate_newsletter(items, use_llm=True)
         assert result["tech_stories"][0]["url"] == "https://example.com/real"
-        assert result["subject_line"].startswith("Daily Radar:")
+        assert result["subject_line"].startswith("India Tech & Science Radar:")
 
 
 # ---------------------------------------------------------------------------
@@ -634,8 +727,8 @@ class TestRenderer:
                     "title": "<img src=x onerror=alert(1)>Kernel Patch",
                     "url": "https://kernel.example.com/patch",
                     "source": "Ars Technica",
+                    "place": "Bengaluru",
                     "summary": "Faster I/O.",
-                    "why_it_matters": "Lower tail latency.",
                 }
             ],
             "science_stories": [],
@@ -677,14 +770,19 @@ class TestRenderer:
 
         # Empty science section omitted; tech, hackathon, sponsor, unsubscribe included
         assert "Tech News" in html_body
-        assert "Science Breakthroughs" not in html_body
+        assert "Bengaluru" in html_body
+        assert "Read full story" in html_body
+        assert "Why it matters" not in html_body
+        assert "#04120c" in html_body and "#d4af37" in html_body
+        assert "Science &amp; Research" not in html_body
         assert "Upcoming Hackathons" in html_body
         assert "Acme Tools" in html_body
         assert "https://radar.example.com/unsub" in html_body
 
         # Plain-text checks
         assert "TECH NEWS" in text_body
-        assert "SCIENCE BREAKTHROUGHS" not in text_body
+        assert "Bengaluru" in text_body
+        assert "SCIENCE & RESEARCH" not in text_body
         assert "UPCOMING HACKATHONS" in text_body
         assert "ACME TOOLS" in text_body.upper()
         assert "Unsubscribe: https://radar.example.com/unsub" in text_body

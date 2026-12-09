@@ -73,6 +73,37 @@ def load_active_sponsor(path: str | Path = config.SPONSORS_PATH) -> dict[str, st
     return eligible[today.toordinal() % len(eligible)]
 
 
+def _shorten_preview(text: str, max_chars: int = 210) -> str:
+    """Trim a story summary to a crisp 1-2 sentence preview."""
+    cleaned = re.sub(r"\s+", " ", (text or "")).strip()
+    if not cleaned:
+        return ""
+    # Take at most the first 2 sentences if concise
+    sentences = re.split(r"(?<=[.!?])\s+", cleaned)
+    if len(sentences) >= 2:
+        two = f"{sentences[0]} {sentences[1]}".strip()
+        if len(two) <= max_chars:
+            return two
+    if len(cleaned) <= max_chars:
+        return cleaned
+    cut = cleaned[: max_chars - 1].rsplit(" ", 1)[0].rstrip(".,;:")
+    return f"{cut}..." if cut else f"{cleaned[: max_chars - 3]}..."
+
+
+def _format_deadline(raw: Any) -> str | None:
+    """Format ISO timestamps cleanly into human-readable dates like 'Dec 31, 2026'."""
+    if not isinstance(raw, str) or not raw.strip():
+        return None
+    text = raw.strip()
+    if re.match(r"^\d{4}-\d{2}-\d{2}", text):
+        try:
+            dt = datetime.fromisoformat(text.replace("Z", "+00:00"))
+            return dt.strftime("%b %d, %Y")
+        except ValueError:
+            pass
+    return text
+
+
 def _build_llm_prompt(items: list[dict[str, Any]], edition_date_label: str) -> str:
     """Build a compact prompt listing validated candidate items for curation."""
     tech = [it for it in items if it.get("category") == "tech"][:25]
@@ -92,6 +123,8 @@ def _build_llm_prompt(items: list[dict[str, Any]], edition_date_label: str) -> s
                     "title": it["title"],
                     "url": it["url"],
                     "source": it["source"],
+                    "place": it.get("place") or "Global",
+                    "region": it.get("region") or "global",
                     "summary": it["summary"],
                     "score": it["score"],
                 }
@@ -102,6 +135,8 @@ def _build_llm_prompt(items: list[dict[str, Any]], edition_date_label: str) -> s
                     "title": it["title"],
                     "url": it["url"],
                     "source": it["source"],
+                    "place": it.get("place") or "Global",
+                    "region": it.get("region") or "global",
                     "summary": it["summary"],
                     "score": it["score"],
                 }
@@ -113,7 +148,7 @@ def _build_llm_prompt(items: list[dict[str, Any]], edition_date_label: str) -> s
                     "url": it["url"],
                     "source": it["source"],
                     "deadline": it.get("deadline"),
-                    "location": it.get("location"),
+                    "location": it.get("location") or it.get("place"),
                     "prize": it.get("prize"),
                     "summary": it["summary"],
                 }
@@ -123,17 +158,21 @@ def _build_llm_prompt(items: list[dict[str, Any]], edition_date_label: str) -> s
     }
 
     return (
-        "You are the editor of 'Daily Tech, Science & Hackathon Radar'.\n"
+        "You are the editor of 'Daily Tech, Science & Hackathon Radar (India Edition)'.\n"
         "Select the most impactful, non-redundant items strictly from the provided candidates.\n"
+        "GEOGRAPHY RULE: Prioritize an India-first blend (~70-80% Indian tech, startups, AI, ISRO/Indian science, "
+        "and India hackathons, complemented by 1-2 top global breakthroughs when impactful).\n"
+        "PREVIEW RULE: Write each `summary` as a tight 1-2 sentence preview (max ~200 chars) so readers can skim and click the follow link.\n"
+        "PLACE RULE: Set `place` on every story to a concise location badge (e.g., 'Bengaluru', 'ISRO · Sriharikota', 'IIT Madras · Chennai', 'Pan-India', or 'Global').\n"
         "CRITICAL RULE: Copy each selected item's `url` verbatim from the candidate list. "
         "NEVER invent, shorten, or alter any URL.\n\n"
         "Return a single JSON object with keys:\n"
         "- issue_title (string)\n"
         "- subject_line (string, concise and engaging, max 70 chars)\n"
         "- preview_text (string, max 120 chars)\n"
-        "- intro_note (string, 2-3 crisp editorial sentences summarizing today's highlights)\n"
-        "- tech_stories: array of {title, url, source, summary, why_it_matters} (up to limits.tech_stories)\n"
-        "- science_stories: array of {title, url, source, summary, why_it_matters} (up to limits.science_stories)\n"
+        "- intro_note (string, 2 crisp editorial sentences summarizing today's India + global highlights)\n"
+        "- tech_stories: array of {title, url, source, place, summary} (up to limits.tech_stories)\n"
+        "- science_stories: array of {title, url, source, place, summary} (up to limits.science_stories)\n"
         "- hackathons: array of {title, url, source, deadline, location, prize, summary} (up to limits.hackathons)\n\n"
         f"INPUT DATA:\n{json.dumps(payload, ensure_ascii=False)}"
     )
@@ -147,10 +186,10 @@ def _gemini_response_schema() -> dict[str, Any]:
             "title": {"type": "STRING"},
             "url": {"type": "STRING"},
             "source": {"type": "STRING"},
+            "place": {"type": "STRING"},
             "summary": {"type": "STRING"},
-            "why_it_matters": {"type": "STRING"},
         },
-        "required": ["title", "url", "source", "summary", "why_it_matters"],
+        "required": ["title", "url", "source", "place", "summary"],
     }
     hackathon_schema = {
         "type": "OBJECT",
@@ -316,11 +355,12 @@ def _sanitize_llm_output(
                     "title": str(entry.get("title") or src_item["title"]).strip(),
                     "url": canonical_url,
                     "source": src_item["source"],
-                    "summary": str(entry.get("summary") or src_item["summary"] or "").strip(),
-                    "why_it_matters": str(
-                        entry.get("why_it_matters")
-                        or f"Highlighted from {src_item['source']} for today's builder radar."
+                    "place": str(
+                        entry.get("place") or src_item.get("place") or "Global"
                     ).strip(),
+                    "summary": _shorten_preview(
+                        str(entry.get("summary") or src_item["summary"] or "").strip()
+                    ),
                 }
             )
         return cleaned
@@ -344,10 +384,18 @@ def _sanitize_llm_output(
                     "title": str(entry.get("title") or src_item["title"]).strip(),
                     "url": canonical_url,
                     "source": src_item["source"],
-                    "deadline": entry.get("deadline") or src_item.get("deadline"),
-                    "location": entry.get("location") or src_item.get("location"),
+                    "deadline": _format_deadline(entry.get("deadline") or src_item.get("deadline")),
+                    "location": str(
+                        entry.get("location")
+                        or src_item.get("location")
+                        or src_item.get("place")
+                        or "Pan-India"
+                    ).strip(),
                     "prize": entry.get("prize") or src_item.get("prize"),
-                    "summary": str(entry.get("summary") or src_item["summary"] or "").strip(),
+                    "summary": _shorten_preview(
+                        str(entry.get("summary") or src_item["summary"] or "").strip(),
+                        max_chars=180,
+                    ),
                 }
             )
         return cleaned
@@ -393,6 +441,41 @@ def _sanitize_llm_output(
     }
 
 
+def _is_india_item(item: dict[str, Any]) -> bool:
+    region = str(item.get("region") or "").strip().lower()
+    place = str(item.get("place") or "").strip().lower()
+    if region == "india":
+        return True
+    if region == "global":
+        return False
+    return bool(place and place not in {"global", "online"})
+
+
+def _select_india_blend(
+    candidates: list[dict[str, Any]],
+    limit: int,
+    india_ratio: float = 0.75,
+) -> list[dict[str, Any]]:
+    """Select up to `limit` items aiming for ~75% India items and ~25% global highlights."""
+    if limit <= 0 or not candidates:
+        return []
+    india_pool = [it for it in candidates if _is_india_item(it)]
+    global_pool = [it for it in candidates if not _is_india_item(it)]
+
+    if not india_pool or not global_pool:
+        return candidates[:limit]
+
+    india_target = min(len(india_pool), max(1, round(limit * india_ratio)))
+    selected = india_pool[:india_target]
+    remaining = limit - len(selected)
+    if remaining > 0:
+        selected.extend(global_pool[:remaining])
+    remaining = limit - len(selected)
+    if remaining > 0:
+        selected.extend(india_pool[india_target : india_target + remaining])
+    return selected
+
+
 def _deterministic_curate(
     items: list[dict[str, Any]],
     edition_date: str,
@@ -406,23 +489,26 @@ def _deterministic_curate(
         reverse=True,
     )
 
-    tech_items = [it for it in sorted_items if it.get("category") == "tech"][
-        : config.MAX_TECH_STORIES
-    ]
-    science_items = [it for it in sorted_items if it.get("category") == "science"][
-        : config.MAX_SCIENCE_STORIES
-    ]
-    hackathon_items = [it for it in sorted_items if it.get("category") == "hackathon"][
-        : config.MAX_HACKATHONS
-    ]
+    tech_items = _select_india_blend(
+        [it for it in sorted_items if it.get("category") == "tech"],
+        config.MAX_TECH_STORIES,
+    )
+    science_items = _select_india_blend(
+        [it for it in sorted_items if it.get("category") == "science"],
+        config.MAX_SCIENCE_STORIES,
+    )
+    hackathon_items = _select_india_blend(
+        [it for it in sorted_items if it.get("category") == "hackathon"],
+        config.MAX_HACKATHONS,
+    )
 
     tech_stories = [
         {
             "title": it["title"],
             "url": it["url"],
             "source": it["source"],
-            "summary": it.get("summary") or f"Reported by {it['source']}.",
-            "why_it_matters": f"Top-ranked tech signal from {it['source']}.",
+            "place": str(it.get("place") or "Global"),
+            "summary": _shorten_preview(it.get("summary") or f"Reported by {it['source']}."),
         }
         for it in tech_items
     ]
@@ -431,8 +517,8 @@ def _deterministic_curate(
             "title": it["title"],
             "url": it["url"],
             "source": it["source"],
-            "summary": it.get("summary") or f"Published by {it['source']}.",
-            "why_it_matters": f"Notable research update from {it['source']}.",
+            "place": str(it.get("place") or "Global"),
+            "summary": _shorten_preview(it.get("summary") or f"Published by {it['source']}."),
         }
         for it in science_items
     ]
@@ -441,10 +527,13 @@ def _deterministic_curate(
             "title": it["title"],
             "url": it["url"],
             "source": it["source"],
-            "deadline": it.get("deadline"),
-            "location": it.get("location"),
+            "deadline": _format_deadline(it.get("deadline")),
+            "location": str(it.get("location") or it.get("place") or "Pan-India"),
             "prize": it.get("prize"),
-            "summary": it.get("summary") or f"Open hackathon via {it['source']}.",
+            "summary": _shorten_preview(
+                it.get("summary") or f"Open hackathon via {it['source']}.",
+                max_chars=180,
+            ),
         }
         for it in hackathon_items
     ]
@@ -455,7 +544,7 @@ def _deterministic_curate(
         else (science_stories[0]["title"] if science_stories else "Today's Radar")
     )
     subject_lead = lead_title[:48].rstrip()
-    subject_line = f"Daily Radar: {subject_lead}"
+    subject_line = f"India Tech & Science Radar: {subject_lead}"
     if len(lead_title) > 48:
         subject_line += "..."
 
@@ -467,15 +556,15 @@ def _deterministic_curate(
 
     return {
         "edition_date": edition_date,
-        "issue_title": f"Daily Tech, Science & Hackathon Radar — {edition_label}",
+        "issue_title": f"India Tech, Science & Hackathon Radar — {edition_label}",
         "subject_line": subject_line,
         "preview_text": (
             f"{len(tech_stories)} tech stories, {len(science_stories)} science updates, "
-            f"and {len(hackathons)} open hackathons."
+            f"and {len(hackathons)} open hackathons across India & global hubs."
         ),
         "intro_note": (
-            f"Good morning! Today's radar brings together {len(tech_stories)} key tech developments, "
-            f"{len(science_stories)} fresh science findings, and {len(hackathons)} active hackathons worth checking out."
+            f"Good morning! Today's India-first briefing highlights {len(tech_stories)} tech developments, "
+            f"{len(science_stories)} science findings, and {len(hackathons)} active hackathons with verified links and places."
         ),
         "tech_stories": tech_stories,
         "science_stories": science_stories,

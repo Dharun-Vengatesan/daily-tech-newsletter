@@ -57,6 +57,7 @@ def _normalize_stories(stories: Any) -> list[dict[str, str]]:
                 "title": title,
                 "url": url,
                 "source": str(item.get("source") or "").strip(),
+                "place": str(item.get("place") or "").strip(),
                 "summary": str(item.get("summary") or "").strip(),
                 "why_it_matters": str(item.get("why_it_matters") or "").strip(),
             }
@@ -156,14 +157,13 @@ def _render_plain_text(ctx: dict[str, Any]) -> str:
         lines.append(heading.upper())
         lines.append("-" * len(heading))
         for idx, story in enumerate(stories, start=1):
-            source_tag = f" [{story['source']}]" if story["source"] else ""
-            lines.append(f"{idx}. {story['title']}{source_tag}")
+            meta_parts = [p for p in (story["source"], story["place"]) if p]
+            meta_tag = f" [{' · '.join(meta_parts)}]" if meta_parts else ""
+            lines.append(f"{idx}. {story['title']}{meta_tag}")
             if story["summary"]:
                 lines.append(f"   {story['summary']}")
-            if story["why_it_matters"]:
-                lines.append(f"   Why it matters: {story['why_it_matters']}")
             if story["url"]:
-                lines.append(f"   Link: {story['url']}")
+                lines.append(f"   Read full story: {story['url']}")
             lines.append("")
 
     append_story_section("Tech News", ctx["tech_stories"])

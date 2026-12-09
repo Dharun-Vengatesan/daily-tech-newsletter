@@ -32,24 +32,29 @@ USER_AGENT: str = (
     "DailyTechNewsletterBot/1.0 (+https://github.com/daily-tech-newsletter)"
 )
 
-# RSS Feeds
+# RSS Feeds (India-first blend ~70-80% + global breakthroughs)
 TECH_RSS_FEEDS: list[dict[str, str]] = [
-    {"name": "TechCrunch", "url": "https://techcrunch.com/feed/"},
-    {"name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index"},
-    {"name": "The Verge", "url": "https://www.theverge.com/rss/index.xml"},
-    {"name": "MIT Technology Review", "url": "https://www.technologyreview.com/feed/"},
+    {"name": "Inc42", "url": "https://inc42.com/feed/", "region": "india"},
+    {"name": "YourStory", "url": "https://yourstory.com/feed", "region": "india"},
+    {"name": "Analytics India Mag", "url": "https://analyticsindiamag.com/feed/", "region": "india"},
+    {"name": "Livemint Tech", "url": "https://www.livemint.com/rss/technology", "region": "india"},
+    {"name": "Indian Express Tech", "url": "https://indianexpress.com/section/technology/feed/", "region": "india"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/feed/", "region": "global"},
+    {"name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index", "region": "global"},
 ]
 
 SCIENCE_RSS_FEEDS: list[dict[str, str]] = [
-    {"name": "ScienceDaily", "url": "https://www.sciencedaily.com/rss/all.xml"},
-    {"name": "Phys.org", "url": "https://phys.org/rss-feed/"},
-    {"name": "Quanta Magazine", "url": "https://api.quantamagazine.org/feed/"},
-    {"name": "Nature News", "url": "https://www.nature.com/nature.rss"},
+    {"name": "The Hindu Science", "url": "https://www.thehindu.com/sci-tech/science/feeder/default.rss", "region": "india"},
+    {"name": "The Hindu Sci-Tech", "url": "https://www.thehindu.com/sci-tech/feeder/default.rss", "region": "india"},
+    {"name": "ScienceDaily", "url": "https://www.sciencedaily.com/rss/all.xml", "region": "global"},
+    {"name": "Phys.org", "url": "https://phys.org/rss-feed/", "region": "global"},
 ]
 
 # API Endpoints
 HN_TOP_STORIES_URL: str = "https://hacker-news.firebaseio.com/v0/topstories.json"
 HN_ITEM_URL: str = "https://hacker-news.firebaseio.com/v0/item/{id}.json"
+DEVFOLIO_HACKATHONS_URL: str = "https://api.devfolio.co/api/hackathons"
+UNSTOP_HACKATHONS_URL: str = "https://unstop.com/api/public/opportunity/search-result"
 DEVPOST_HACKATHONS_URL: str = "https://devpost.com/api/hackathons"
 MLH_EVENTS_URL: str = "https://mlh.io/seasons/2026/events"
 MLH_SEASONS_URL_TEMPLATE: str = "https://mlh.io/seasons/{year}/events"
@@ -98,6 +103,8 @@ class Config:
     SCIENCE_RSS_FEEDS = SCIENCE_RSS_FEEDS
     HN_TOP_STORIES_URL = HN_TOP_STORIES_URL
     HN_ITEM_URL = HN_ITEM_URL
+    DEVFOLIO_HACKATHONS_URL = DEVFOLIO_HACKATHONS_URL
+    UNSTOP_HACKATHONS_URL = UNSTOP_HACKATHONS_URL
     DEVPOST_HACKATHONS_URL = DEVPOST_HACKATHONS_URL
     MLH_EVENTS_URL = MLH_EVENTS_URL
     MLH_SEASONS_URL_TEMPLATE = MLH_SEASONS_URL_TEMPLATE

@@ -219,6 +219,85 @@ def _parse_feed_datetime(entry: Any) -> str:
     return ""
 
 
+_PLACE_PATTERNS: tuple[tuple[str, str], ...] = (
+    (r"\b(?:isro|sriharikota|satish dhawan space centre)\b", "ISRO · Sriharikota"),
+    (r"\b(?:iisc|indian institute of science)\b", "IISc · Bengaluru"),
+    (r"\b(?:iit madras|iitm)\b", "IIT Madras · Chennai"),
+    (r"\b(?:iit bombay|iitb)\b", "IIT Bombay · Mumbai"),
+    (r"\b(?:iit delhi|iitd)\b", "IIT Delhi · New Delhi"),
+    (r"\b(?:iit kanpur|iitk)\b", "IIT Kanpur"),
+    (r"\b(?:iit kharagpur|iitkgp)\b", "IIT Kharagpur"),
+    (r"\b(?:iit hyderabad|iith)\b", "IIT Hyderabad"),
+    (r"\b(?:iit roorkee|iitr)\b", "IIT Roorkee"),
+    (r"\b(?:drdo)\b", "DRDO · New Delhi"),
+    (r"\b(?:bengaluru|bangalore)\b", "Bengaluru"),
+    (r"\b(?:hyderabad)\b", "Hyderabad"),
+    (r"\b(?:mumbai|bombay)\b", "Mumbai"),
+    (r"\b(?:new delhi|delhi ncr|delhi)\b", "New Delhi"),
+    (r"\b(?:gurugram|gurgaon)\b", "Gurugram"),
+    (r"\b(?:noida)\b", "Noida"),
+    (r"\b(?:pune)\b", "Pune"),
+    (r"\b(?:chennai|madras)\b", "Chennai"),
+    (r"\b(?:kolkata|calcutta)\b", "Kolkata"),
+    (r"\b(?:ahmedabad)\b", "Ahmedabad"),
+    (r"\b(?:kochi|cochin)\b", "Kochi"),
+    (r"\b(?:thiruvananthapuram|trivandrum|vssc)\b", "Thiruvananthapuram"),
+    (r"\b(?:jaipur)\b", "Jaipur"),
+    (r"\b(?:chandigarh)\b", "Chandigarh"),
+    (r"\b(?:indore)\b", "Indore"),
+    (r"\b(?:bhubaneswar)\b", "Bhubaneswar"),
+    (r"\b(?:guwahati)\b", "Guwahati"),
+    (r"\b(?:meghalaya)\b", "Meghalaya"),
+    (r"\b(?:karnataka)\b", "Karnataka"),
+    (r"\b(?:maharashtra)\b", "Maharashtra"),
+    (r"\b(?:tamil nadu)\b", "Tamil Nadu"),
+    (r"\b(?:telangana)\b", "Telangana"),
+    (r"\b(?:kerala)\b", "Kerala"),
+    (r"\b(?:gujarat)\b", "Gujarat"),
+    (r"\b(?:uttar pradesh)\b", "Uttar Pradesh"),
+    (r"\b(?:rajasthan)\b", "Rajasthan"),
+)
+
+_INDIA_KEYWORDS_RE = re.compile(
+    r"\b(?:india|indian|upi|rbi|npci|sebi|bhashini|ondc|digilocker|aadhaar|rupee|inr|crore|lakh|niti aayog|meity|csir)\b",
+    re.IGNORECASE,
+)
+
+
+def extract_place(
+    text: str,
+    source: str = "",
+    explicit_location: str | None = None,
+    region: str = "",
+) -> str:
+    """Detect the primary Indian city/hub, Pan-India, or Global place label."""
+    combined = f"{explicit_location or ''} {text}".strip()
+    for pattern, label in _PLACE_PATTERNS:
+        if re.search(pattern, combined, flags=re.IGNORECASE):
+            return label
+
+    if explicit_location and explicit_location.strip():
+        loc = explicit_location.strip()
+        if loc.lower() in {"online", "remote", "virtual"}:
+            return "Online · India" if region == "india" else "Online"
+        return loc
+
+    if region == "india" or _INDIA_KEYWORDS_RE.search(combined) or source in {
+        "Inc42",
+        "YourStory",
+        "Analytics India Mag",
+        "Livemint Tech",
+        "Indian Express Tech",
+        "The Hindu Science",
+        "The Hindu Sci-Tech",
+        "Devfolio",
+        "Unstop",
+    }:
+        return "Pan-India"
+
+    return "Global"
+
+
 def _build_item(
     *,
     title: str,
@@ -230,9 +309,22 @@ def _build_item(
     deadline: str | None = None,
     prize: str | None = None,
     location: str | None = None,
+    place: str | None = None,
+    region: str = "",
     score: int = 0,
 ) -> dict[str, Any]:
     """Create a normalized pipeline item dictionary."""
+    resolved_place = (
+        place.strip()
+        if isinstance(place, str) and place.strip()
+        else extract_place(
+            f"{title} {summary}",
+            source=source,
+            explicit_location=location,
+            region=region,
+        )
+    )
+    resolved_region = region or ("global" if resolved_place in {"Global", "Online"} else "india")
     return {
         "title": title.strip(),
         "url": url.strip(),
@@ -243,6 +335,8 @@ def _build_item(
         "deadline": deadline.strip() if isinstance(deadline, str) and deadline.strip() else None,
         "prize": prize.strip() if isinstance(prize, str) and prize.strip() else None,
         "location": location.strip() if isinstance(location, str) and location.strip() else None,
+        "place": resolved_place,
+        "region": resolved_region,
         "score": int(score),
     }
 
@@ -286,6 +380,12 @@ def fetch_rss_feeds(
                     content_list = entry.get("content")
                     if isinstance(content_list, list) and content_list:
                         raw_summary = content_list[0].get("value", "")
+                clean_summary = _strip_html(raw_summary, max_len=400)
+                region = feed_cfg.get("region", "")
+                place = extract_place(f"{title} {clean_summary}", source=name, region=region)
+                base_score = max(10, 60 - idx)
+                if region == "india" or place != "Global":
+                    base_score += 45
                 feed_items.append(
                     _build_item(
                         title=title,
@@ -293,8 +393,10 @@ def fetch_rss_feeds(
                         source=name,
                         category=category,
                         published_at=_parse_feed_datetime(entry),
-                        summary=_strip_html(raw_summary, max_len=400),
-                        score=max(10, 60 - idx),
+                        summary=clean_summary,
+                        place=place,
+                        region=region or ("india" if place != "Global" else "global"),
+                        score=base_score,
                     )
                 )
             return feed_items
@@ -555,14 +657,184 @@ def _fetch_mlh_hackathons(session: requests.Session) -> list[dict[str, Any]]:
     return items[:25]
 
 
+def _fetch_devfolio_hackathons(session: requests.Session) -> list[dict[str, Any]]:
+    """Fetch upcoming hackathons from the Devfolio API (India-heavy developer platform)."""
+    results: list[dict[str, Any]] = []
+    api_url = getattr(config, "DEVFOLIO_HACKATHONS_URL", "https://api.devfolio.co/api/hackathons")
+    try:
+        resp = session.get(
+            api_url,
+            params={"filter": "all", "page": 1, "limit": 15},
+            timeout=config.HTTP_TIMEOUT_SECONDS,
+        )
+        resp.raise_for_status()
+        payload = resp.json()
+        hackathons = payload.get("result", []) if isinstance(payload, dict) else []
+        for idx, entry in enumerate(hackathons):
+            if not isinstance(entry, dict):
+                continue
+            title = _strip_html(entry.get("name"), max_len=200)
+            slug = (entry.get("slug") or "").strip()
+            setting = entry.get("hackathon_setting") or {}
+            site = setting.get("site") if isinstance(setting, dict) else None
+            url = (
+                f"https://{slug}.devfolio.co/"
+                if slug
+                else (str(site).strip() if isinstance(site, str) and site.strip() else "")
+            )
+            if not title or not url:
+                continue
+
+            loc_parts = [
+                p.strip()
+                for p in (entry.get("city"), entry.get("state"), entry.get("country"))
+                if isinstance(p, str) and p.strip()
+            ]
+            if loc_parts:
+                location = ", ".join(loc_parts)
+            elif isinstance(entry.get("location"), str) and entry["location"].strip():
+                location = entry["location"].strip()
+            elif entry.get("is_online"):
+                location = "Online · India"
+            else:
+                location = "Pan-India"
+
+            deadline = None
+            if isinstance(setting, dict) and setting.get("reg_ends_at"):
+                deadline = str(setting["reg_ends_at"])
+            elif entry.get("ends_at"):
+                deadline = str(entry["ends_at"])
+
+            themes = entry.get("themes") or []
+            theme_names = [
+                t.get("name", "") for t in themes if isinstance(t, dict) and t.get("name")
+            ]
+            summary = (
+                f"Themes: {', '.join(theme_names[:4])}."
+                if theme_names
+                else "Open developer hackathon hosted on Devfolio."
+            )
+            results.append(
+                _build_item(
+                    title=title,
+                    url=url,
+                    source="Devfolio",
+                    category="hackathon",
+                    published_at="",
+                    summary=summary,
+                    deadline=deadline,
+                    prize=None,
+                    location=location,
+                    region="india",
+                    score=120 - idx,
+                )
+            )
+    except Exception as exc:
+        logger.warning("Failed fetching Devfolio hackathons: %s", exc)
+    return results
+
+
+def _fetch_unstop_hackathons(session: requests.Session) -> list[dict[str, Any]]:
+    """Fetch open hackathons from Unstop (India student & startup hackathons)."""
+    results: list[dict[str, Any]] = []
+    api_url = getattr(
+        config,
+        "UNSTOP_HACKATHONS_URL",
+        "https://unstop.com/api/public/opportunity/search-result",
+    )
+    try:
+        resp = session.get(
+            api_url,
+            params={
+                "opportunity": "hackathons",
+                "page": 1,
+                "per_page": 15,
+                "oppstatus": "open",
+            },
+            timeout=config.HTTP_TIMEOUT_SECONDS,
+        )
+        resp.raise_for_status()
+        payload = resp.json()
+        data_obj = payload.get("data", {}) if isinstance(payload, dict) else {}
+        hackathons = data_obj.get("data", []) if isinstance(data_obj, dict) else []
+        for idx, entry in enumerate(hackathons):
+            if not isinstance(entry, dict):
+                continue
+            title = _strip_html(entry.get("title"), max_len=200)
+            public_url = (entry.get("public_url") or "").strip().lstrip("/")
+            url = f"https://unstop.com/{public_url}" if public_url else ""
+            if not title or not url:
+                continue
+
+            locs = entry.get("locations") or []
+            loc_str = ""
+            if isinstance(locs, list) and locs:
+                first_loc = locs[0]
+                if isinstance(first_loc, dict):
+                    loc_parts = [
+                        first_loc.get("city"),
+                        first_loc.get("state"),
+                        first_loc.get("country"),
+                    ]
+                    loc_str = ", ".join(
+                        p.strip() for p in loc_parts if isinstance(p, str) and p.strip()
+                    )
+                elif isinstance(first_loc, str):
+                    loc_str = first_loc.strip()
+            if not loc_str:
+                region_val = str(entry.get("region") or "").strip().lower()
+                loc_str = "Online · India" if region_val == "online" else "Pan-India"
+
+            prize = None
+            prizes = entry.get("prizes") or []
+            if isinstance(prizes, list) and prizes and isinstance(prizes[0], dict):
+                first_p = prizes[0]
+                if first_p.get("others"):
+                    prize = _strip_html(str(first_p["others"]), max_len=65)
+                elif first_p.get("cash"):
+                    curr = first_p.get("currencyCode") or "INR"
+                    prize = f"{curr} {first_p['cash']}"
+
+            org = entry.get("organisation") or {}
+            org_name = org.get("name", "").strip() if isinstance(org, dict) else ""
+            summary = (
+                f"Organized by {org_name} on Unstop."
+                if org_name
+                else "Open hackathon listed on Unstop."
+            )
+            deadline = entry.get("end_date") or entry.get("start_date")
+            reg_count = entry.get("registerCount")
+            score = 110 + min(int(reg_count or 0) // 50, 40) - idx
+            results.append(
+                _build_item(
+                    title=title,
+                    url=url,
+                    source="Unstop",
+                    category="hackathon",
+                    published_at="",
+                    summary=summary,
+                    deadline=str(deadline) if deadline else None,
+                    prize=prize,
+                    location=loc_str,
+                    region="india",
+                    score=score,
+                )
+            )
+    except Exception as exc:
+        logger.warning("Failed fetching Unstop hackathons: %s", exc)
+    return results
+
+
 def fetch_hackathons() -> list[dict[str, Any]]:
-    """Fetch upcoming hackathons from Devpost and MLH."""
+    """Fetch upcoming hackathons from Devfolio, Unstop, Devpost, and MLH."""
     session = requests.Session()
     session.headers.update(_http_headers())
     try:
+        devfolio_items = _fetch_devfolio_hackathons(session)
+        unstop_items = _fetch_unstop_hackathons(session)
         devpost_items = _fetch_devpost_hackathons(session)
         mlh_items = _fetch_mlh_hackathons(session)
-        return devpost_items + mlh_items
+        return devfolio_items + unstop_items + devpost_items + mlh_items
     finally:
         session.close()
 
