@@ -36,15 +36,25 @@
       .mobile-pad { padding-left: 18px !important; padding-right: 18px !important; }
       .header-pad { padding: 24px 18px !important; }
       .header-title { font-size: 22px !important; line-height: 28px !important; }
-      .story-title { font-size: 16px !important; line-height: 22px !important; }
+      .hero-title { font-size: 18px !important; line-height: 24px !important; }
+      .story-title { font-size: 15px !important; line-height: 21px !important; }
       .badge-item { display: inline-block !important; margin-bottom: 6px !important; }
+      .bento-col {
+        width: 100% !important;
+        display: block !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        padding-bottom: 12px !important;
+        box-sizing: border-box !important;
+      }
+      .bento-empty { display: none !important; }
     }
   </style>
 </head>
 <body style="margin:0;padding:0;background-color:#04120c;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#e7f0ea;">
   <!-- Preheader -->
   <div style="display:none;font-size:1px;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;mso-hide:all;">
-    {{ preview_text or "Today's India-first tech news, science breakthroughs, and upcoming hackathons with places." }}
+    {{ preview_text or "Today's India-first tech news, science breakthroughs, and upcoming hackathons." }}
     &#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;
   </div>
 
@@ -61,7 +71,7 @@
 
           <!-- Header Banner -->
           <tr>
-            <td class="header-pad" style="background-color:#05150e;padding:30px 28px 26px 28px;border-top:4px solid #d4af37;border-bottom:2px solid #24573d;">
+            <td class="header-pad" style="background-color:#05150e;padding:28px 28px 24px 28px;border-top:4px solid #d4af37;border-bottom:1px solid #1b4430;">
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                 <tr>
                   <td style="padding-bottom:12px;">
@@ -86,10 +96,23 @@
             </td>
           </tr>
 
-          <!-- Editorial Intro -->
-          {% if intro_note %}
+          <!-- Top Briefing Bar -->
           <tr>
-            <td class="mobile-pad" style="padding:20px 28px 18px 28px;background-color:#0b2419;border-bottom:1px solid #1b4430;">
+            <td class="mobile-pad" style="background-color:#0a2218;padding:10px 28px;border-bottom:1px solid #24573d;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:11px;line-height:16px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;color:#f5c542;">
+                    {{ read_time_minutes }} MIN READ &bull; {{ total_signals }} VERIFIED SIGNALS
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          {% if intro_note %}
+          <!-- Editorial Intro -->
+          <tr>
+            <td class="mobile-pad" style="padding:18px 28px;background-color:#0b2419;border-bottom:1px solid #173a29;">
               <p style="margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px;line-height:22px;color:#c7d9ce;">
                 {{ intro_note }}
               </p>
@@ -97,75 +120,79 @@
           </tr>
           {% endif %}
 
-          {% if tech_stories %}
-          <!-- Tech News Section -->
+          {% if hero_card %}
+          <!-- Featured Hero Signal Block -->
           <tr>
-            <td class="mobile-pad" style="padding:26px 28px 8px 28px;">
-              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+            <td class="mobile-pad" style="padding:24px 28px 10px 28px;">
+              <div style="margin-bottom:12px;">
+                <span style="display:inline-block;background-color:#1c2b14;color:#f5c542;border:1px solid #d4af37;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:11px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;padding:4px 10px;border-radius:4px;">
+                  Featured Hero Signal
+                </span>
+              </div>
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#0b261b;border:1px solid #d4af37;border-left:4px solid #f5c542;border-radius:10px;">
                 <tr>
-                  <td style="padding-bottom:12px;border-bottom:1px solid #24573d;">
-                    <span style="display:inline-block;background-color:#0f2e1f;color:#f5c542;border:1px solid #a38324;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:11px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;padding:4px 10px;border-radius:4px;">
-                      Tech News &bull; India &amp; Global
-                    </span>
-                  </td>
-                </tr>
-              </table>
-            </td>
-          </tr>
-          <tr>
-            <td class="mobile-pad" style="padding:4px 28px 12px 28px;">
-              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                {% for story in tech_stories %}
-                <tr>
-                  <td style="padding:15px 0;{% if not loop.last %}border-bottom:1px solid #173a29;{% endif %}">
-                    {% if story.source or story.place %}
-                    <div style="margin-bottom:7px;">
-                      {% if story.source %}
-                      <span style="display:inline-block;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:11px;font-weight:800;color:#34d399;text-transform:uppercase;letter-spacing:0.6px;margin-right:8px;">
-                        {{ story.source }}
+                  <td style="padding:20px 20px;">
+                    {% if hero_card.metric_badge or hero_card.source_name or hero_card.region_tag %}
+                    <div style="margin-bottom:10px;">
+                      {% if hero_card.metric_badge %}
+                      <span class="badge-item" style="display:inline-block;background-color:#d4af37;color:#04120c;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:0.6px;padding:3px 9px;border-radius:4px;margin-right:8px;">
+                        {{ hero_card.metric_badge }}
                       </span>
                       {% endif %}
-                      {% if story.place %}
+                      {% if hero_card.source_name %}
+                      <span style="display:inline-block;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:11px;font-weight:800;color:#34d399;text-transform:uppercase;letter-spacing:0.6px;margin-right:8px;">
+                        {{ hero_card.source_name }}
+                      </span>
+                      {% endif %}
+                      {% if hero_card.region_tag %}
                       <span class="badge-item" style="display:inline-block;background-color:#122e20;border:1px solid #8a6d1f;color:#f5c542;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;">
-                        &#128205; {{ story.place }}
+                        &#128205; {{ hero_card.region_tag }}
                       </span>
                       {% endif %}
                     </div>
                     {% endif %}
-                    <div style="margin-bottom:7px;">
-                      <a href="{{ story.url or '#' }}" target="_blank" rel="noopener noreferrer" class="story-title" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:23px;font-weight:700;color:#f7faf8;text-decoration:none;">
-                        {{ story.title }}
+                    <div style="margin-bottom:10px;">
+                      <a href="{{ hero_card.url or '#' }}" target="_blank" rel="noopener noreferrer" class="hero-title" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:20px;line-height:26px;font-weight:800;color:#f7faf8;text-decoration:none;">
+                        {{ hero_card.headline }}
                       </a>
                     </div>
-                    {% if story.summary %}
-                    <p style="margin:0 0 10px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px;line-height:21px;color:#bdd1c5;">
-                      {{ story.summary }}
+                    {% if hero_card.summary %}
+                    <p style="margin:0 0 12px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px;line-height:22px;color:#c7d9ce;">
+                      {{ hero_card.summary }}
                     </p>
                     {% endif %}
-                    {% if story.url %}
+                    {% if hero_card.why_it_matters %}
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-bottom:12px;">
+                      <tr>
+                        <td style="background-color:#06160f;border-left:3px solid #d4af37;padding:10px 12px;border-radius:0 6px 6px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:19px;color:#d6e6dc;">
+                          <strong style="color:#f5c542;letter-spacing:0.5px;">WHY IT MATTERS:</strong> {{ hero_card.why_it_matters }}
+                        </td>
+                      </tr>
+                    </table>
+                    {% endif %}
+                    {% if hero_card.url %}
                     <div>
-                      <a href="{{ story.url }}" target="_blank" rel="noopener noreferrer" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:#f5c542;text-decoration:none;">
-                        Read full story &rarr;
+                      <a href="{{ hero_card.url }}" target="_blank" rel="noopener noreferrer" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;font-weight:800;color:#f5c542;text-decoration:none;">
+                        Read full signal &rarr;
                       </a>
                     </div>
                     {% endif %}
                   </td>
                 </tr>
-                {% endfor %}
               </table>
             </td>
           </tr>
           {% endif %}
 
-          {% if science_stories %}
-          <!-- Science Breakthroughs Section -->
+          {% if metric_cards %}
+          <!-- 2-Column Bento Stat Grid -->
           <tr>
-            <td class="mobile-pad" style="padding:20px 28px 8px 28px;">
+            <td class="mobile-pad" style="padding:18px 28px 6px 28px;">
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                 <tr>
-                  <td style="padding-bottom:12px;border-bottom:1px solid #24573d;">
+                  <td style="padding-bottom:12px;border-bottom:1px solid #173a29;">
                     <span style="display:inline-block;background-color:#0f2e1f;color:#34d399;border:1px solid #10b981;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:11px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;padding:4px 10px;border-radius:4px;">
-                      Science &amp; Research
+                      Key Numbers &amp; Metrics
                     </span>
                   </td>
                 </tr>
@@ -173,39 +200,171 @@
             </td>
           </tr>
           <tr>
-            <td class="mobile-pad" style="padding:4px 28px 12px 28px;">
+            <td class="mobile-pad" style="padding:10px 28px 8px 28px;">
+              {% for row in metric_rows %}
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                {% for story in science_stories %}
                 <tr>
-                  <td style="padding:15px 0;{% if not loop.last %}border-bottom:1px solid #173a29;{% endif %}">
-                    {% if story.source or story.place %}
-                    <div style="margin-bottom:7px;">
-                      {% if story.source %}
+                  {% set left = row[0] %}
+                  <td class="bento-col" width="50%" valign="top" style="width:50%;padding:0 6px 12px 0;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#0b2419;border:1px solid #24573d;border-top:3px solid #d4af37;border-radius:8px;">
+                      <tr>
+                        <td style="padding:14px 14px;">
+                          {% if left.stat_value %}
+                          <div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:26px;line-height:30px;font-weight:800;color:#f5c542;margin-bottom:3px;letter-spacing:-0.4px;">
+                            {{ left.stat_value }}
+                          </div>
+                          {% endif %}
+                          {% if left.stat_label %}
+                          <div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:11px;line-height:15px;font-weight:800;color:#34d399;text-transform:uppercase;letter-spacing:0.6px;margin-bottom:10px;">
+                            {{ left.stat_label }}
+                          </div>
+                          {% endif %}
+                          <div style="margin-bottom:6px;">
+                            <a href="{{ left.url or '#' }}" target="_blank" rel="noopener noreferrer" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:20px;font-weight:700;color:#f7faf8;text-decoration:none;">
+                              {{ left.headline }}
+                            </a>
+                          </div>
+                          {% if left.one_line_hook %}
+                          <p style="margin:0 0 10px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:19px;color:#bdd1c5;">
+                            {{ left.one_line_hook }}
+                          </p>
+                          {% endif %}
+                          {% if left.source_name or left.region_tag %}
+                          <div style="margin-bottom:8px;">
+                            {% if left.source_name %}
+                            <span style="display:inline-block;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:10px;font-weight:800;color:#8aa897;text-transform:uppercase;letter-spacing:0.5px;margin-right:6px;">
+                              {{ left.source_name }}
+                            </span>
+                            {% endif %}
+                            {% if left.region_tag %}
+                            <span style="display:inline-block;background-color:#122e20;border:1px solid #8a6d1f;color:#f5c542;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:10px;font-weight:700;padding:1px 7px;border-radius:999px;">
+                              &#128205; {{ left.region_tag }}
+                            </span>
+                            {% endif %}
+                          </div>
+                          {% endif %}
+                          {% if left.url %}
+                          <div>
+                            <a href="{{ left.url }}" target="_blank" rel="noopener noreferrer" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:12px;font-weight:700;color:#f5c542;text-decoration:none;">
+                              Explore &rarr;
+                            </a>
+                          </div>
+                          {% endif %}
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+
+                  {% if row|length > 1 %}
+                  {% set right = row[1] %}
+                  <td class="bento-col" width="50%" valign="top" style="width:50%;padding:0 0 12px 6px;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#0b2419;border:1px solid #24573d;border-top:3px solid #d4af37;border-radius:8px;">
+                      <tr>
+                        <td style="padding:14px 14px;">
+                          {% if right.stat_value %}
+                          <div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:26px;line-height:30px;font-weight:800;color:#f5c542;margin-bottom:3px;letter-spacing:-0.4px;">
+                            {{ right.stat_value }}
+                          </div>
+                          {% endif %}
+                          {% if right.stat_label %}
+                          <div style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:11px;line-height:15px;font-weight:800;color:#34d399;text-transform:uppercase;letter-spacing:0.6px;margin-bottom:10px;">
+                            {{ right.stat_label }}
+                          </div>
+                          {% endif %}
+                          <div style="margin-bottom:6px;">
+                            <a href="{{ right.url or '#' }}" target="_blank" rel="noopener noreferrer" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:15px;line-height:20px;font-weight:700;color:#f7faf8;text-decoration:none;">
+                              {{ right.headline }}
+                            </a>
+                          </div>
+                          {% if right.one_line_hook %}
+                          <p style="margin:0 0 10px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:19px;color:#bdd1c5;">
+                            {{ right.one_line_hook }}
+                          </p>
+                          {% endif %}
+                          {% if right.source_name or right.region_tag %}
+                          <div style="margin-bottom:8px;">
+                            {% if right.source_name %}
+                            <span style="display:inline-block;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:10px;font-weight:800;color:#8aa897;text-transform:uppercase;letter-spacing:0.5px;margin-right:6px;">
+                              {{ right.source_name }}
+                            </span>
+                            {% endif %}
+                            {% if right.region_tag %}
+                            <span style="display:inline-block;background-color:#122e20;border:1px solid #8a6d1f;color:#f5c542;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:10px;font-weight:700;padding:1px 7px;border-radius:999px;">
+                              &#128205; {{ right.region_tag }}
+                            </span>
+                            {% endif %}
+                          </div>
+                          {% endif %}
+                          {% if right.url %}
+                          <div>
+                            <a href="{{ right.url }}" target="_blank" rel="noopener noreferrer" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:12px;font-weight:700;color:#f5c542;text-decoration:none;">
+                              Explore &rarr;
+                            </a>
+                          </div>
+                          {% endif %}
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                  {% else %}
+                  <td class="bento-col bento-empty" width="50%" valign="top" style="width:50%;padding:0 0 12px 6px;">&nbsp;</td>
+                  {% endif %}
+                </tr>
+              </table>
+              {% endfor %}
+            </td>
+          </tr>
+          {% endif %}
+
+          {% if compact_items %}
+          <!-- Compact Signal Radar -->
+          <tr>
+            <td class="mobile-pad" style="padding:14px 28px 6px 28px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td style="padding-bottom:12px;border-bottom:1px solid #24573d;">
+                    <span style="display:inline-block;background-color:#0f2e1f;color:#f5c542;border:1px solid #a38324;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:11px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;padding:4px 10px;border-radius:4px;">
+                      Signal Radar &bull; Quick Briefs
+                    </span>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td class="mobile-pad" style="padding:2px 28px 12px 28px;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                {% for item in compact_items %}
+                <tr>
+                  <td style="padding:13px 0;{% if not loop.last %}border-bottom:1px solid #173a29;{% endif %}">
+                    {% if item.source_name or item.region_tag %}
+                    <div style="margin-bottom:6px;">
+                      {% if item.source_name %}
                       <span style="display:inline-block;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:11px;font-weight:800;color:#34d399;text-transform:uppercase;letter-spacing:0.6px;margin-right:8px;">
-                        {{ story.source }}
+                        {{ item.source_name }}
                       </span>
                       {% endif %}
-                      {% if story.place %}
-                      <span class="badge-item" style="display:inline-block;background-color:#122e20;border:1px solid #8a6d1f;color:#f5c542;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;">
-                        &#128205; {{ story.place }}
+                      {% if item.region_tag %}
+                      <span class="badge-item" style="display:inline-block;background-color:#122e20;border:1px solid #8a6d1f;color:#f5c542;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:11px;font-weight:700;padding:1px 8px;border-radius:999px;">
+                        &#128205; {{ item.region_tag }}
                       </span>
                       {% endif %}
                     </div>
                     {% endif %}
-                    <div style="margin-bottom:7px;">
-                      <a href="{{ story.url or '#' }}" target="_blank" rel="noopener noreferrer" class="story-title" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:17px;line-height:23px;font-weight:700;color:#f7faf8;text-decoration:none;">
-                        {{ story.title }}
+                    <div style="margin-bottom:5px;">
+                      <a href="{{ item.url or '#' }}" target="_blank" rel="noopener noreferrer" class="story-title" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:22px;font-weight:700;color:#f7faf8;text-decoration:none;">
+                        {{ item.headline }}
                       </a>
                     </div>
-                    {% if story.summary %}
-                    <p style="margin:0 0 10px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px;line-height:21px;color:#bdd1c5;">
-                      {{ story.summary }}
+                    {% if item.one_line_hook %}
+                    <p style="margin:0 0 8px 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;line-height:20px;color:#bdd1c5;">
+                      {{ item.one_line_hook }}
                     </p>
                     {% endif %}
-                    {% if story.url %}
+                    {% if item.url %}
                     <div>
-                      <a href="{{ story.url }}" target="_blank" rel="noopener noreferrer" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:13px;font-weight:700;color:#f5c542;text-decoration:none;">
-                        Read full story &rarr;
+                      <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:12px;font-weight:700;color:#f5c542;text-decoration:none;">
+                        Read story &rarr;
                       </a>
                     </div>
                     {% endif %}
@@ -220,7 +379,7 @@
           {% if hackathons %}
           <!-- Upcoming Hackathons Section -->
           <tr>
-            <td class="mobile-pad" style="padding:20px 28px 8px 28px;">
+            <td class="mobile-pad" style="padding:18px 28px 8px 28px;">
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                 <tr>
                   <td style="padding-bottom:12px;border-bottom:1px solid #24573d;">
@@ -238,14 +397,21 @@
                 {% for hack in hackathons %}
                 <tr>
                   <td style="padding-bottom:{% if not loop.last %}12px{% else %}0{% endif %};">
-                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#0b251a;border:1px solid #24573d;border-left:4px solid #d4af37;border-radius:8px;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#0b251a;border:1px solid {% if hack.is_closing_soon %}#f59e0b{% else %}#24573d{% endif %};border-left:4px solid {% if hack.is_closing_soon %}#ef4444{% else %}#d4af37{% endif %};border-radius:8px;">
                       <tr>
                         <td style="padding:14px 16px;">
-                          {% if hack.source %}
-                          <div style="margin-bottom:5px;">
+                          {% if hack.is_closing_soon or hack.source %}
+                          <div style="margin-bottom:6px;">
+                            {% if hack.is_closing_soon %}
+                            <span class="badge-item" style="display:inline-block;background-color:#4c1111;border:1px solid #ef4444;color:#fca5a5;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:10px;font-weight:800;letter-spacing:0.8px;text-transform:uppercase;padding:2px 8px;border-radius:4px;margin-right:8px;">
+                              Closing Soon
+                            </span>
+                            {% endif %}
+                            {% if hack.source %}
                             <span style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:11px;font-weight:800;color:#34d399;text-transform:uppercase;letter-spacing:0.6px;">
                               {{ hack.source }}
                             </span>
+                            {% endif %}
                           </div>
                           {% endif %}
                           <div style="margin-bottom:8px;">
@@ -253,7 +419,7 @@
                               {{ hack.title }}
                             </a>
                           </div>
-                          {% if hack.deadline or hack.location or hack.prize %}
+                          {% if hack.deadline or hack.location or hack.prize_pool %}
                           <div style="margin-bottom:10px;">
                             {% if hack.location %}
                             <span class="badge-item" style="display:inline-block;background-color:#122e20;border:1px solid #8a6d1f;color:#f5c542;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:12px;font-weight:700;padding:3px 8px;border-radius:4px;margin-right:6px;margin-bottom:4px;">
@@ -265,9 +431,9 @@
                               Deadline: {{ hack.deadline }}
                             </span>
                             {% endif %}
-                            {% if hack.prize %}
+                            {% if hack.prize_pool %}
                             <span class="badge-item" style="display:inline-block;background-color:#0e3322;border:1px solid #10b981;color:#6ee7b7;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:12px;font-weight:700;padding:3px 8px;border-radius:4px;margin-bottom:4px;">
-                              Prize: {{ hack.prize }}
+                              Prize: {{ hack.prize_pool }}
                             </span>
                             {% endif %}
                           </div>

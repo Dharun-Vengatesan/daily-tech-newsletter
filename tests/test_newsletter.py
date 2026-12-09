@@ -509,52 +509,118 @@ class TestCurator:
         assert loaded is not None
         assert loaded["name"] == "Active Sponsor"
 
-    def test_curate_deterministic_fallback(self, tmp_path: Path) -> None:
+    def test_curate_deterministic_generative_ui_schema(self, tmp_path: Path) -> None:
+        now_utc = datetime.now(timezone.utc)
+        urgent_deadline = (now_utc + timedelta(hours=20)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        later_deadline = (now_utc + timedelta(days=30)).strftime("%Y-%m-%d")
+
         items = [
             {
-                "title": "Tech One",
+                "title": "Bengaluru Chip Startup Raises $12.4M Series A",
                 "url": "https://tech.example.com/1",
                 "source": "Hacker News",
                 "category": "tech",
-                "summary": "Summary 1",
-                "score": 100,
+                "place": "Bengaluru",
+                "region": "india",
+                "summary": "A truncated RSS snippet that ends mid sentence...",
+                "score": 450,
             },
             {
-                "title": "Science One",
+                "title": "IIT Madras Battery Gains +28% Energy Density",
                 "url": "https://sci.example.com/1",
                 "source": "Quanta Magazine",
                 "category": "science",
-                "summary": "Sci summary",
-                "score": 70,
+                "place": "IIT Madras · Chennai",
+                "region": "india",
+                "summary": "Reported by Quanta Magazine",
+                "score": 180,
             },
             {
-                "title": "Hack One",
-                "url": "https://devpost.com/hack1",
+                "title": "ISRO Payload Hits 42 dB Signal Clarity",
+                "url": "https://sci.example.com/2",
+                "source": "Phys.org",
+                "category": "science",
+                "place": "ISRO · Sriharikota",
+                "region": "india",
+                "summary": "The orbital sensor achieved 42 dB clarity across test passes.",
+                "score": 160,
+            },
+            {
+                "title": "UPI Cross-Border Pilot Expands",
+                "url": "https://tech.example.com/2",
+                "source": "Inc42",
+                "category": "tech",
+                "place": "Mumbai",
+                "region": "india",
+                "summary": "Real-time merchant settlement rails added seven new corridors.",
+                "score": 110,
+            },
+            {
+                "title": "Later Global Hack",
+                "url": "https://devpost.com/later",
                 "source": "Devpost",
                 "category": "hackathon",
-                "deadline": "2099-05-01",
+                "deadline": later_deadline,
                 "location": "Online",
                 "prize": "$10,000",
                 "summary": "Build AI tools.",
+                "score": 90,
+            },
+            {
+                "title": "Urgent India Sprint",
+                "url": "https://devfolio.co/urgent",
+                "source": "Devfolio",
+                "category": "hackathon",
+                "deadline": urgent_deadline,
+                "location": "Bengaluru",
+                "prize": "₹15,00,000",
+                "summary": "Weekend buildathon for developer tooling.",
                 "score": 50,
             },
         ]
         result = curator.curate_newsletter(
             items, sponsors_path=config.SPONSORS_PATH, use_llm=False
         )
-        assert len(result["tech_stories"]) == 1
-        assert len(result["science_stories"]) == 1
-        assert len(result["hackathons"]) == 1
-        assert "place" in result["tech_stories"][0]
-        assert "why_it_matters" not in result["tech_stories"][0]
+        assert isinstance(result["read_time_minutes"], int) and result["read_time_minutes"] >= 1
+        assert result["total_signals"] == len(result["included_urls"]) == 6
+
+        hero = result["hero_card"]
+        assert hero is not None
+        assert hero["component_type"] == "hero_card"
+        assert hero["url"] == "https://tech.example.com/1"
+        assert "..." not in hero["summary"]
+        assert hero["why_it_matters"]
+
+        # Even metric_cards count (2), extracting real numeric stats
+        assert len(result["metric_cards"]) == 2
+        for card in result["metric_cards"]:
+            assert card["component_type"] == "metric_card"
+            assert card["stat_value"]
+            assert card["stat_label"]
+            assert "..." not in card["one_line_hook"]
+            assert not card["one_line_hook"].lower().startswith("reported by")
+
+        assert len(result["compact_items"]) == 1
+        assert result["compact_items"][0]["component_type"] == "compact_item"
+
+        # Hackathons sorted by urgency: Closing Soon first
+        assert len(result["hackathons"]) == 2
+        assert result["hackathons"][0]["title"] == "Urgent India Sprint"
+        assert result["hackathons"][0]["is_closing_soon"] is True
+        assert result["hackathons"][0]["prize_pool"] == "₹15,00,000"
+        assert result["hackathons"][1]["is_closing_soon"] is False
+
         assert result["sponsor"]["name"] == "Daily Tech Radar Community"
         assert set(result["included_urls"]) == {
             "https://tech.example.com/1",
             "https://sci.example.com/1",
-            "https://devpost.com/hack1",
+            "https://sci.example.com/2",
+            "https://tech.example.com/2",
+            "https://devpost.com/later",
+            "https://devfolio.co/urgent",
         }
 
-    def test_curate_india_first_blend_and_short_preview(self) -> None:
+    def test_curate_india_first_blend_and_clean_sentences(self) -> None:
         items = [
             {
                 "title": f"India Story {i}",
@@ -563,7 +629,7 @@ class TestCurator:
                 "category": "tech",
                 "place": "Bengaluru",
                 "region": "india",
-                "summary": "First sentence here. Second sentence here. Third long sentence that should be trimmed out for brevity in the newsletter preview.",
+                "summary": "First complete sentence with enough detail. Second complete sentence explaining engineering impact.",
                 "score": 80 - i,
             }
             for i in range(4)
@@ -575,31 +641,70 @@ class TestCurator:
                 "category": "tech",
                 "place": "Global",
                 "region": "global",
-                "summary": "Global breakthrough.",
+                "summary": "Global breakthrough in distributed inference engines...",
                 "score": 95 - i,
             }
             for i in range(4)
         ]
 
         result = curator.curate_newsletter(items, use_llm=False)
-        selected = result["tech_stories"]
-        assert len(selected) == config.MAX_TECH_STORIES
-        india_count = sum(1 for s in selected if s["place"] != "Global")
+        all_stories = (
+            ([result["hero_card"]] if result["hero_card"] else [])
+            + result["metric_cards"]
+            + result["compact_items"]
+        )
+        assert len(all_stories) == config.MAX_TECH_STORIES
+        india_count = sum(1 for s in all_stories if s["region_tag"] != "Global")
         assert india_count >= 3
-        assert "Third long sentence" not in selected[0]["summary"]
+        for story in all_stories:
+            text = story.get("summary") or story.get("one_line_hook") or ""
+            assert "..." not in text
+            assert not text.lower().startswith("reported by")
 
     def test_curate_gemini_and_url_anti_hallucination_guard(
         self, monkeypatch: pytest.MonkeyPatch
     ) -> None:
+        now_utc = datetime.now(timezone.utc)
+        urgent_deadline = (now_utc + timedelta(hours=18)).strftime("%Y-%m-%dT%H:%M:%SZ")
         items = [
             {
                 "title": "Real Tech Item",
                 "url": "https://real.example.com/post?utm_source=rss",
                 "source": "Ars Technica",
                 "category": "tech",
-                "summary": "Real summary",
-                "score": 90,
-            }
+                "place": "Bengaluru",
+                "summary": "Real summary sentence with full technical context.",
+                "score": 320,
+            },
+            {
+                "title": "Second Real Metric Item",
+                "url": "https://real.example.com/metric-1",
+                "source": "Inc42",
+                "category": "tech",
+                "place": "Mumbai",
+                "summary": "Startup raised $4.2M seed funding for GPU inference.",
+                "score": 140,
+            },
+            {
+                "title": "Third Real Metric Item",
+                "url": "https://real.example.com/metric-2",
+                "source": "ScienceDaily",
+                "category": "science",
+                "place": "Chennai",
+                "summary": "Researchers improved battery efficiency by +25%.",
+                "score": 130,
+            },
+            {
+                "title": "Urgent Buildathon",
+                "url": "https://devfolio.co/urgent-build",
+                "source": "Devfolio",
+                "category": "hackathon",
+                "deadline": urgent_deadline,
+                "location": "Bengaluru",
+                "prize": "$20,000",
+                "summary": "48-hour AI engineering sprint.",
+                "score": 100,
+            },
         ]
 
         llm_payload = {
@@ -607,24 +712,61 @@ class TestCurator:
             "subject_line": "Real Tech & More",
             "preview_text": "Top picks",
             "intro_note": "Good morning builders.",
-            "tech_stories": [
+            "hero_card": {
+                "component_type": "hero_card",
+                "headline": "Real Tech Item (Edited)",
+                "summary": "Crisp synthesized overview of the technical launch. Builders gain lower latency across distributed workloads.",
+                "why_it_matters": "Teams can deploy smaller models with lower cloud spend.",
+                "metric_badge": "320 HN Points",
+                "region_tag": "Bengaluru",
+                "source_name": "Invented Source",
+                "url": "https://real.example.com/post/",  # normalized match -> canonical URL
+            },
+            "metric_cards": [
                 {
-                    "title": "Real Tech Item (Edited)",
-                    "url": "https://real.example.com/post/",  # normalized match -> resolves to canonical URL
-                    "source": "Invented Source",
-                    "summary": "Crisp summary",
-                    "why_it_matters": "Saves compute.",
+                    "component_type": "metric_card",
+                    "stat_value": "$4.2M",
+                    "stat_label": "Seed Funding",
+                    "headline": "GPU Inference Startup",
+                    "one_line_hook": "Seed capital expands sovereign inference clusters across India.",
+                    "region_tag": "Mumbai",
+                    "source_name": "Inc42",
+                    "url": "https://real.example.com/metric-1",
                 },
                 {
-                    "title": "Hallucinated Story",
+                    "component_type": "metric_card",
+                    "stat_value": "+25%",
+                    "stat_label": "Efficiency Gain",
+                    "headline": "Battery Cathode Breakthrough",
+                    "one_line_hook": "Modified cathodes boost density without rare-earth cobalt.",
+                    "region_tag": "Chennai",
+                    "source_name": "ScienceDaily",
+                    "url": "https://real.example.com/metric-2",
+                },
+                {
+                    "component_type": "metric_card",
+                    "stat_value": "$99M",
+                    "stat_label": "Fake Round",
+                    "headline": "Hallucinated Story",
+                    "one_line_hook": "Should be dropped by URL guard.",
+                    "region_tag": "Global",
+                    "source_name": "Fake",
                     "url": "https://hallucinated.example.com/fake",
-                    "source": "Fake",
-                    "summary": "Should be dropped",
-                    "why_it_matters": "Never existed",
                 },
             ],
-            "science_stories": [],
-            "hackathons": [],
+            "compact_items": [],
+            "hackathons": [
+                {
+                    "title": "Urgent Buildathon",
+                    "url": "https://devfolio.co/urgent-build",
+                    "source": "Devfolio",
+                    "deadline": urgent_deadline,
+                    "location": "Bengaluru",
+                    "prize_pool": "$20,000",
+                    "is_closing_soon": False,  # overridden authoritatively by 48h check
+                    "summary": "Build local-first AI agents in 48 hours.",
+                }
+            ],
         }
 
         fake_models = MagicMock()
@@ -649,9 +791,13 @@ class TestCurator:
 
         result = curator.curate_newsletter(items, use_llm=True)
         assert result["subject_line"] == "Real Tech & More"
-        assert len(result["tech_stories"]) == 1
-        assert result["tech_stories"][0]["url"] == "https://real.example.com/post?utm_source=rss"
-        assert result["tech_stories"][0]["source"] == "Ars Technica"
+        assert result["hero_card"]["url"] == "https://real.example.com/post?utm_source=rss"
+        assert result["hero_card"]["source_name"] == "Ars Technica"
+        assert result["hero_card"]["metric_badge"] == "320 HN Points"
+        assert len(result["metric_cards"]) == 2
+        assert all("hallucinated" not in c["url"] for c in result["metric_cards"])
+        assert result["hackathons"][0]["is_closing_soon"] is True
+        assert result["hackathons"][0]["prize_pool"] == "$20,000"
 
     def test_curate_falls_back_to_groq_and_rejects_all_hallucinated(
         self, monkeypatch: pytest.MonkeyPatch
@@ -662,7 +808,7 @@ class TestCurator:
                 "url": "https://example.com/real",
                 "source": "TechCrunch",
                 "category": "tech",
-                "summary": "Real story.",
+                "summary": "Real story with complete technical summary.",
                 "score": 55,
             }
         ]
@@ -679,16 +825,17 @@ class TestCurator:
                                 "subject_line": "Groq Subject",
                                 "preview_text": "Preview",
                                 "intro_note": "Intro",
-                                "tech_stories": [
-                                    {
-                                        "title": "Fake",
-                                        "url": "https://not-in-candidates.example.com",
-                                        "source": "Fake",
-                                        "summary": "Fake",
-                                        "why_it_matters": "Fake",
-                                    }
-                                ],
-                                "science_stories": [],
+                                "hero_card": {
+                                    "component_type": "hero_card",
+                                    "headline": "Fake Hero",
+                                    "summary": "Fake summary sentence with enough length.",
+                                    "why_it_matters": "Fake impact sentence with enough length.",
+                                    "region_tag": "Global",
+                                    "source_name": "Fake",
+                                    "url": "https://not-in-candidates.example.com",
+                                },
+                                "metric_cards": [],
+                                "compact_items": [],
                                 "hackathons": [],
                             }
                         )
@@ -705,7 +852,7 @@ class TestCurator:
 
         # All LLM URLs hallucinated -> _sanitize_llm_output returns None -> deterministic fallback
         result = curator.curate_newsletter(items, use_llm=True)
-        assert result["tech_stories"][0]["url"] == "https://example.com/real"
+        assert result["hero_card"]["url"] == "https://example.com/real"
         assert result["subject_line"].startswith("India Tech & Science Radar:")
 
 
@@ -715,32 +862,67 @@ class TestCurator:
 
 
 class TestRenderer:
-    def test_render_newsletter_html_text_sponsor_and_xss_escaping(self) -> None:
+    def test_render_newsletter_generative_ui_bento_xss_and_urgency(self) -> None:
         data = {
             "edition_date": "2026-12-09",
             "issue_title": "Morning Brief <script>alert(1)</script>",
             "subject_line": "Daily Radar",
             "preview_text": "Top signals",
             "intro_note": "Hello & welcome!",
-            "tech_stories": [
+            "read_time_minutes": 4,
+            "total_signals": 5,
+            "hero_card": {
+                "component_type": "hero_card",
+                "headline": "<img src=x onerror=alert(1)>Kernel Patch",
+                "summary": "Faster I/O across multi-tenant Linux nodes.",
+                "why_it_matters": "Lower tail latency for cloud workloads.",
+                "metric_badge": "938 HN Points",
+                "region_tag": "Bengaluru",
+                "source_name": "Ars Technica",
+                "url": "https://kernel.example.com/patch",
+            },
+            "metric_cards": [
                 {
-                    "title": "<img src=x onerror=alert(1)>Kernel Patch",
-                    "url": "https://kernel.example.com/patch",
-                    "source": "Ars Technica",
-                    "place": "Bengaluru",
-                    "summary": "Faster I/O.",
+                    "component_type": "metric_card",
+                    "stat_value": "$4.2M",
+                    "stat_label": "Seed Funding",
+                    "headline": "Edge Robotics Round",
+                    "one_line_hook": "Seed capital expands autonomous warehouse fleets.",
+                    "region_tag": "Pune",
+                    "source_name": "Inc42",
+                    "url": "https://inc42.example.com/robotics",
+                },
+                {
+                    "component_type": "metric_card",
+                    "stat_value": "+28%",
+                    "stat_label": "Battery Density",
+                    "headline": "Sodium-Ion Anode Gain",
+                    "one_line_hook": "Prototypes retain capacity over 1,200 charge cycles.",
+                    "region_tag": "Chennai",
+                    "source_name": "ScienceDaily",
+                    "url": "https://sci.example.com/battery",
+                },
+            ],
+            "compact_items": [
+                {
+                    "component_type": "compact_item",
+                    "headline": "Indic ASR Suite Adds 14 Languages",
+                    "one_line_hook": "Evaluates code-mixed voice recognition in noisy environments.",
+                    "region_tag": "Pan-India",
+                    "source_name": "The Verge",
+                    "url": "https://verge.example.com/indic",
                 }
             ],
-            "science_stories": [],
             "hackathons": [
                 {
                     "title": "Global AI Sprint",
                     "url": "javascript:alert(1)",  # unsafe scheme -> sanitized away
                     "source": "Devpost",
-                    "deadline": "2026-12-30",
+                    "deadline": "Dec 10, 2026",
                     "location": "Online",
-                    "prize": "$50,000",
-                    "summary": "Build agents.",
+                    "prize_pool": "$50,000",
+                    "is_closing_soon": True,
+                    "summary": "Build local-first agents.",
                 }
             ],
             "sponsor": {
@@ -768,29 +950,35 @@ class TestRenderer:
         assert "<img src=x onerror=alert(1)>" not in html_body
         assert "javascript:alert(1)" not in html_body
 
-        # Empty science section omitted; tech, hackathon, sponsor, unsubscribe included
-        assert "Tech News" in html_body
-        assert "Bengaluru" in html_body
-        assert "Read full story" in html_body
-        assert "Why it matters" not in html_body
+        # Generative UI sections & dark emerald/gold theme
+        assert "4 MIN READ &bull; 5 VERIFIED SIGNALS" in html_body
+        assert "Featured Hero Signal" in html_body
+        assert "938 HN Points" in html_body
+        assert "WHY IT MATTERS:" in html_body
+        assert "Key Numbers &amp; Metrics" in html_body
+        assert 'class="bento-col"' in html_body
+        assert "$4.2M" in html_body and "+28%" in html_body
+        assert "Signal Radar &bull; Quick Briefs" in html_body
+        assert "Closing Soon" in html_body
+        assert "Prize: $50,000" in html_body
         assert "#04120c" in html_body and "#d4af37" in html_body
-        assert "Science &amp; Research" not in html_body
-        assert "Upcoming Hackathons" in html_body
         assert "Acme Tools" in html_body
         assert "https://radar.example.com/unsub" in html_body
 
         # Plain-text checks
-        assert "TECH NEWS" in text_body
-        assert "Bengaluru" in text_body
-        assert "SCIENCE & RESEARCH" not in text_body
-        assert "UPCOMING HACKATHONS" in text_body
+        assert "4 MIN READ | 5 VERIFIED SIGNALS" in text_body
+        assert "FEATURED HERO SIGNAL" in text_body
+        assert "WHY IT MATTERS: Lower tail latency for cloud workloads." in text_body
+        assert "KEY NUMBERS & METRICS" in text_body
+        assert "SIGNAL RADAR" in text_body
+        assert "[CLOSING SOON] Global AI Sprint" in text_body
         assert "ACME TOOLS" in text_body.upper()
         assert "Unsubscribe: https://radar.example.com/unsub" in text_body
 
-    def test_render_newsletter_without_sponsor_or_hackathons(self) -> None:
+    def test_render_newsletter_empty_sections_and_legacy_fallback(self) -> None:
         data = {
             "edition_date": "2026-12-09",
-            "issue_title": "Minimal Issue",
+            "issue_title": "Minimal Legacy Issue",
             "tech_stories": [
                 {
                     "title": "Solo Tech Item",
@@ -805,7 +993,9 @@ class TestRenderer:
             "sponsor": None,
         }
         html_body, text_body = renderer.render_newsletter(data)
+        assert "1 MIN READ &bull; 1 VERIFIED SIGNALS" in html_body
         assert "Solo Tech Item" in html_body
+        assert "Key Numbers &amp; Metrics" not in html_body
         assert "Upcoming Hackathons" not in html_body
         assert "SPONSOR SPOTLIGHT" not in html_body
         assert "SPONSOR SPOTLIGHT" not in text_body
@@ -1002,31 +1192,22 @@ class TestMainOrchestration:
         assert "Rust Kernel Driver Merged" in html
         assert "Room-Temp Optical Switch" in html
         assert "Global Builders Hackathon" in html
+        assert "MIN READ &bull;" in html
+        assert "Featured Hero Signal" in html
 
         # Dry-run MUST NOT mutate sent_urls.json
         assert json.loads(sent_cache.read_text(encoding="utf-8")) == initial_cache
 
-    def test_end_to_end_live_send_updates_sent_urls(
+    def test_end_to_end_offline_dry_run_uses_mock_items_and_preserves_cache(
         self, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
     ) -> None:
         sent_cache = tmp_path / "sent_urls.json"
-        sent_cache.write_text('{"updated_at": null, "urls": []}\n', encoding="utf-8")
+        initial_cache = {"updated_at": None, "urls": []}
+        sent_cache.write_text(json.dumps(initial_cache) + "\n", encoding="utf-8")
+        preview_file = tmp_path / "offline_preview.html"
 
         monkeypatch.setattr(config, "DRY_RUN", False)
-        now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        sample_items = [
-            {
-                "title": "Live Delivered Story",
-                "url": "https://tech.example.com/live?utm_medium=feed",
-                "source": "TechCrunch",
-                "category": "tech",
-                "published_at": now_iso,
-                "summary": "Delivered story.",
-                "score": 50,
-            }
-        ]
-
-        monkeypatch.setattr(cli_main, "fetch_all_items", lambda: sample_items)
+        monkeypatch.setattr(cli_main, "fetch_all_items", lambda: [])
         monkeypatch.setattr(
             cli_main,
             "load_sent_urls",
@@ -1037,6 +1218,61 @@ class TestMainOrchestration:
             "save_sent_urls",
             lambda urls: validator.save_sent_urls(urls, sent_cache),
         )
+
+        exit_code = cli_main.main(
+            ["--dry-run", "--no-llm", "--skip-http-check", "--output-html", str(preview_file)]
+        )
+        assert exit_code == 0
+        assert preview_file.exists()
+        html = preview_file.read_text(encoding="utf-8")
+        assert "Featured Hero Signal" in html
+        assert "Key Numbers &amp; Metrics" in html
+        assert "Signal Radar &bull; Quick Briefs" in html
+        assert "Closing Soon" in html
+        assert "Bengaluru, India" in html
+        assert "Reported by" not in html
+        assert "Published by" not in html
+        assert json.loads(sent_cache.read_text(encoding="utf-8")) == initial_cache
+
+    def test_end_to_end_live_send_skips_when_empty_and_updates_when_sent(
+        self, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+    ) -> None:
+        sent_cache = tmp_path / "sent_urls.json"
+        sent_cache.write_text('{"updated_at": null, "urls": []}\n', encoding="utf-8")
+
+        monkeypatch.setattr(config, "DRY_RUN", False)
+        monkeypatch.setattr(
+            cli_main,
+            "load_sent_urls",
+            lambda: validator.load_sent_urls(sent_cache),
+        )
+        monkeypatch.setattr(
+            cli_main,
+            "save_sent_urls",
+            lambda urls: validator.save_sent_urls(urls, sent_cache),
+        )
+
+        # Non-dry-run with empty items must NOT use mock fallback or send
+        send_mock = MagicMock()
+        monkeypatch.setattr(cli_main, "fetch_all_items", lambda: [])
+        monkeypatch.setattr(cli_main, "send_newsletter", send_mock)
+        assert cli_main.main(["--no-llm", "--skip-http-check"]) == 0
+        send_mock.assert_not_called()
+
+        now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        sample_items = [
+            {
+                "title": "Live Delivered Story",
+                "url": "https://tech.example.com/live?utm_medium=feed",
+                "source": "TechCrunch",
+                "category": "tech",
+                "published_at": now_iso,
+                "summary": "Delivered story with complete details for readers.",
+                "score": 50,
+            }
+        ]
+
+        monkeypatch.setattr(cli_main, "fetch_all_items", lambda: sample_items)
         monkeypatch.setattr(
             cli_main,
             "send_newsletter",

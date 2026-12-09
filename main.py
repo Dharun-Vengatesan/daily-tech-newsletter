@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from datetime import datetime, timedelta, timezone
 import logging
 import sys
 from pathlib import Path
@@ -40,6 +41,168 @@ def _get_config_dry_run() -> bool:
     if isinstance(val, str):
         return val.strip().lower() in {"1", "true", "yes", "on"}
     return bool(val)
+
+
+def _dry_run_mock_items() -> list[dict[str, Any]]:
+    """Build deterministic mock candidates when --dry-run runs offline with no live items."""
+    now_utc = datetime.now(timezone.utc)
+    published_iso = (now_utc - timedelta(hours=3)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    urgent_deadline = (now_utc + timedelta(hours=24)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    upcoming_deadline = (now_utc + timedelta(days=21)).strftime("%Y-%m-%d")
+
+    return [
+        {
+            "title": "India Semiconductor Mission Clears Open-Source RISC-V Edge AI SoC Tape-Out in Bengaluru",
+            "url": "https://example.com/india-riscv-edge-soc",
+            "source": "MIT Technology Review",
+            "category": "tech",
+            "published_at": published_iso,
+            "summary": (
+                "Engineers in Bengaluru completed tape-out for a low-power RISC-V edge inference "
+                "chip designed for industrial IoT and multilingual voice workloads. Initial silicon "
+                "validation targets domestic telecom and smart-grid deployments later this year."
+            ),
+            "deadline": None,
+            "prize": None,
+            "location": "Bengaluru, India",
+            "score": 950,
+        },
+        {
+            "title": "Bengaluru Robotics Startup Raises $14.5M Series A for Autonomous Warehouse Cobots",
+            "url": "https://example.com/bengaluru-robotics-series-a",
+            "source": "TechCrunch",
+            "category": "tech",
+            "published_at": published_iso,
+            "summary": (
+                "The $14.5M round expands vision-guided picking fleets across 18 fulfillment hubs "
+                "in Pune, Chennai, and Hyderabad."
+            ),
+            "deadline": None,
+            "prize": None,
+            "location": "Bengaluru, India",
+            "score": 820,
+        },
+        {
+            "title": "IIT Madras Researchers Boost Sodium-Ion Battery Energy Density by +28% Using Carbon Anodes",
+            "url": "https://example.com/iit-madras-sodium-battery",
+            "source": "ScienceDaily",
+            "category": "science",
+            "published_at": published_iso,
+            "summary": (
+                "Lab prototypes retained +28% higher energy density over 1,200 fast-charge cycles "
+                "without cobalt or lithium."
+            ),
+            "deadline": None,
+            "prize": None,
+            "location": "Chennai, India",
+            "score": 790,
+        },
+        {
+            "title": "ISRO Thermal Imaging Payload Achieves 42 dB Signal Clarity Over Himalayan Glaciers",
+            "url": "https://example.com/isro-himalayan-thermal-42db",
+            "source": "Phys.org",
+            "category": "science",
+            "published_at": published_iso,
+            "summary": (
+                "Calibration passes recorded 42 dB signal-to-noise performance for early glacial "
+                "lake outburst monitoring across Himachal Pradesh and Uttarakhand."
+            ),
+            "deadline": None,
+            "prize": None,
+            "location": "Himalayas, India",
+            "score": 760,
+        },
+        {
+            "title": "Hyderabad Cloud Lab Cuts LLM Quantization Latency by 37% on Consumer GPUs",
+            "url": "https://example.com/hyderabad-llm-quantization-37pct",
+            "source": "Hacker News",
+            "category": "tech",
+            "published_at": published_iso,
+            "summary": (
+                "Mixed-precision INT4 kernels reduced token generation latency by 37% in open "
+                "benchmarks across 8B and 14B parameter models."
+            ),
+            "deadline": None,
+            "prize": None,
+            "location": "Hyderabad, India",
+            "score": 730,
+        },
+        {
+            "title": "UPI Cross-Border Merchant Settlement Pilot Expands to Seven New Corridors",
+            "url": "https://example.com/upi-cross-border-pilot",
+            "source": "Ars Technica",
+            "category": "tech",
+            "published_at": published_iso,
+            "summary": (
+                "Real-time QR settlement rails now support instant FX conversion for small software "
+                "exporters and digital storefronts."
+            ),
+            "deadline": None,
+            "prize": None,
+            "location": "Mumbai, India",
+            "score": 680,
+        },
+        {
+            "title": "Western Ghats Bioacoustics Survey Maps Endemic Amphibian Calls With Edge Sensors",
+            "url": "https://example.com/western-ghats-bioacoustics",
+            "source": "Nature News",
+            "category": "science",
+            "published_at": published_iso,
+            "summary": (
+                "Solar-powered acoustic nodes across Kerala and Karnataka identified three "
+                "previously unrecorded seasonal breeding habitats."
+            ),
+            "deadline": None,
+            "prize": None,
+            "location": "Kerala, India",
+            "score": 640,
+        },
+        {
+            "title": "Open-Weight Indic Speech Benchmark Adds 14 Regional Languages for Voice Agents",
+            "url": "https://example.com/indic-speech-benchmark",
+            "source": "The Verge",
+            "category": "tech",
+            "published_at": published_iso,
+            "summary": (
+                "The public evaluation suite measures code-mixed ASR accuracy under noisy street "
+                "and call-center acoustics."
+            ),
+            "deadline": None,
+            "prize": None,
+            "location": "Pan-India",
+            "score": 610,
+        },
+        {
+            "title": "Bengaluru AI Systems Sprint 2026",
+            "url": "https://example.com/hackathons/bengaluru-ai-sprint",
+            "source": "Devpost",
+            "category": "hackathon",
+            "published_at": published_iso,
+            "summary": (
+                "48-hour build sprint focused on local-first AI agents, Indic voice interfaces, "
+                "and developer productivity tooling."
+            ),
+            "deadline": urgent_deadline,
+            "prize": "₹15,00,000",
+            "location": "Bengaluru / Hybrid",
+            "score": 900,
+        },
+        {
+            "title": "Global Climate & Grid Resilience Hack",
+            "url": "https://example.com/hackathons/climate-grid-hack",
+            "source": "MLH",
+            "category": "hackathon",
+            "published_at": published_iso,
+            "summary": (
+                "Build open-source forecasting models and microgrid optimization dashboards "
+                "using satellite telemetry and public weather APIs."
+            ),
+            "deadline": upcoming_deadline,
+            "prize": "$50,000",
+            "location": "Online / Global",
+            "score": 780,
+        },
+    ]
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
@@ -105,25 +268,36 @@ def run_pipeline(args: argparse.Namespace) -> int:
     logger.info("Validated %d eligible items.", len(validated_items))
 
     if not validated_items:
-        logger.warning("No eligible items remained after validation; skipping newsletter send.")
-        return 0
+        if dry_run:
+            logger.warning(
+                "No eligible live items remained after validation; using offline dry-run mock items."
+            )
+            validated_items = _dry_run_mock_items()
+        else:
+            logger.warning("No eligible items remained after validation; skipping newsletter send.")
+            return 0
 
     newsletter_data = curate_newsletter(
         validated_items,
         use_llm=not args.no_llm,
     )
 
-    tech_count = len(newsletter_data.get("tech_stories") or [])
-    science_count = len(newsletter_data.get("science_stories") or [])
+    hero_count = 1 if newsletter_data.get("hero_card") else 0
+    metric_count = len(newsletter_data.get("metric_cards") or [])
+    compact_count = len(newsletter_data.get("compact_items") or [])
     hackathon_count = len(newsletter_data.get("hackathons") or [])
-    if tech_count + science_count + hackathon_count == 0:
-        logger.warning("Curated newsletter contains no stories or hackathons; skipping send.")
+    legacy_count = len(newsletter_data.get("tech_stories") or []) + len(
+        newsletter_data.get("science_stories") or []
+    )
+    if hero_count + metric_count + compact_count + hackathon_count + legacy_count == 0:
+        logger.warning("Curated newsletter contains no signals or hackathons; skipping send.")
         return 0
 
     logger.info(
-        "Curated newsletter: %d tech, %d science, %d hackathons (sponsor=%s)",
-        tech_count,
-        science_count,
+        "Curated newsletter: hero=%d, metric_cards=%d, compact_items=%d, hackathons=%d, sponsor=%s",
+        hero_count,
+        metric_count,
+        compact_count,
         hackathon_count,
         bool(newsletter_data.get("sponsor")),
     )
