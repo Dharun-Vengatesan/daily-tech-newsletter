@@ -1,0 +1,28 @@
+{
+  "sponsors": [
+    {
+      "id": "radar-community-promo",
+      "active": true,
+      "start_date": "2025-01-01",
+      "end_date": "2030-12-31",
+      "name": "Daily Tech Radar Community",
+      "tagline": "Built 100% open-source & zero-cost on GitHub Actions",
+      "description": "Know a developer, researcher, or hackathon builder who wants a signal-first morning brief? Forward today's issue or share our signup page—zero tracking, zero spam.",
+      "cta_text": "Share the Radar",
+      "cta_url": "https://github.com",
+      "badge": "Community Spotlight"
+    },
+    {
+      "id": "example-scheduled-sponsor",
+      "active": false,
+      "start_date": "2026-01-01",
+      "end_date": "2026-01-31",
+      "name": "Acme Cloud DevTools",
+      "tagline": "Ship faster with instant preview environments",
+      "description": "Spin up ephemeral full-stack environments for every pull request in under 30 seconds. Free tier available for open-source maintainers.",
+      "cta_text": "Try Acme Free",
+      "cta_url": "https://example.com/acme-devtools",
+      "badge": "Sponsored"
+    }
+  ]
+}

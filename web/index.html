@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Daily Tech, Science & Hackathon Radar — Curated <24h tech & science breakthroughs plus verified upcoming hackathons, delivered free every morning at 8:00 AM IST.">
+  <title>Daily Tech, Science &amp; Hackathon Radar — 8:00 AM IST Briefing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Daily Tech, Science & Hackathon Radar Home">
+        <span class="brand-mark" aria-hidden="true">◉</span>
+        <span class="brand-name">Radar Daily</span>
+      </a>
+      <nav class="header-nav" aria-label="Primary navigation">
+        <a href="#what-you-get">What You Get</a>
+        <a href="#sample-issue">Sample Issue</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#subscribe" class="nav-cta">Subscribe Free</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero & Signup -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Delivered daily at 8:00 AM IST (02:30 UTC) · 100% Free
+          </div>
+          <h1>
+            Signal-first <span class="gradient-text">Tech, Science</span> &amp;
+            <span class="gradient-text">Hackathon</span> Radar.
+          </h1>
+          <p class="hero-subtitle">
+            Skip the doomscroll. Every morning at 8:00 AM IST, get one crisp, zero-fluff email
+            covering fresh &lt;24h engineering news, peer-reviewed science breakthroughs, and verified
+            upcoming hackathons with live links and deadlines.
+          </p>
+
+          <!--
+            Configure your serverless proxy endpoint below (e.g. a Cloudflare Worker
+            forwarding safely to Brevo or Resend) via `data-api-url` or window.RADAR_CONFIG.apiUrl.
+            Never place private API keys in frontend HTML/JS.
+          -->
+          <form
+            id="signup-form"
+            class="signup-card"
+            data-api-url="https://your-worker.your-subdomain.workers.dev/subscribe"
+            novalidate
+          >
+            <label for="email-input" class="sr-only">Email address</label>
+            <div class="input-group">
+              <input
+                id="email-input"
+                name="email"
+                type="email"
+                inputmode="email"
+                autocomplete="email"
+                placeholder="you@domain.com"
+                required
+                aria-describedby="form-feedback"
+              >
+              <button type="submit" id="submit-btn" class="btn-primary">
+                <span class="btn-label">Join Free</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+            </div>
+            <div class="form-meta">
+              <span>✓ Curated &lt;24h sources</span>
+              <span>✓ Live HTTP-200 verified links</span>
+              <span>✓ 1-click unsubscribe</span>
+            </div>
+            <div
+              id="form-feedback"
+              class="form-feedback"
+              role="status"
+              aria-live="polite"
+            ></div>
+          </form>
+        </div>
+
+        <!-- Sample Issue Preview Card -->
+        <aside id="sample-issue" class="preview-wrapper" aria-label="Sample newsletter issue preview">
+          <div class="preview-card">
+            <div class="preview-chrome">
+              <div class="chrome-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="chrome-title">Sample Morning Issue · 08:00 AM IST</span>
+            </div>
+
+            <div class="preview-header">
+              <p class="preview-kicker">DAILY TECH, SCIENCE &amp; HACKATHON RADAR</p>
+              <h2>Open-Weight Reasoning, Room-Temp Quantum Chips &amp; Global AI Sprints</h2>
+              <p class="preview-intro">
+                Five minutes to catch up on everything that shipped, published, or opened registration
+                in the last 24 hours.
+              </p>
+            </div>
+
+            <div class="preview-sections">
+              <!-- Tech Section -->
+              <section class="preview-section">
+                <div class="section-tag tag-tech">01 · TECH &amp; ENGINEERING</div>
+                <article class="preview-item">
+                  <h3>Linux 6.x Scheduler Cuts Tail Latency for Multi-Tenant Containers</h3>
+                  <p>Kernel maintainers land lock-free runqueue balancing for bursty serverless workloads.</p>
+                  <p class="why-matters"><strong>Why it matters:</strong> Lower p99 CPU throttling without changing container limits.</p>
+                </article>
+              </section>
+
+              <!-- Science Section -->
+              <section class="preview-section">
+                <div class="section-tag tag-science">02 · SCIENCE BREAKTHROUGHS</div>
+                <article class="preview-item">
+                  <h3>Photonic Interconnects Demonstrate Sub-Femtojoule Chip-to-Chip Links</h3>
+                  <p>Silicon-nitride waveguides pack 1.6 Tbps across standard foundry CMOS dies.</p>
+                  <p class="why-matters"><strong>Why it matters:</strong> Breaks the copper memory wall bottlenecking AI cluster scaling.</p>
+                </article>
+              </section>
+
+              <!-- Hackathons Section -->
+              <section class="preview-section">
+                <div class="section-tag tag-hack">03 · VERIFIED HACKATHONS</div>
+                <article class="preview-item">
+                  <h3>Global Agentic Systems Buildathon</h3>
+                  <div class="hack-badges">
+                    <span class="badge">⏰ Deadline: May 18</span>
+                    <span class="badge">🌍 Online / Global</span>
+                    <span class="badge">🏆 $50,000 Pool</span>
+                  </div>
+                  <p>48-hour sprint building verifiable developer tools and local-first workflows.</p>
+                </article>
+              </section>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Value Props -->
+    <section id="what-you-get" class="features-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">WHAT YOU GET</p>
+          <h2>Built for builders, researchers, and weekend shippers.</h2>
+          <p>Every link is fetched fresh, checked for live HTTP 200 status, and deduplicated before it ever reaches your inbox.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon icon-tech" aria-hidden="true">⚡</div>
+            <h3>&lt;24h Tech &amp; AI Signal</h3>
+            <p>
+              Aggregated from Hacker News, Ars Technica, MIT Tech Review, and TechCrunch. Ranked for
+              technical depth with a concise "Why it matters" takeaway.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-science" aria-hidden="true">🔬</div>
+            <h3>Frontier Science Digests</h3>
+            <p>
+              Fresh discoveries from Nature News, Quanta Magazine, ScienceDaily, and Phys.org —
+              distilled without clickbait headlines.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-hack" aria-hidden="true">🚀</div>
+            <h3>Verified Upcoming Hackathons</h3>
+            <p>
+              Active hackathons pulled from Devpost and MLH with expired deadlines automatically
+              filtered out, complete with prize pools and locations.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-shield" aria-hidden="true">🛡️</div>
+            <h3>Zero Spam, Zero Dead Links</h3>
+            <p>
+              Previously sent URLs are tracked so you never read repeats, and every link passes an
+              automated availability check before publishing.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="pipeline-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">OPEN &amp; ZERO-COST ARCHITECTURE</p>
+          <h2>Automated end-to-end on free developer infrastructure.</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">01</span>
+            <h3>Fetch &amp; Verify</h3>
+            <p>GitHub Actions wakes at 02:30 UTC, pulls RSS, HN, Devpost &amp; MLH feeds, and filters out stale or broken URLs.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">02</span>
+            <h3>Curate &amp; Summarize</h3>
+            <p>Gemini 2.5 Flash (with Groq &amp; deterministic fallbacks) selects top stories while strictly preserving source URLs.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">03</span>
+            <h3>Deliver at 8:00 AM IST</h3>
+            <p>Renders a responsive HTML + plain-text email and dispatches via Brevo or Resend straight to your inbox.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section id="subscribe" class="cta-banner">
+      <div class="container cta-inner">
+        <div>
+          <h2>Start your morning with the Radar.</h2>
+          <p>One focused issue at 8:00 AM IST. No noise, no tracking pixels, unsubscribe anytime.</p>
+        </div>
+        <a href="#top" class="btn-secondary" id="scroll-to-signup">Subscribe Free ↑</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="unsubscribe">
+    <div class="container footer-inner">
+      <p>
+        <strong>Daily Tech, Science &amp; Hackathon Radar</strong> · Open-source automated briefing.
+      </p>
+      <p class="footer-note">
+        Unsubscribe links are included in every issue footer. No credentials are stored in this static page.
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    /**
+     * Optional override for deployment environments.
+     * Set `apiUrl` to your deployed Cloudflare Worker / serverless signup proxy URL.
+     */
+    window.RADAR_CONFIG = window.RADAR_CONFIG || {
+      apiUrl: ""
+    };
+
+    (function () {
+      const form = document.getElementById("signup-form");
+      const emailInput = document.getElementById("email-input");
+      const submitBtn = document.getElementById("submit-btn");
+      const feedback = document.getElementById("form-feedback");
+      const scrollCta = document.getElementById("scroll-to-signup");
+
+      const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+      function setFeedback(type, message) {
+        feedback.className = "form-feedback " + (type ? "is-" + type : "");
+        feedback.textContent = message;
+      }
+
+      function setLoading(isLoading) {
+        submitBtn.disabled = isLoading;
+        submitBtn.classList.toggle("is-loading", isLoading);
+        emailInput.disabled = isLoading;
+      }
+
+      function getApiUrl() {
+        const configured = (window.RADAR_CONFIG && window.RADAR_CONFIG.apiUrl) || "";
+        const attrUrl = form.getAttribute("data-api-url") || "";
+        return (configured || attrUrl).trim();
+      }
+
+      function isPlaceholderUrl(url) {
+        return !url || url.includes("your-worker.your-subdomain.workers.dev");
+      }
+
+      if (scrollCta) {
+        scrollCta.addEventListener("click", function (event) {
+          event.preventDefault();
+          emailInput.scrollIntoView({ behavior: "smooth", block: "center" });
+          setTimeout(function () { emailInput.focus(); }, 300);
+        });
+      }
+
+      emailInput.addEventListener("input", function () {
+        if (feedback.classList.contains("is-error")) {
+          setFeedback("", "");
+        }
+      });
+
+      form.addEventListener("submit", async function (event) {
+        event.preventDefault();
+        const email = emailInput.value.trim();
+
+        if (!email || !EMAIL_REGEX.test(email)) {
+          setFeedback("error", "Please enter a valid email address (e.g., alex@example.com).");
+          emailInput.focus();
+          return;
+        }
+
+        const apiUrl = getApiUrl();
+        if (isPlaceholderUrl(apiUrl)) {
+          setFeedback(
+            "error",
+            "Signup endpoint is not configured yet. Deploy the Cloudflare Worker proxy from README.md and update data-api-url."
+          );
+          return;
+        }
+
+        setLoading(true);
+        setFeedback("", "");
+
+        try {
+          const response = await fetch(apiUrl, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "Accept": "application/json"
+            },
+            body: JSON.stringify({ email: email })
+          });
+
+          let payload = {};
+          try {
+            payload = await response.json();
+          } catch (_) {
+            payload = {};
+          }
+
+          if (!response.ok) {
+            const errorMsg =
+              payload.error ||
+              payload.message ||
+              "Subscription failed (" + response.status + "). Please try again.";
+            throw new Error(errorMsg);
+          }
+
+          form.reset();
+          setFeedback(
+            "success",
+            payload.message || "You're on the list! Watch your inbox at 8:00 AM IST."
+          );
+        } catch (err) {
+          setFeedback(
+            "error",
+            err && err.message ? err.message : "Network error. Please try again in a moment."
+          );
+        } finally {
+          setLoading(false);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
