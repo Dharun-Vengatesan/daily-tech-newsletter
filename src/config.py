@@ -12,6 +12,7 @@ BASE_DIR: Path = Path(__file__).resolve().parent.parent
 DATA_DIR: Path = BASE_DIR / "data"
 TEMPLATES_DIR: Path = BASE_DIR / "templates"
 SENT_URLS_PATH: Path = DATA_DIR / "sent_urls.json"
+LAST_SEND_PATH: Path = DATA_DIR / "last_send.json"
 SPONSORS_PATH: Path = DATA_DIR / "sponsors.json"
 PORTAL_SNAPSHOT_PATH: Path = DATA_DIR / "portal_snapshot.json"
 PORTAL_ARCHIVE_PATH: Path = DATA_DIR / "archive.json"
@@ -91,6 +92,7 @@ class Config:
     DATA_DIR = DATA_DIR
     TEMPLATES_DIR = TEMPLATES_DIR
     SENT_URLS_PATH = SENT_URLS_PATH
+    LAST_SEND_PATH = LAST_SEND_PATH
     SPONSORS_PATH = SPONSORS_PATH
     PORTAL_SNAPSHOT_PATH = PORTAL_SNAPSHOT_PATH
     PORTAL_ARCHIVE_PATH = PORTAL_ARCHIVE_PATH

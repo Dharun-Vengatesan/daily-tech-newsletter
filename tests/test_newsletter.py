@@ -1241,6 +1241,7 @@ class TestMainOrchestration:
         sent_cache.write_text('{"updated_at": null, "urls": []}\n', encoding="utf-8")
 
         monkeypatch.setattr(config, "DRY_RUN", False)
+        monkeypatch.setattr(config, "LAST_SEND_PATH", tmp_path / "last_send.json")
         monkeypatch.setattr(
             cli_main,
             "load_sent_urls",

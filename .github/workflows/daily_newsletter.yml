@@ -2,8 +2,11 @@ name: Daily Tech, Science & Hackathon Radar
 
 on:
   schedule:
-    # 02:30 UTC == 08:00 AM IST daily
-    - cron: '30 2 * * *'
+    # Primary: 02:30 UTC == 08:00 AM IST daily.
+    # Retries at 03:30 and 04:30 UTC in case GitHub delays or drops the primary
+    # slot. A retry exits early when data/last_send.json shows today's issue
+    # was already sent.
+    - cron: '30 2,3,4 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -64,10 +67,10 @@ jobs:
       - name: Commit updated cache and portal data
         if: ${{ inputs.dry_run != true }}
         run: |
-          if [ -n "$(git status --porcelain data/sent_urls.json data/portal_snapshot.json data/archive.json)" ]; then
+          if [ -n "$(git status --porcelain data/sent_urls.json data/portal_snapshot.json data/archive.json data/last_send.json)" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/sent_urls.json data/portal_snapshot.json data/archive.json
+            git add data/sent_urls.json data/portal_snapshot.json data/archive.json data/last_send.json
             git commit -m "chore: update sent_urls and portal data [skip ci]"
             git push
           else

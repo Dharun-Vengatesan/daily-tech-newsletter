@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 from datetime import datetime, timedelta, timezone
+import json
 import logging
 import sys
 from pathlib import Path
@@ -26,6 +27,50 @@ def _configure_logging(verbose: bool = False) -> None:
         format="%(asctime)s | %(levelname)-8s | %(name)s | %(message)s",
         datefmt="%Y-%m-%d %H:%M:%S",
     )
+
+
+IST = timezone(timedelta(hours=5, minutes=30))
+
+
+def _today_ist() -> str:
+    """Return today's date in IST as YYYY-MM-DD."""
+    return datetime.now(timezone.utc).astimezone(IST).date().isoformat()
+
+
+def _last_send_path() -> Path:
+    """Resolve the last-send marker path from live config (tests may patch it)."""
+    try:
+        from src import config as cfg
+    except Exception:
+        return Path("data") / "last_send.json"
+    return Path(getattr(cfg, "LAST_SEND_PATH", Path("data") / "last_send.json"))
+
+
+def _load_last_send_date() -> str:
+    """Read the IST date of the last successful send, or an empty string."""
+    target = _last_send_path()
+    if not target.exists():
+        return ""
+    try:
+        data = json.loads(target.read_text(encoding="utf-8"))
+    except Exception:
+        return ""
+    if isinstance(data, dict):
+        value = data.get("last_sent_date")
+        return value.strip() if isinstance(value, str) else ""
+    return ""
+
+
+def _save_last_send(subject: str) -> None:
+    """Record today's IST date after a successful delivery."""
+    target = _last_send_path()
+    target.parent.mkdir(parents=True, exist_ok=True)
+    payload = {
+        "last_sent_date": _today_ist(),
+        "sent_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "subject": subject,
+    }
+    target.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
 
 
 def _get_config_dry_run() -> bool:
@@ -243,6 +288,11 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         help="Disable LLM curation and force deterministic fallback selection.",
     )
     parser.add_argument(
+        "--force-send",
+        action="store_true",
+        help="Send even if today's issue was already sent (bypasses the duplicate-send guard).",
+    )
+    parser.add_argument(
         "-v",
         "--verbose",
         action="store_true",
@@ -259,6 +309,16 @@ def run_pipeline(args: argparse.Namespace) -> int:
         not args.skip_http_check,
         not args.no_llm,
     )
+
+    if not dry_run and not args.force_send:
+        already_sent_on = _load_last_send_date()
+        if already_sent_on == _today_ist():
+            logger.info(
+                "Skipping run: today's issue was already sent (last_sent_date=%s IST). "
+                "Use --force-send to send again.",
+                already_sent_on,
+            )
+            return 0
 
     sent_urls = load_sent_urls()
     logger.info("Loaded %d previously sent URLs from cache.", len(sent_urls))
@@ -345,6 +405,10 @@ def run_pipeline(args: argparse.Namespace) -> int:
         dry_run=dry_run,
     )
     logger.info("Delivery result: %s", delivery_result)
+
+    if not dry_run and delivery_result.get("status") == "sent":
+        _save_last_send(subject)
+        logger.info("Recorded last send date %s (IST) in %s", _today_ist(), _last_send_path())
 
     included_urls = [
         str(url).strip()

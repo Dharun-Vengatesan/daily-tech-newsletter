@@ -132,7 +132,7 @@ python main.py --dry-run --no-llm --skip-http-check --output-html preview.html
 
 ## GitHub Actions & Secrets Configuration
 
-The workflow in [`.github/workflows/daily_newsletter.yml`](.github/workflows/daily_newsletter.yml) runs automatically every day at `02:30 UTC` (**8:00 AM IST**) and supports manual runs via **Actions → Daily Tech, Science & Hackathon Radar → Run workflow** (including a `dry_run` checkbox that uploads `preview.html` as a workflow artifact).
+The workflow in [`.github/workflows/daily_newsletter.yml`](.github/workflows/daily_newsletter.yml) runs automatically every day at `02:30 UTC` (**8:00 AM IST**), with retry slots at `03:30` and `04:30 UTC` in case GitHub delays or drops the primary run. A retry exits early when `data/last_send.json` shows today's issue was already sent (use `python main.py --force-send` to send again on purpose). It also supports manual runs via **Actions → Daily Tech, Science & Hackathon Radar → Run workflow** (including a `dry_run` checkbox that uploads `preview.html` as a workflow artifact).
 
 Add the following secrets in your GitHub repository under **Settings → Secrets and variables → Actions**:
 
