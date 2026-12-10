@@ -1,6 +1,101 @@
 {
-  "updated_at": "2026-12-09T06:38:32Z",
+  "updated_at": "2026-12-10T04:51:27Z",
   "editions": [
+    {
+      "edition_date": "2026-12-10",
+      "generated_at": "2026-12-10T04:51:27Z",
+      "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition)",
+      "intro_note": "Welcome to today's edition of the Daily Tech, Science & Hackathon Radar. We bring you top stories highlighting India's expanding global capability centres, major enterprise milestones, and key technical developments.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "India GCC exports to jump 2.6x to $260B by FY31, workforce to reach 3.4M",
+          "summary": "India's Global Capability Centres are experiencing rapid expansion as international companies pivot toward high-value operations in the country. Industry projections indicate that export revenues will surge significantly over the next five years while creating millions of specialized technology jobs.",
+          "why_it_matters": "This structural shift highlights India's transition into a global powerhouse for advanced engineering, enterprise R&D, and strategic technical leadership.",
+          "metric_badge": "$260B by FY31",
+          "region_tag": "Pan-India",
+          "source_name": "YourStory",
+          "url": "https://yourstory.com/2026/12/india-gcc-exports-to-jump-26x-to-260b-by-fy31-jobs-to-grow-slower-report"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹1,999.7 Cr",
+            "stat_label": "Secondary Sale • Open Market",
+            "headline": "Elevation Capital sells Paytm shares worth nearly ₹2,000 Cr via block deals",
+            "one_line_hook": "Venture capital firm Elevation Capital offloaded a major stake in Paytm through multiple open-market transactions.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/elevation-capital-again-sells-paytm-shares-worth-nearly-%e2%82%b92000-cr/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹136 Cr",
+            "stat_label": "Logistics Stake • Block Deal",
+            "headline": "Accel offloads ₹136 Cr stake in logistics unicorn BlackBuck",
+            "one_line_hook": "Early backer Accel India successfully sold 27 lakh shares of BlackBuck through a strategic block deal.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/accel-offloads-%e2%82%b9136-cr-stake-in-blackbuck-via-block-deal/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "35%",
+            "stat_label": "Agricultural Target • By 2030",
+            "headline": "Karnataka aims to capture significant share of India's cashew value addition",
+            "one_line_hook": "Agricultural experts emphasize that strategic processing of cashew crops can transform barren land into highly profitable farms.",
+            "region_tag": "Karnataka",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/news/national/karnataka/cashew-can-turn-barren-land-into-profitable-farms-say-experts/article71795972.ece"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹3,127 Cr",
+            "stat_label": "Market Valuation • BSE Listing",
+            "headline": "Swara Baby Products makes flat market debut on stock exchanges",
+            "one_line_hook": "The company recorded a modest listing on major stock exchanges following its initial public offering.",
+            "region_tag": "Pan-India",
+            "source_name": "YourStory",
+            "url": "https://yourstory.com/2026/12/swara-baby-products-stock-make-flat-debut-slips-over-1-percent-listing"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "Paytm achieves sustained profitability in milestone fiscal year",
+            "one_line_hook": "Paytm successfully transitioned its financial trajectory over consecutive quarters to secure a profitable operating year.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/paytms-year-of-profits-youtubes-voice-police-more/"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Maharashtra mandates free sanitary pads and hygiene facilities in all schools",
+            "one_line_hook": "Educational institutions must now provide dedicated menstrual hygiene resources alongside awareness posters and booklets.",
+            "region_tag": "Maharashtra",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-makes-free-pads-menstrual-hygiene-facilities-mandatory-in-all-schools/article71796970.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Health Ministry issues strict registration mandate for stem cell therapy facilities",
+            "one_line_hook": "Facilities administering stem cell treatments for autism must register through official health portals before January 30.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/health/health-ministry-mandates-registration-of-facilities-that-administered-stem-cell-therapy-for-autism-before-january-30/article71795312.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Telangana steps up public health surveillance amid regional Nipah virus alerts",
+            "one_line_hook": "State authorities established a round-the-clock control room and intensified monitoring protocols to manage suspected cases.",
+            "region_tag": "Telangana",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/news/national/telangana/two-nipah-related-deaths-in-telanganas-jagtial-results-of-two-more-deceased-awaited-428-contacts-under-watch/article71790471.ece"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-09",
       "generated_at": "2026-12-09T06:38:32Z",
