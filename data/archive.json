@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-12-10T04:51:27Z",
+  "updated_at": "2026-12-11T18:30:39Z",
   "editions": [
+    {
+      "edition_date": "2026-12-11",
+      "generated_at": "2026-12-11T18:30:39Z",
+      "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition)",
+      "intro_note": "Welcome to today's edition of the radar. We highlight major developments across the Indian technology and startup ecosystems, balanced with pivotal international breakthroughs and top hackathon deadlines.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "GTA 6 wins Game of the Year 2026, becomes the most decorated title in The Game Awards history with 10 wins",
+          "summary": "GTA 6 has won Game of the Year at The Game Awards 2026, taking its total to 10 awards and making it the most decorated game in the event's history. Rockstar's title won eight awards at the latest ceremony, including Best Direction and Best Narrative.",
+          "why_it_matters": "This unprecedented sweep sets a new benchmark for narrative scale and technical execution in modern game development.",
+          "metric_badge": "10 Awards",
+          "region_tag": "Pan-India",
+          "source_name": "Livemint Tech",
+          "url": "https://www.livemint.com/technology/gta-6-wins-game-of-the-year-2026-becomes-the-most-decorated-title-in-the-game-awards-history-with-10-wins-11797011464456.html"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "$30M",
+            "stat_label": "Series C • ₹250 Cr",
+            "headline": "Fintech startup TBX raises $30M in Series C round led by Unbound",
+            "one_line_hook": "TBX will use the fresh capital to scale its trade finance operations and build AI-led cash intelligence for global treasurers.",
+            "region_tag": "Pan-India",
+            "source_name": "YourStory",
+            "url": "https://yourstory.com/2026/12/fintech-startup-tbx-raises-30m-in-series-c-round-led-by-unbound"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "4.41X",
+            "stat_label": "IPO Subscription",
+            "headline": "[Update] InCred IPO Closes With 4.41X Oversubscription",
+            "one_line_hook": "InCred Holdings successfully closed its public offering following strong institutional interest and heavy bidding on the final day.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "Sachin Bansal's Navi turns profitable ahead of IPO as revenue doubles",
+            "one_line_hook": "The Bengaluru-based fintech posted a consolidated net profit of Rs 131 crore in H1 FY27 after two consecutive years of losses.",
+            "region_tag": "Bengaluru",
+            "source_name": "YourStory",
+            "url": "https://yourstory.com/2026/12/sachin-bansals-navi-turns-profitable-ahead-of-ipo-as-revenue-doubles"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Indian Army-made Chinese-to-English AI tech showcased at defence exhibition",
+            "one_line_hook": "The indigenous artificial intelligence tool developed by the Indian Army was prominently displayed at a recent defence tech exhibition.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/indian-army-made-chinese-to-english-ai-tech-showcased-at-defence-exhibition-11797005228111.html"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "HLL’s HINDLABS introduces affordable AI-enabled MRI scans at government medical college",
+            "one_line_hook": "The new facility integrates advanced GE 1.5 Tesla MRI systems to deliver cost-effective diagnostic healthcare services.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/news/national/hlls-hindlabs-introduces-affordable-ai-enabled-mri-scans-at-government-medical-college/article71804057.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "How bird flu spreads to mammals: A molecular clue to how new variants emerge",
+            "one_line_hook": "Scientists at the Indian Institute of Science have uncovered crucial molecular mechanisms driving cross-species virus transmission.",
+            "region_tag": "IISc · Bengaluru",
+            "source_name": "Phys.org",
+            "url": "https://phys.org/news/2026-12-bird-flu-mammals-molecular-clue.html"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-10",
       "generated_at": "2026-12-10T04:51:27Z",
