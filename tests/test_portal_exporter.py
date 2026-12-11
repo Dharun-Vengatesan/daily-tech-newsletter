@@ -13,7 +13,8 @@ from src.portal_exporter import build_portal_snapshot, write_portal_files
 def test_portal_keeps_already_emailed_active_hackathons_and_sanitizes_teaser(
     tmp_path: Path,
 ) -> None:
-    now = datetime(2026, 12, 9, 6, 0, 0, tzinfo=timezone.utc)
+    # Keep anchor synced with wall clock because validator.validate_items uses utcnow.
+    now = datetime.now(timezone.utc).replace(microsecond=0)
     sent_hack_url = "https://bengaluru-live.devfolio.co/"
 
     # Simulate raw items where the hackathon was already filtered out of `validated_email_items`

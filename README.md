@@ -202,6 +202,8 @@ The `web/` portal provides:
    npx wrangler secret put SENDER_EMAIL
    npx wrangler secret put OWNER_EMAIL
    npx wrangler secret put AUTH_SECRET
+   # Optional: makes Cloudflare Cron trigger GitHub Actions reliably at 8:00 AM IST:
+   npx wrangler secret put GITHUB_DISPATCH_TOKEN
    ```
 3. Deploy live:
    ```bash

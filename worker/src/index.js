@@ -577,8 +577,41 @@ export async function handleRequest(request, env, fetchImpl = fetch) {
   }
 }
 
+export async function handleScheduled(event, env, fetchImpl = fetch) {
+  const token = (env.GITHUB_DISPATCH_TOKEN || env.GITHUB_TOKEN || "").trim();
+  const repo = (env.GITHUB_REPO || "Dharun-Vengatesan/daily-tech-newsletter").trim();
+  const workflowFile = (env.GITHUB_WORKFLOW_FILE || "daily_newsletter.yml").trim();
+  const ref = (env.GITHUB_REF || "main").trim();
+
+  if (!token) {
+    return { triggered: false, reason: "GITHUB_DISPATCH_TOKEN not configured" };
+  }
+
+  const dispatchUrl = `https://api.github.com/repos/${repo}/actions/workflows/${workflowFile}/dispatches`;
+  const resp = await fetchImpl(dispatchUrl, {
+    method: "POST",
+    headers: {
+      Authorization: `Bearer ${token}`,
+      Accept: "application/vnd.github+json",
+      "Content-Type": "application/json",
+      "User-Agent": "IndiaRadarPortalWorker/1.0",
+    },
+    body: JSON.stringify({ ref, inputs: { dry_run: false } }),
+  });
+
+  if (!resp.ok) {
+    const detail = await resp.text();
+    throw new Error(`GitHub workflow_dispatch failed (${resp.status}): ${detail.slice(0, 200)}`);
+  }
+
+  return { triggered: true, repo, workflowFile, ref, cron: event?.cron || "" };
+}
+
 export default {
   async fetch(request, env) {
     return handleRequest(request, env, fetch);
+  },
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(handleScheduled(event, env, fetch));
   },
 };

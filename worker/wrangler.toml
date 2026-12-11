@@ -6,8 +6,15 @@ compatibility_date = "2026-06-01"
 directory = "../web"
 binding = "ASSETS"
 
+[triggers]
+# 02:30 UTC == 08:00 AM IST daily — reliable edge trigger for GitHub workflow_dispatch
+crons = ["30 2 * * *"]
+
 [vars]
 SENDER_NAME = "Daily Tech, Science & Hackathon Radar"
+GITHUB_REPO = "Dharun-Vengatesan/daily-tech-newsletter"
+GITHUB_WORKFLOW_FILE = "daily_newsletter.yml"
+GITHUB_REF = "main"
 # Configure public raw URL or upload snapshot to KV (recommended for private repos)
 PORTAL_SNAPSHOT_URL = "https://raw.githubusercontent.com/Dharun-Vengatesan/daily-tech-newsletter/main/data/portal_snapshot.json"
 PORTAL_ARCHIVE_URL = "https://raw.githubusercontent.com/Dharun-Vengatesan/daily-tech-newsletter/main/data/archive.json"
@@ -24,5 +31,6 @@ PORTAL_ARCHIVE_URL = "https://raw.githubusercontent.com/Dharun-Vengatesan/daily-
 # - AUTH_SECRET     (Random 32+ char secret for HMAC cookies & OTP signing)
 # - OWNER_EMAIL     (Your email to receive sponsor / featured-hackathon inquiries)
 # Optional:
-# - ALLOWED_ORIGIN  (If hosting web/ separately on GitHub Pages)
-# - GITHUB_TOKEN    (If using a private GitHub repo for portal JSON)
+# - ALLOWED_ORIGIN        (If hosting web/ separately on GitHub Pages)
+# - GITHUB_DISPATCH_TOKEN (Fine-grained PAT with Actions: Read & Write so Cloudflare Cron triggers daily_newsletter.yml reliably at 8:00 AM IST)
+# - GITHUB_TOKEN          (If using a private GitHub repo for portal JSON)

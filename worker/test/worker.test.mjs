@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { handleRequest } from "../src/index.js";
+import { handleRequest, handleScheduled } from "../src/index.js";
 
 const BASE_ENV = {
   EMAIL_API_KEY: "test-brevo-api-key",
@@ -241,4 +241,35 @@ test("POST /api/login blocks non-subscribers and emails OTP to active subscriber
   assert.equal(okRes.status, 200);
   const okJson = await okRes.json();
   assert.equal(okJson.requiresOtp, true);
+});
+
+test("handleScheduled triggers GitHub workflow_dispatch when GITHUB_DISPATCH_TOKEN is set", async () => {
+  const skipped = await handleScheduled({ cron: "30 2 * * *" }, BASE_ENV, async () => {
+    throw new Error("Should not fetch without token");
+  });
+  assert.equal(skipped.triggered, false);
+
+  let calledUrl = "";
+  let calledPayload = null;
+  const result = await handleScheduled(
+    { cron: "30 2 * * *" },
+    {
+      ...BASE_ENV,
+      GITHUB_DISPATCH_TOKEN: "ghp-test-dispatch-token",
+      GITHUB_REPO: "Dharun-Vengatesan/daily-tech-newsletter",
+      GITHUB_WORKFLOW_FILE: "daily_newsletter.yml",
+      GITHUB_REF: "main",
+    },
+    async (url, init = {}) => {
+      calledUrl = String(url);
+      calledPayload = JSON.parse(init.body);
+      return new Response(null, { status: 204 });
+    }
+  );
+  assert.equal(result.triggered, true);
+  assert.equal(
+    calledUrl,
+    "https://api.github.com/repos/Dharun-Vengatesan/daily-tech-newsletter/actions/workflows/daily_newsletter.yml/dispatches"
+  );
+  assert.deepEqual(calledPayload, { ref: "main", inputs: { dry_run: false } });
 });
