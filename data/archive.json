@@ -1,6 +1,73 @@
 {
-  "updated_at": "2026-12-11T18:30:39Z",
+  "updated_at": "2026-12-13T16:23:35Z",
   "editions": [
+    {
+      "edition_date": "2026-12-13",
+      "generated_at": "2026-12-13T16:23:35Z",
+      "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition)",
+      "intro_note": "Welcome to today's edition of the Daily Tech, Science & Hackathon Radar (India Edition). We bring you critical updates spanning new government mandates for messaging apps, cutting-edge solar plasma physics research from Indian scientists, and top developer challenges across the country.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "WhatsApp Introduces 'Scam Alert' Feature in Collaboration With SEBI and Meta",
+          "summary": "To effectively combat the rising wave of financial fraud, SEBI and Meta have introduced a new Scam Alert feature on WhatsApp. The messaging platform has rolled out native tools that enable everyday users to easily identify and flag malicious investment schemes.",
+          "why_it_matters": "This collaboration marks a critical regulatory step in safeguarding millions of Indian retail investors from sophisticated digital financial scams.",
+          "metric_badge": "Major Release",
+          "region_tag": "Pan-India",
+          "source_name": "Livemint Tech",
+          "url": "https://www.livemint.com/technology/whatsapps-new-scam-alert-feature-flags-investment-scams-how-to-protect-yourself-from-losing-money-11797171497358.html"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹26 Cr",
+            "stat_label": "Fintech Cybersecurity Fraud",
+            "headline": "CBI Arrests Three Individuals Linked to AI-Enabled Cyberattack on Fintech Platform",
+            "one_line_hook": "The Central Bureau of Investigation successfully apprehended three suspects involved in a sophisticated financial breach.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/cbi-nabs-three-over-%e2%82%b926-cr-hack-at-a-fintech-platform/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "20%",
+            "stat_label": "Traffic Congestion Reduction",
+            "headline": "Delhi Categorises Busiest Traffic Corridors to Optimise Commute Times Under ITMS",
+            "one_line_hook": "Authorities have assigned specific performance targets across 42 key corridors to streamline urban mobility.",
+            "region_tag": "New Delhi",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/news/cities/Delhi/delhis-busiest-traffic-corridors-categorised-to-cut-waiting-time-by-up-to-20-under-itms/article71807812.ece"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "Government Mandates Strict SIM Binding for Messaging Apps Starting January 1",
+            "one_line_hook": "New messaging accounts will require mandatory SIM binding, while existing users will transition through automated verification.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/sim-binding-mandatory-for-new-whatsapp-other-messaging-app-accounts-from-jan-1-existing-users-face-phased-logout-11797089343829.html"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Indian Institute of Astrophysics Uncovers Mechanism Behind Rapid Solar Jet Rotation",
+            "one_line_hook": "Recent studies explain why narrow jets of magnetised plasma ejected from the sun's chromosphere appear to spin rapidly.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Science",
+            "url": "https://www.thehindu.com/todays-paper/tp-national/tp-karnataka/iia-study-finds-why-jet-like-structures-in-the-suns-atmosphere-often-appear-to-spin-rapidly/article71810871.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Rare Pre-Collision Turtle Fossil Discovered in Karnataka",
+            "one_line_hook": "An ancient turtle skull found in Karnataka belongs to a period before the Indian subcontinent collided with Asia.",
+            "region_tag": "Karnataka",
+            "source_name": "The Hindu Science",
+            "url": "https://www.thehindu.com/sci-tech/science/turtle-fossil-found-in-karnataka-is-from-before-india-was-part-of-asia/article71810417.ece"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-11",
       "generated_at": "2026-12-11T18:30:39Z",
