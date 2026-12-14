@@ -1,6 +1,97 @@
 {
-  "updated_at": "2026-12-13T16:23:35Z",
+  "updated_at": "2026-12-14T17:49:44Z",
   "editions": [
+    {
+      "edition_date": "2026-12-14",
+      "generated_at": "2026-12-14T17:49:44Z",
+      "issue_title": "India Tech, Science & Hackathon Radar — Dec 14, 2026",
+      "intro_note": "Good morning! Today's India-first briefing distills 9 curated tech and science signals alongside 4 upcoming hackathons with verified links and deadlines.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+          "summary": "GitHub Sponsors is still not paying thousands of dollars to open source devs highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News. Teams building in Global can watch how this milestone shifts tooling, deployment economics, and ecosystem adoption.",
+          "why_it_matters": "Teams building in Global can watch how this milestone shifts tooling, deployment economics, and ecosystem adoption.",
+          "metric_badge": "1356 pts HN Engagement",
+          "region_tag": "Global",
+          "source_name": "Hacker News",
+          "url": "https://tadhglewis.dev/github-sponsors-not-paid/"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹254 Cr",
+            "stat_label": "INR Milestone",
+            "headline": "Nexus Venture Partners Sells Delhivery Shares Worth ₹254 Cr",
+            "one_line_hook": "Nexus Venture Partners Sells Delhivery Shares Worth ₹254 Cr highlights active engineering and product momentum across Pan-India ecosystems, detailed in Inc42.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/nexus-venture-partners-sells-delhivery-shares-worth-%e2%82%b9254-cr/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "105 pts",
+            "stat_label": "Signal Score",
+            "headline": "Another Microsoft outage? Azure glitch affects 365 apps - Teams, Outlook and OneDrive",
+            "one_line_hook": "Microsoft Teams, Outlook and OneDrive face disruptions due to an Azure Front Door networking glitch affecting Microsoft 365 services.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/another-microsoft-outage-azure-glitch-affects-365-apps-teams-outlook-and-onedrive-11797266301638.html"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "Beyond the outage: What India's startups and businesses must learn about tech dependence and digital resilience",
+            "one_line_hook": "Digital resilience must be a leadership priority.",
+            "region_tag": "Pan-India",
+            "source_name": "YourStory",
+            "url": "https://yourstory.com/2026/12/beyond-the-outage-what-startups-must-learn-tech-dependence-digital-resilience"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Microsoft says network-level issue identified in West Europe impacting Microsoft 365 services",
+            "one_line_hook": "‘The majority of ​reports on ⁠Microsoft 365 ‌services have been from ‌Europe.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/technology/microsoft-says-network-level-issue-identified-in-west-europe-impacting-microsoft-365-services/article71815209.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Vandalur tiger: Do conflict carnivores belong in rescue facilities?",
+            "one_line_hook": "New research covered in The Hindu Science examines Vandalur tiger: Do conflict carnivores belong in rescue facilities? and its implications across Pan-India scientific communities.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Science",
+            "url": "https://www.thehindu.com/sci-tech/energy-and-environment/vandalur-tiger-do-conflict-carnivores-belong-in-rescue-facilities/article71813332.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Microsoft Azure outage disrupts flights, payments in India, showing cloud’s perils",
+            "one_line_hook": "IndiGo cancelled hundreds of flights, while Kotak Mahindra Bank temporarily suspended some services due to a Microsoft Azure outage.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/azure-outage-disrupts-flights-payments-in-india-showing-cloud-perils-11797249461321.html"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Supreme Court slams Tamil Nadu pollution board, orders immediate closure of 198 tanneries polluting Palar river",
+            "one_line_hook": "New research covered in The Hindu Sci-Tech examines Supreme Court slams Tamil Nadu pollution board, orders immediate closure of 198 tanneries polluting Palar river and its implications across Tamil Nadu scientific communities.",
+            "region_tag": "Tamil Nadu",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/news/national/sc-slams-tamil-nadu-pollution-board-orders-immediate-closure-of-198-tanneries-polluting-palar-river/article71813836.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Rewilding pumas could boost Patagonia's carbon capture",
+            "one_line_hook": "New research covered in Phys.org examines Rewilding pumas could boost Patagonia's carbon capture and its implications across Global scientific communities.",
+            "region_tag": "Global",
+            "source_name": "Phys.org",
+            "url": "https://phys.org/news/2026-12-rewilding-pumas-boost-patagonia-carbon.html"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-13",
       "generated_at": "2026-12-13T16:23:35Z",
