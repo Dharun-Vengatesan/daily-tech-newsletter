@@ -1,6 +1,97 @@
 {
-  "updated_at": "2026-12-14T17:49:44Z",
+  "updated_at": "2026-12-15T21:57:32Z",
   "editions": [
+    {
+      "edition_date": "2026-12-15",
+      "generated_at": "2026-12-15T21:57:32Z",
+      "issue_title": "India Tech, Science & Hackathon Radar — Dec 15, 2026",
+      "intro_note": "Good morning! Today's India-first briefing distills 9 curated tech and science signals alongside 4 upcoming hackathons with verified links and deadlines.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "Researcher releases iOS zero-day after no response from Apple",
+          "summary": "Researcher releases iOS zero-day after no response from Apple highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News. Teams building in Global can watch how this milestone shifts tooling, deployment economics, and ecosystem adoption.",
+          "why_it_matters": "Teams building in Global can watch how this milestone shifts tooling, deployment economics, and ecosystem adoption.",
+          "metric_badge": "1412 pts HN Engagement",
+          "region_tag": "Global",
+          "source_name": "Hacker News",
+          "url": "https://github.com/lostfnm/hotd0g"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹25 Cr",
+            "stat_label": "Funding Raised",
+            "headline": "Ex-Tech Mahindra Execs’ AI Venture humanizetech.ai Bags ₹25 Cr",
+            "one_line_hook": "Ex-Tech Mahindra Execs’ AI Venture humanizetech.ai Bags ₹25 Cr highlights active engineering and product momentum across Pan-India ecosystems, detailed in Inc42.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "$5M",
+            "stat_label": "Capital & Scale",
+            "headline": "IVS Group acquires 76% in i4T for $5M",
+            "one_line_hook": "IVS Group acquires 76% in i4T for $5M highlights active engineering and product momentum across Pan-India ecosystems, detailed in YourStory.",
+            "region_tag": "Pan-India",
+            "source_name": "YourStory",
+            "url": "https://yourstory.com/2026/12/ivs-group-acquires-76-in-i4t-for-usd-5m"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "iOS 28 tipped to bring multitasking changes to iPhone Duo and future iPhone Pro models: What could Apple change next?",
+            "one_line_hook": "Apple is reportedly planning a multitasking overhaul with iOS 28.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/ios-28-tipped-to-bring-multitasking-changes-to-iphone-duo-and-future-iphone-pro-models-what-could-apple-change-next-11797355566377.html"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Climate justice must begin with the rights of children",
+            "one_line_hook": "New research covered in The Hindu Sci-Tech examines Climate justice must begin with the rights of children and its implications across Pan-India scientific communities.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/opinion/lead/climate-justice-must-begin-with-the-rights-of-children/article71819044.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "While IPCC scientists wait, nations spend years squabbling over a calendar",
+            "one_line_hook": "At the heart of their disagreement is whether the IPCC should publish its reports in time for a global review of climate action due in 2028.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Science",
+            "url": "https://www.thehindu.com/sci-tech/energy-and-environment/ipcc-scientists-wait-governments-ar7-publishing-schedule-climate-stocktake/article71816487.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Yatra To Delist From Nasdaq After ixigo Acquisition",
+            "one_line_hook": "Yatra To Delist From Nasdaq After ixigo Acquisition highlights active engineering and product momentum across Pan-India ecosystems, detailed in Inc42.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/yatra-to-delist-from-nasdaq-after-ixigo-acquisition/"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Climate’s impact on seasonal migration in Maharashtra",
+            "one_line_hook": "New research covered in The Hindu Sci-Tech examines Climate’s impact on seasonal migration in Maharashtra and its implications across Maharashtra scientific communities.",
+            "region_tag": "Maharashtra",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/opinion/op-ed/climates-impact-on-seasonal-migration-in-maharashtra/article71819676.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "King tides are returning to California for Christmas—how El Niño, storms and sea level rise can worsen flooding",
+            "one_line_hook": "The king tides that swamped the California coast in November 2026 broke records at tide gauges as they flooded coastal streets and homes and battered piers and seawalls.",
+            "region_tag": "Global",
+            "source_name": "Phys.org",
+            "url": "https://phys.org/news/2026-12-king-tides-california-christmas-el.html"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-14",
       "generated_at": "2026-12-14T17:49:44Z",
