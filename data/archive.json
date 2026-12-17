@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-12-15T21:57:32Z",
+  "updated_at": "2026-12-17T08:41:57Z",
   "editions": [
+    {
+      "edition_date": "2026-12-17",
+      "generated_at": "2026-12-17T08:41:57Z",
+      "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition)",
+      "intro_note": "Welcome to today's edition of the Daily Tech, Science & Hackathon Radar. We bring you the most critical updates across Indian tech, digital policy, scientific milestones, and developer opportunities, complemented by key global breakthroughs.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "MapmyIndia Launches Mappls World Beta with AI-Powered 3D Navigation",
+          "summary": "MapmyIndia has officially rolled out Mappls World, an invite-only 3D mapping and navigation platform. The service features advanced AI-powered route planning, turn-by-turn directions, and customisable lighting conditions.",
+          "why_it_matters": "This release marks a significant domestic push against global mapping monopolies, offering developers and everyday users localized 3D geospatial tools.",
+          "metric_badge": "Beta Release",
+          "region_tag": "Pan-India",
+          "source_name": "Livemint Tech",
+          "url": "https://www.livemint.com/technology/apps/mappls-world-beta-goes-live-how-to-access-mapmyindias-new-3d-maps-and-navigation-platform-11797495698787.html"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "2029",
+            "stat_label": "Quantum Deadline • RBI",
+            "headline": "RBI Panel Sets Post-Quantum Cryptography Target",
+            "one_line_hook": "The Reserve Bank of India has urged financial institutions to adopt post-quantum cryptography to defend against upcoming quantum computing threats.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Science",
+            "url": "https://www.thehindu.com/sci-tech/science/the-new-math-behind-rbi-panels-2029-post-quantum-deadline/article71824255.ece"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "3,048",
+            "stat_label": "Hacker News Points",
+            "headline": "Piracy Database Anna's Archive Faces Imminent Shutdown",
+            "one_line_hook": "The popular shadow library search engine reports being locked out of its core servers, signaling a potential end to its operations.",
+            "region_tag": "Global",
+            "source_name": "Hacker News",
+            "url": "https://annas-archive.gl/"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "Amazon Pay India CEO Vikas Bansal Resigns",
+            "one_line_hook": "Vikas Bansal has stepped down from his role at Amazon Pay India to pursue external professional opportunities.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/amazon-pay-india-ceo-vikas-bansal-quits/"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Parliamentary Panel Advises Caution on Crypto Legalization",
+            "one_line_hook": "The finance standing committee chief has recommended that India delay legalizing cryptocurrencies until stronger regulatory frameworks are built.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/india-should-hold-off-on-legalising-crypto-parl-panel-chief/"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "New Smartphone AI Tool Aims for Rural Eye-Care Revolution",
+            "one_line_hook": "Researchers have developed a diagnostic smartphone tool enabling community health workers to screen patients in remote areas.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/health/a-smartphone-ai-and-a-potential-rural-eye-care-revolution-in-the-works/article71807269.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "NMC Launches Portal for Foreign Medical Qualifications",
+            "one_line_hook": "The National Medical Commission has introduced an online platform to streamline the recognition of overseas medical degrees and institutions.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/health/nmc-launches-online-portal-to-streamline-recognition-of-foreign-medical-qualifications-and-enlistment-of-foreign-medical-institutions/article71823277.ece"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-15",
       "generated_at": "2026-12-15T21:57:32Z",
