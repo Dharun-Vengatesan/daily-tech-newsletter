@@ -1,6 +1,97 @@
 {
-  "updated_at": "2026-12-17T08:41:57Z",
+  "updated_at": "2026-12-18T08:36:18Z",
   "editions": [
+    {
+      "edition_date": "2026-12-18",
+      "generated_at": "2026-12-18T08:36:18Z",
+      "issue_title": "India Tech, Science & Hackathon Radar — Dec 18, 2026",
+      "intro_note": "Good morning! Today's India-first briefing distills 9 curated tech and science signals alongside 4 upcoming hackathons with verified links and deadlines.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "Bill C-22's passage is a generational mistake",
+          "summary": "Bill C-22's passage is a generational mistake highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News. Teams building in Global can watch how this milestone shifts tooling, deployment economics, and ecosystem adoption.",
+          "why_it_matters": "Teams building in Global can watch how this milestone shifts tooling, deployment economics, and ecosystem adoption.",
+          "metric_badge": "1472 pts HN Engagement",
+          "region_tag": "Global",
+          "source_name": "Hacker News",
+          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹100 Cr",
+            "stat_label": "Funding Raised",
+            "headline": "Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru",
+            "one_line_hook": "Playbook Partners To Invest Over ₹100 Cr In Royal Challengers Bengaluru highlights active engineering and product momentum across Bengaluru ecosystems, detailed in Inc42.",
+            "region_tag": "Bengaluru",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/playbook-partners-to-invest-over-%e2%82%b9100-cr-in-royal-challengers-bengaluru/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹330 Cr",
+            "stat_label": "Funding Raised",
+            "headline": "Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round",
+            "one_line_hook": "Supply Chain Startup Prozo Raises ₹330 Cr In L Catterton-Led Round highlights active engineering and product momentum across Pan-India ecosystems, detailed in Inc42.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/supply-chain-startup-prozo-raises-%e2%82%b9330-cr-in-l-catterton-led-round/"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "Samsung Galaxy S27 Ultra may have bigger camera bump than S27 Pro, leaked CAD renders reveal",
+            "one_line_hook": "Samsung Galaxy S27 Ultra's camera bump could measure 4.56mm, making it slightly thicker than the rumoured Galaxy S27 Pro, according to leaked CAD renders shared by tipster Ice Universe.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/gadgets/samsung-galaxy-s27-ultra-may-have-bigger-camera-bump-than-s27-pro-leaked-cad-renders-reveal-11797580579751.html"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "IIT Madras to host Defence Intelligence Summit 2027: What to expect",
+            "one_line_hook": "IIT Madras will host the Defence Intelligence Summit 2027 from January 2–4, exploring deep tech, cyber intelligence, and security.",
+            "region_tag": "IIT Madras · Chennai",
+            "source_name": "YourStory",
+            "url": "https://yourstory.com/2026/11/iit-madras-shaastra-defence-intelligence-summit-2027"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "EU’s record fine on TikTok over its ‘addictive design’ | Explained",
+            "one_line_hook": "New research covered in The Hindu Sci-Tech examines EU’s record fine on TikTok over its ‘addictive design’ | Explained and its implications across Pan-India scientific communities.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/technology/eus-record-fine-on-tik-tok-over-its-addictive-design-explained/article71830380.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "How are electric eels able to discharge large currents so well?",
+            "one_line_hook": "New research covered in The Hindu Science examines How are electric eels able to discharge large currents so well? and its implications across Pan-India scientific communities.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Science",
+            "url": "https://www.thehindu.com/sci-tech/science/how-are-electric-eels-able-to-discharge-large-currents-so-well/article71829679.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "New visa regime could be a game changer for India’s medical tourism",
+            "one_line_hook": "New research covered in The Hindu Sci-Tech examines New visa regime could be a game changer for India’s medical tourism and its implications across Pan-India scientific communities.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/health/new-visa-regime-could-be-a-game-changer-for-indias-medical-tourism/article71827077.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Researcher takes second-ever eDNA sample at the North Pole",
+            "one_line_hook": "Only two scientists have taken eDNA samples from North Pole waters, and one of them is FIU marine biologist Diego Cardeñosa, who collected his samples earlier this year.",
+            "region_tag": "Global",
+            "source_name": "Phys.org",
+            "url": "https://phys.org/news/2026-12-edna-sample-north-pole.html"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-17",
       "generated_at": "2026-12-17T08:41:57Z",
