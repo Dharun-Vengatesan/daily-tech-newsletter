@@ -1,6 +1,73 @@
 {
-  "updated_at": "2026-12-18T08:36:18Z",
+  "updated_at": "2026-12-19T08:17:32Z",
   "editions": [
+    {
+      "edition_date": "2026-12-19",
+      "generated_at": "2026-12-19T08:17:32Z",
+      "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition)",
+      "intro_note": "Welcome to today's edition of the Daily Tech, Science & Hackathon Radar. This issue highlights key developments in India's EV sector, shifting consumer AI spending trends, and essential hackathons for developers nationwide.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "Tiger Global-Backed Battery Smart Files DRHP For ₹1,650 Cr IPO",
+          "summary": "Tiger Global-backed EV infrastructure startup Battery Smart has officially filed its draft red herring prospectus with SEBI for a ₹1,650 crore initial public offering. This move highlights the rapid maturation and public market readiness of India's electric vehicle ecosystem.",
+          "why_it_matters": "A successful public float for Battery Smart could set a precedent for future Indian EV infrastructure startups seeking public capital.",
+          "metric_badge": "₹1,650 Cr IPO",
+          "region_tag": "Pan-India",
+          "source_name": "Inc42",
+          "url": "https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%e2%82%b91650-cr-ipo/"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "46%",
+            "stat_label": "AI Spending Share",
+            "headline": "Higher-Income Households Drive Consumer AI Spending in India",
+            "one_line_hook": "Higher-income households account for the largest share of consumer spending on artificial intelligence, while middle- and lower-income groups record faster growth rates from smaller bases.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/higherincome-households-account-for-46-of-ai-spending-while-lower-and-middle-income-users-catch-up-report-11797664682574.html"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "105 pts",
+            "stat_label": "Signal Score",
+            "headline": "EV Market Sees Record Sales Driven by Legacy Brands",
+            "one_line_hook": "India recorded peak EV sales between January and November 2026, though automakers continue to face pressing localization and supply chain demands.",
+            "region_tag": "Pan-India",
+            "source_name": "YourStory",
+            "url": "https://yourstory.com/2026/12/ev-market-sees-record-sales-in-2026-driven-by-legacy-brands-but-challenges-persist"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "Applied Mathematics Drives Technological Innovation, Says ISRO Scientist",
+            "one_line_hook": "Rathish Kumar highlighted that emerging technologies like reduced-order modelling and large language models are fundamentally rooted in mathematics.",
+            "region_tag": "ISRO · Sriharikota",
+            "source_name": "The Hindu Science",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "NCPCR Releases Draft Guidelines on Social Media Use by Children",
+            "one_line_hook": "The proposed regulatory guidelines cover social media, gaming, and AI services accessed by minors across India, welcoming public feedback.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Clinical Establishments Bill Passed in Maharashtra Assembly",
+            "one_line_hook": "The newly passed legislation broadens regulatory oversight across all recognized medical systems, including Allopathy, Ayurveda, and Homoeopathy.",
+            "region_tag": "Maharashtra",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/news/national/maharashtra/clinical-establishments-bill-passed-in-maharashtra-assembly/article71832727.ece"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-18",
       "generated_at": "2026-12-18T08:36:18Z",
