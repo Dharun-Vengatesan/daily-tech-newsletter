@@ -1,6 +1,73 @@
 {
-  "updated_at": "2026-12-19T08:17:32Z",
+  "updated_at": "2026-12-20T08:32:39Z",
   "editions": [
+    {
+      "edition_date": "2026-12-20",
+      "generated_at": "2026-12-20T08:32:39Z",
+      "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition)",
+      "intro_note": "Welcome to today's edition of the Daily Tech, Science & Hackathon Radar. We bring you a curated blend of domestic tech developments, AI policy debates, and high-impact science news alongside top hackathons for developers across India.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "India Promised a Dozen Foundation Models in 2026 and Only One Reached Real Scale",
+          "summary": "An analysis of the Indian large language model landscape reveals a stark gap between ambitions and deployment. Platforms like Sarvam, BharatGen, and Krutrim faced unique challenges in scaling their models for widespread enterprise and consumer adoption.",
+          "why_it_matters": "Understanding why domestic foundation models stall provides critical strategic lessons for Indian AI developers aiming for sustainable production scale.",
+          "metric_badge": "AI Scorecard",
+          "region_tag": "Pan-India",
+          "source_name": "Analytics India Mag",
+          "url": "https://analyticsindiamag.com/ai-features/indian-llms-2026-scorecard-what-shipped-and-what-stalled"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "2 Million",
+            "stat_label": "AI Chips Target • 2027",
+            "headline": "Huawei Targets Massive AI Chip Production Despite Component Bottlenecks",
+            "one_line_hook": "Huawei aims to scale its domestic AI chip output significantly by next year, though persistent memory shortages threaten to impede its ambitious roadmap.",
+            "region_tag": "Pan-India",
+            "source_name": "Indian Express Tech",
+            "url": "https://indianexpress.com/article/technology/tech-news-technology/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-11013463/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "80%",
+            "stat_label": "Sulfur Reduction • Maritime",
+            "headline": "Cleaner Shipping Fuels May Accelerate Global Warming Effects",
+            "one_line_hook": "Recent international maritime regulations successfully slashed sulfur dioxide emissions by a massive margin, but inadvertently removed aerosol cooling particles that masked global warming.",
+            "region_tag": "Global",
+            "source_name": "Phys.org",
+            "url": "https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "Higher Taxes and Wealth Redistribution are Essential to Address AI Job Displacement",
+            "one_line_hook": "Higher Taxes and Wealth Redistribution are Essential to Address AI Job Displacement highlights active engineering and product momentum across Pan-India ecosystems, detailed in Livemint Tech.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman-11797737380213.html"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Telangana Health Authorities Track Nipah Outbreak and New TB Vaccine Candidate Trials",
+            "one_line_hook": "Recent public health surveillance updates cover regional outbreak responses alongside upcoming Phase 3 trials for an advanced tuberculosis vaccine candidate.",
+            "region_tag": "Telangana",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/health/health-wrap-episode-64-discusses-nipah-outbreak-new-tb-vaccine-candidate-childrens-digital-safety-and-more/article71837669.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Monsoon Deficit in Northwestern India Shifts Migratory Bird Patterns to Kerala",
+            "one_line_hook": "Severe rainfall deficits and changing wetland ecosystems in northwestern regions have triggered unusual migration shifts among bird populations traveling southward.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/news/national/kerala/why-monsoon-deficit-in-parts-of-northwestern-india-is-driving-more-migratory-birds-to-keralam-this-season/article71834340.ece"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-19",
       "generated_at": "2026-12-19T08:17:32Z",
