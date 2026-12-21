@@ -1,6 +1,101 @@
 {
-  "updated_at": "2026-12-20T08:32:39Z",
+  "updated_at": "2026-12-21T09:21:59Z",
   "editions": [
+    {
+      "edition_date": "2026-12-21",
+      "generated_at": "2026-12-21T09:21:59Z",
+      "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition)",
+      "intro_note": "Welcome to today's edition of the Daily Tech, Science & Hackathon Radar. We bring you curated updates focusing heavily on the Indian tech and startup landscape alongside critical global breakthroughs.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+          "summary": "Astrology app downloads in India grew more than 100% year over year between January and November. Meanwhile, dating app downloads experienced a notable decline of 15% over the same period.",
+          "why_it_matters": "This shift highlights changing consumer preferences and the unique ways artificial intelligence is being commercialized within India's massive consumer internet market.",
+          "metric_badge": "+100% Growth",
+          "region_tag": "Pan-India",
+          "source_name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹97.3 Cr",
+            "stat_label": "FY26 Net Loss",
+            "headline": "Purplle’s FY26 Loss Widens 40% While Revenue Jumps 42% YoY",
+            "one_line_hook": "Beauty and personal care etailer Purplle reported an expanded net loss alongside robust revenue growth.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/purple-fy26-net-loss-surges-40-yoy-to-near-%e2%82%b9100-cr-revenue-jumps-42/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹280.1 Cr",
+            "stat_label": "FY26 Net Loss",
+            "headline": "IPO-Bound Battery Smart Posts FY26 Loss With 33% Revenue Rise",
+            "one_line_hook": "Battery swapping startup Battery Smart disclosed its financial performance in the fiscal year ending March 2026.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/ipo-bound-battery-smart-posts-%e2%82%b9280-1-cr-loss-in-fy26-revenue-rises-33-yoy/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹92.5 Cr",
+            "stat_label": "Cyber Fraud Breach",
+            "headline": "Bank Of Maharashtra Begins Assessment After Major Cyber Fraud",
+            "one_line_hook": "Attackers allegedly siphoned off millions from accounts, prompting an urgent security assessment.",
+            "region_tag": "Maharashtra",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/now-bank-of-maharashtra-hit-by-a-cybersecurity-breach-begins-assessment/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹13,999",
+            "stat_label": "Smartphone Launch",
+            "headline": "Lava Shark 3 5G Launched With Unisoc T8200 Chip and Android 16",
+            "one_line_hook": "Lava's latest budget 5G device packs a 6,000mAh battery, 120Hz display, and military-grade durability.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/gadgets/lava-shark-3-5g-launched-with-unisoc-t8200-chip-6-000mah-battery-and-android-16-check-price-11797840727155.html"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "What Re-building WazirX Looked Like for Its Founder in 2026",
+            "one_line_hook": "Co-founder Nischal Shetty discusses the crypto exchange's recovery, Web3 regulatory gaps, and security priorities.",
+            "region_tag": "Pan-India",
+            "source_name": "YourStory",
+            "url": "https://yourstory.com/2026/12/what-re-building-wazirx-looked-like-for-its-founder-in-2026"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Indian IT in 2026: AI Revenues Rise, But Growth Remains Sluggish",
+            "one_line_hook": "Domestic IT firms adapted to an AI reset while navigating pricing pressures and changing workforce requirements.",
+            "region_tag": "Pan-India",
+            "source_name": "YourStory",
+            "url": "https://yourstory.com/2026/12/indian-it-adapts-to-ai-reset"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "10 Big Developments in India's Deep-Tech and Defence Sectors",
+            "one_line_hook": "Key breakthroughs range from laser weapons and autonomous drone interceptors to indigenous chips and satellite navigation.",
+            "region_tag": "Pan-India",
+            "source_name": "YourStory",
+            "url": "https://yourstory.com/2026/12/10-big-developments-in-indias-deep-tech-and-defence-sectors"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Mathematics Sits Between Sciences and Humanities, Says Akshay Venkatesh",
+            "one_line_hook": "The Fields Medal winner emphasized the importance of understanding mathematical proofs during a recent lecture series.",
+            "region_tag": "Chennai",
+            "source_name": "The Hindu Science",
+            "url": "https://www.thehindu.com/sci-tech/science/mathematics-sits-between-the-sciences-and-humanities-says-fields-medal-recipient-akshay-venkatesh/article71838556.ece"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-20",
       "generated_at": "2026-12-20T08:32:39Z",
