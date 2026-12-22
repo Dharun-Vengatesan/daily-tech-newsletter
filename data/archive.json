@@ -1,6 +1,73 @@
 {
-  "updated_at": "2026-12-21T09:21:59Z",
+  "updated_at": "2026-12-22T09:20:16Z",
   "editions": [
+    {
+      "edition_date": "2026-12-22",
+      "generated_at": "2026-12-22T09:20:16Z",
+      "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition)",
+      "intro_note": "Welcome to today's edition of the Daily Tech, Science & Hackathon Radar. We spotlight major funding announcements across Indian startups, critical space achievements from ISRO, and upcoming innovation challenges for developers nationwide.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "Red Balloon Aerospace to unveil India's largest private aerostat",
+          "summary": "Andhra Pradesh-based Red Balloon Aerospace is set to showcase its VISTA high-altitude balloon and unveil ALTIS, an aerostat designed for surveillance, communications, and disaster response. This launch marks a significant step forward for private aerospace manufacturing and defense capabilities in India.",
+          "why_it_matters": "Demonstrates the growing maturity and capability of private Indian aerospace companies in developing high-altitude surveillance infrastructure.",
+          "metric_badge": "Major Release",
+          "region_tag": "Pan-India",
+          "source_name": "YourStory",
+          "url": "https://yourstory.com/2026/12/red-balloon-aerospace-to-unveil-indias-largest-private-aerostat"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹500 Cr",
+            "stat_label": "Series C Funding",
+            "headline": "Haircare startup Traya secures massive Series C investment from Verlinvest",
+            "one_line_hook": "Traya has successfully raised ₹500 Cr in its Series C funding round to expand its market reach and scaling operations.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/update-exclusive-traya-raises-%e2%82%b9500-cr-from-verlinvest/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹275 Cr",
+            "stat_label": "Second Fund Close",
+            "headline": "Triton Investment Advisors closes its second fund exceeding initial targets",
+            "one_line_hook": "Venture capital firm Triton Investment Advisors has officially closed its second fund at ₹275 Cr, surpassing its original target corpus.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/triton-investment-advisors-closes-second-fund-at-%e2%82%b9275-cr/"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "ISRO completes critical safety milestone for Gaganyaan Crew Module",
+            "one_line_hook": "The Indian Space Research Organisation has successfully developed and tested the Crew Module Uprighting System to ensure safe post-splashdown recovery.",
+            "region_tag": "ISRO p Sriharikota",
+            "source_name": "The Hindu Science",
+            "url": "https://www.thehindu.com/news/cities/bangalore/gaganyaan-mission-isro-completes-important-milestone-ensuring-safety-of-crew-module-after-its-splashdown-in-seawaters/article71840065.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Microsoft Elevate and SBI Foundation partner to ready BFSI leaders for AI integration",
+            "one_line_hook": "A closed-door roundtable in Mumbai brought banking leaders together to address workforce readiness, safeguards, and AI transformation strategies.",
+            "region_tag": "Mumbai",
+            "source_name": "YourStory",
+            "url": "https://yourstory.com/2026/12/microsoft-elevate-and-sbi-foundation-bfsi-leaders"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "GIGABYTE launches anime-inspired AORUS ARI motherboards and graphics cards in India",
+            "one_line_hook": "The hardware manufacturer has brought its new AMD B850 motherboards and RTX 5060 graphics cards to the Indian market.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/gigabyte-launches-anime-inspired-aorus-ari-motherboards-and-rtx-5060-graphics-card-in-india-11797927486588.html"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-21",
       "generated_at": "2026-12-21T09:21:59Z",
