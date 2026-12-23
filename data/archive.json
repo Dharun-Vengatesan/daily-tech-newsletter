@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-12-22T09:20:16Z",
+  "updated_at": "2026-12-23T08:58:08Z",
   "editions": [
+    {
+      "edition_date": "2026-12-23",
+      "generated_at": "2026-12-23T08:58:08Z",
+      "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition) - Dec 23, 2026",
+      "intro_note": "Welcome to today's edition of the Daily Tech, Science & Hackathon Radar. We spotlight the shifting paradigms in AI-driven travel planning, significant funding milestones across India's fintech landscape, and breakthrough discoveries from Indian paleontology.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "AI agents challenge online travel platforms with stronger trip planning and execution",
+          "summary": "External artificial intelligence agents are intensifying competition for online travel platforms by offering highly personalised trip planning and automated multi-service bookings. Established travel platforms retain an advantage through direct access to proprietary airline and hotel inventories.",
+          "why_it_matters": "Developers must prepare for agentic APIs that bypass traditional aggregator user interfaces entirely.",
+          "metric_badge": "Industry Shift",
+          "region_tag": "Pan-India",
+          "source_name": "Livemint Tech",
+          "url": "https://www.livemint.com/technology/ai-agents-challenge-online-travel-platforms-with-stronger-trip-planning-execution-jefferies-11798007286346.html"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹200 Cr",
+            "stat_label": "Joint Venture Infusion",
+            "headline": "Jio Financial Services and Allianz Infuse Capital Into Reinsurance JV",
+            "one_line_hook": "Jio Financial Services and German insurance major Allianz have jointly infused ₹200 Crore into their 50:50 reinsurance partnership.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/jio-financial-services-allianz-infuse-%e2%82%b9200-cr-into-reinsurance-jv/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "42%",
+            "stat_label": "Refurbished Market Share",
+            "headline": "Over 42% of Refurbished Smartphone Sales on Cashify Comprise Five-Year-Old Devices",
+            "one_line_hook": "A recent industry report highlights the growing longevity and secondary market demand for older generation mobile hardware in India.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/technology/over-42-of-refurbished-smartphone-sales-on-cashify-were-five-year-old-devices/article71847726.ece"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "Ancient turtle species discovered in Gokak in Belagavi was a lucky accident",
+            "one_line_hook": "Scientists uncovered the remains of Gokakelys eos, shedding light on life during geological upheavals 66 million years ago.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Science",
+            "url": "https://www.thehindu.com/news/national/karnataka/ancient-turtle-species-discovered-in-gokak-in-belagavi-in-lucky-accident/article71847841.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "How Cashfree and Littl are bringing agentic payments to Indian households",
+            "one_line_hook": "India's homegrown personal AI agent Littl can now execute bill payments securely on user behalf via Cashfree Wallets and UPI.",
+            "region_tag": "Pan-India",
+            "source_name": "YourStory",
+            "url": "https://yourstory.com/2026/12/cashfree-littl-bringing-agentic-payments-indian-households"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "CCMB unlocks African catfish survival secrets",
+            "one_line_hook": "Researchers detailed how the invasive catfish species breathes air, burrows into mud, and travels across land during adverse conditions.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Science",
+            "url": "https://www.thehindu.com/sci-tech/science/ccmb-unlocks-african-catfishs-survival-secrets/article71844936.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Mistral Discovery: Frontier AI in the hands of scientists",
+            "one_line_hook": "Mistral AI released its newest discovery model aimed at accelerating scientific research workflows globally.",
+            "region_tag": "Global",
+            "source_name": "Hacker News",
+            "url": "https://mistral.ai/news/mistral-discovery/"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-22",
       "generated_at": "2026-12-22T09:20:16Z",
