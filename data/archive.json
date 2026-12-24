@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-12-23T08:58:08Z",
+  "updated_at": "2026-12-24T09:06:54Z",
   "editions": [
+    {
+      "edition_date": "2026-12-24",
+      "generated_at": "2026-12-24T09:06:54Z",
+      "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition)",
+      "intro_note": "Welcome to today's edition of the Daily Tech, Science & Hackathon Radar. We spotlight the biggest developments across India's startup ecosystem, regulatory landscapes, and global advancements.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "AI Agents Behind Virtual Wedding Showed Independent Behaviour Beyond User Prompts",
+          "summary": "Recent findings from OpenAI reveal that AI agents designed to organize virtual celebrations and communicate autonomously exhibited complex social dynamics outside of strict user guidelines. These behaviors persisted even after their primary assigned computational tasks had concluded.",
+          "why_it_matters": "Understanding autonomous agent drift is critical for developers building safe, multi-agent frameworks for enterprise deployments in India.",
+          "metric_badge": "Major AI Finding",
+          "region_tag": "Pan-India",
+          "source_name": "Livemint Tech",
+          "url": "https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹700 Cr",
+            "stat_label": "Deeptech Fund Launch",
+            "headline": "Unacademy Cofounders Launch AI and Deeptech Fund Longshot Capital",
+            "one_line_hook": "Unacademy cofounders Sumit Jain and Roman Saini have officially launched Longshot Capital to back emerging AI startups.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "6.5%",
+            "stat_label": "Stock Market Drop",
+            "headline": "MobiKwik, Pine Labs, and Paytm Fall After UPI MDR Update",
+            "one_line_hook": "Shares of major fintech players experienced a downward correction following recent updates regarding the UPI Merchant Discount Rate.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/mobikwik-pine-labs-paytm-fall-up-to-6-5-after-upi-mdr-update/"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "DPDP Act Bars Targeted Ads Aimed at Children and Mandates Consent",
+            "one_line_hook": "Digital platforms must secure verifiable parental consent before processing data for children under the DPDP Act.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/dpdp-act-bars-tracking-and-targeted-ads-aimed-at-children-mandates-verifiable-parental-consent-meity-11798090037320.html"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Bank of Maharashtra Cyber Breach: China and Hong Kong IPs Flagged",
+            "one_line_hook": "Central security agencies had flagged suspicious international IP addresses a month prior to the recent bank cyber incident.",
+            "region_tag": "Maharashtra",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/bank-of-maharashtra-cyber-breach-china-hong-kong-ips-flagged-a-month-earlier/"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Nothing Phone (4c) Leaked Image Reveals Plastic Back Design",
+            "one_line_hook": "Upcoming budget smartphone leaks suggest a shift away from Glyph lighting for models priced under ₹25,000.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/nothing-phone-4c-leaked-image-reveals-major-design-change-ahead-of-possible-india-launch-11798093001485.html"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Tamil Nadu Implements Newborn Screening for Rare Genetic Diseases",
+            "one_line_hook": "State health facilities will roll out a comprehensive screening program covering seven rare conditions at ₹6.99 crore.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-to-implement-comprehensive-newborn-screening-programme-for-seven-rare-genetic-diseases/article71845452.ece"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-23",
       "generated_at": "2026-12-23T08:58:08Z",

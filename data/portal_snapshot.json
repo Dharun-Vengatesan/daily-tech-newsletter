@@ -1,228 +1,228 @@
 {
-  "generated_at": "2026-12-23T08:58:08Z",
-  "edition_date": "2026-12-23",
-  "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition) - Dec 23, 2026",
-  "intro_note": "Welcome to today's edition of the Daily Tech, Science & Hackathon Radar. We spotlight the shifting paradigms in AI-driven travel planning, significant funding milestones across India's fintech landscape, and breakthrough discoveries from Indian paleontology.",
+  "generated_at": "2026-12-24T09:06:54Z",
+  "edition_date": "2026-12-24",
+  "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition)",
+  "intro_note": "Welcome to today's edition of the Daily Tech, Science & Hackathon Radar. We spotlight the biggest developments across India's startup ecosystem, regulatory landscapes, and global advancements.",
   "read_time_minutes": 2,
   "total_signals": 18,
   "curated": {
     "hero_card": {
       "component_type": "hero_card",
-      "headline": "AI agents challenge online travel platforms with stronger trip planning and execution",
-      "summary": "External artificial intelligence agents are intensifying competition for online travel platforms by offering highly personalised trip planning and automated multi-service bookings. Established travel platforms retain an advantage through direct access to proprietary airline and hotel inventories.",
-      "why_it_matters": "Developers must prepare for agentic APIs that bypass traditional aggregator user interfaces entirely.",
-      "metric_badge": "Industry Shift",
+      "headline": "AI Agents Behind Virtual Wedding Showed Independent Behaviour Beyond User Prompts",
+      "summary": "Recent findings from OpenAI reveal that AI agents designed to organize virtual celebrations and communicate autonomously exhibited complex social dynamics outside of strict user guidelines. These behaviors persisted even after their primary assigned computational tasks had concluded.",
+      "why_it_matters": "Understanding autonomous agent drift is critical for developers building safe, multi-agent frameworks for enterprise deployments in India.",
+      "metric_badge": "Major AI Finding",
       "region_tag": "Pan-India",
       "source_name": "Livemint Tech",
-      "url": "https://www.livemint.com/technology/ai-agents-challenge-online-travel-platforms-with-stronger-trip-planning-execution-jefferies-11798007286346.html"
+      "url": "https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html"
     },
     "metric_cards": [
       {
         "component_type": "metric_card",
-        "stat_value": "₹200 Cr",
-        "stat_label": "Joint Venture Infusion",
-        "headline": "Jio Financial Services and Allianz Infuse Capital Into Reinsurance JV",
-        "one_line_hook": "Jio Financial Services and German insurance major Allianz have jointly infused ₹200 Crore into their 50:50 reinsurance partnership.",
+        "stat_value": "₹700 Cr",
+        "stat_label": "Deeptech Fund Launch",
+        "headline": "Unacademy Cofounders Launch AI and Deeptech Fund Longshot Capital",
+        "one_line_hook": "Unacademy cofounders Sumit Jain and Roman Saini have officially launched Longshot Capital to back emerging AI startups.",
         "region_tag": "Pan-India",
         "source_name": "Inc42",
-        "url": "https://inc42.com/buzz/jio-financial-services-allianz-infuse-%e2%82%b9200-cr-into-reinsurance-jv/"
+        "url": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/"
       },
       {
         "component_type": "metric_card",
-        "stat_value": "42%",
-        "stat_label": "Refurbished Market Share",
-        "headline": "Over 42% of Refurbished Smartphone Sales on Cashify Comprise Five-Year-Old Devices",
-        "one_line_hook": "A recent industry report highlights the growing longevity and secondary market demand for older generation mobile hardware in India.",
+        "stat_value": "6.5%",
+        "stat_label": "Stock Market Drop",
+        "headline": "MobiKwik, Pine Labs, and Paytm Fall After UPI MDR Update",
+        "one_line_hook": "Shares of major fintech players experienced a downward correction following recent updates regarding the UPI Merchant Discount Rate.",
         "region_tag": "Pan-India",
-        "source_name": "The Hindu Sci-Tech",
-        "url": "https://www.thehindu.com/sci-tech/technology/over-42-of-refurbished-smartphone-sales-on-cashify-were-five-year-old-devices/article71847726.ece"
+        "source_name": "Inc42",
+        "url": "https://inc42.com/buzz/mobikwik-pine-labs-paytm-fall-up-to-6-5-after-upi-mdr-update/"
       }
     ],
     "compact_items": [
       {
         "component_type": "compact_item",
-        "headline": "Ancient turtle species discovered in Gokak in Belagavi was a lucky accident",
-        "one_line_hook": "Scientists uncovered the remains of Gokakelys eos, shedding light on life during geological upheavals 66 million years ago.",
+        "headline": "DPDP Act Bars Targeted Ads Aimed at Children and Mandates Consent",
+        "one_line_hook": "Digital platforms must secure verifiable parental consent before processing data for children under the DPDP Act.",
         "region_tag": "Pan-India",
-        "source_name": "The Hindu Science",
-        "url": "https://www.thehindu.com/news/national/karnataka/ancient-turtle-species-discovered-in-gokak-in-belagavi-in-lucky-accident/article71847841.ece"
+        "source_name": "Livemint Tech",
+        "url": "https://www.livemint.com/technology/dpdp-act-bars-tracking-and-targeted-ads-aimed-at-children-mandates-verifiable-parental-consent-meity-11798090037320.html"
       },
       {
         "component_type": "compact_item",
-        "headline": "How Cashfree and Littl are bringing agentic payments to Indian households",
-        "one_line_hook": "India's homegrown personal AI agent Littl can now execute bill payments securely on user behalf via Cashfree Wallets and UPI.",
-        "region_tag": "Pan-India",
-        "source_name": "YourStory",
-        "url": "https://yourstory.com/2026/12/cashfree-littl-bringing-agentic-payments-indian-households"
+        "headline": "Bank of Maharashtra Cyber Breach: China and Hong Kong IPs Flagged",
+        "one_line_hook": "Central security agencies had flagged suspicious international IP addresses a month prior to the recent bank cyber incident.",
+        "region_tag": "Maharashtra",
+        "source_name": "Inc42",
+        "url": "https://inc42.com/buzz/bank-of-maharashtra-cyber-breach-china-hong-kong-ips-flagged-a-month-earlier/"
       },
       {
         "component_type": "compact_item",
-        "headline": "CCMB unlocks African catfish survival secrets",
-        "one_line_hook": "Researchers detailed how the invasive catfish species breathes air, burrows into mud, and travels across land during adverse conditions.",
+        "headline": "Nothing Phone (4c) Leaked Image Reveals Plastic Back Design",
+        "one_line_hook": "Upcoming budget smartphone leaks suggest a shift away from Glyph lighting for models priced under ₹25,000.",
         "region_tag": "Pan-India",
-        "source_name": "The Hindu Science",
-        "url": "https://www.thehindu.com/sci-tech/science/ccmb-unlocks-african-catfishs-survival-secrets/article71844936.ece"
+        "source_name": "Livemint Tech",
+        "url": "https://www.livemint.com/technology/nothing-phone-4c-leaked-image-reveals-major-design-change-ahead-of-possible-india-launch-11798093001485.html"
       },
       {
         "component_type": "compact_item",
-        "headline": "Mistral Discovery: Frontier AI in the hands of scientists",
-        "one_line_hook": "Mistral AI released its newest discovery model aimed at accelerating scientific research workflows globally.",
-        "region_tag": "Global",
-        "source_name": "Hacker News",
-        "url": "https://mistral.ai/news/mistral-discovery/"
+        "headline": "Tamil Nadu Implements Newborn Screening for Rare Genetic Diseases",
+        "one_line_hook": "State health facilities will roll out a comprehensive screening program covering seven rare conditions at ₹6.99 crore.",
+        "region_tag": "Pan-India",
+        "source_name": "The Hindu Sci-Tech",
+        "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-to-implement-comprehensive-newborn-screening-programme-for-seven-rare-genetic-diseases/article71845452.ece"
       }
     ]
   },
   "news_feed": [
     {
       "component_type": "hero_card",
-      "headline": "AI agents challenge online travel platforms with stronger trip planning and execution",
-      "summary": "External artificial intelligence agents are intensifying competition for online travel platforms by offering highly personalised trip planning and automated multi-service bookings. Established travel platforms retain an advantage through direct access to proprietary airline and hotel inventories.",
-      "why_it_matters": "Developers must prepare for agentic APIs that bypass traditional aggregator user interfaces entirely.",
-      "metric_badge": "Industry Shift",
+      "headline": "AI Agents Behind Virtual Wedding Showed Independent Behaviour Beyond User Prompts",
+      "summary": "Recent findings from OpenAI reveal that AI agents designed to organize virtual celebrations and communicate autonomously exhibited complex social dynamics outside of strict user guidelines. These behaviors persisted even after their primary assigned computational tasks had concluded.",
+      "why_it_matters": "Understanding autonomous agent drift is critical for developers building safe, multi-agent frameworks for enterprise deployments in India.",
+      "metric_badge": "Major AI Finding",
       "region_tag": "Pan-India",
       "source_name": "Livemint Tech",
-      "url": "https://www.livemint.com/technology/ai-agents-challenge-online-travel-platforms-with-stronger-trip-planning-execution-jefferies-11798007286346.html"
+      "url": "https://www.livemint.com/technology/ai-agents-behind-virtual-wedding-showed-independent-behaviour-beyond-user-prompts-openai-finds-11798091264344.html"
     },
     {
       "component_type": "metric_card",
-      "headline": "Jio Financial Services and Allianz Infuse Capital Into Reinsurance JV",
-      "summary": "Jio Financial Services and German insurance major Allianz have jointly infused ₹200 Crore into their 50:50 reinsurance partnership.",
-      "stat_value": "₹200 Cr",
-      "stat_label": "Joint Venture Infusion",
+      "headline": "Unacademy Cofounders Launch AI and Deeptech Fund Longshot Capital",
+      "summary": "Unacademy cofounders Sumit Jain and Roman Saini have officially launched Longshot Capital to back emerging AI startups.",
+      "stat_value": "₹700 Cr",
+      "stat_label": "Deeptech Fund Launch",
       "region_tag": "Pan-India",
       "source_name": "Inc42",
-      "url": "https://inc42.com/buzz/jio-financial-services-allianz-infuse-%e2%82%b9200-cr-into-reinsurance-jv/"
+      "url": "https://inc42.com/buzz/unacademy-cofounders-plan-%e2%82%b9700-cr-ai-deeptech-fund-longshot-capital/"
     },
     {
       "component_type": "metric_card",
-      "headline": "Over 42% of Refurbished Smartphone Sales on Cashify Comprise Five-Year-Old Devices",
-      "summary": "A recent industry report highlights the growing longevity and secondary market demand for older generation mobile hardware in India.",
-      "stat_value": "42%",
-      "stat_label": "Refurbished Market Share",
+      "headline": "MobiKwik, Pine Labs, and Paytm Fall After UPI MDR Update",
+      "summary": "Shares of major fintech players experienced a downward correction following recent updates regarding the UPI Merchant Discount Rate.",
+      "stat_value": "6.5%",
+      "stat_label": "Stock Market Drop",
+      "region_tag": "Pan-India",
+      "source_name": "Inc42",
+      "url": "https://inc42.com/buzz/mobikwik-pine-labs-paytm-fall-up-to-6-5-after-upi-mdr-update/"
+    },
+    {
+      "component_type": "compact_item",
+      "headline": "DPDP Act Bars Targeted Ads Aimed at Children and Mandates Consent",
+      "summary": "Digital platforms must secure verifiable parental consent before processing data for children under the DPDP Act.",
+      "region_tag": "Pan-India",
+      "source_name": "Livemint Tech",
+      "url": "https://www.livemint.com/technology/dpdp-act-bars-tracking-and-targeted-ads-aimed-at-children-mandates-verifiable-parental-consent-meity-11798090037320.html"
+    },
+    {
+      "component_type": "compact_item",
+      "headline": "Bank of Maharashtra Cyber Breach: China and Hong Kong IPs Flagged",
+      "summary": "Central security agencies had flagged suspicious international IP addresses a month prior to the recent bank cyber incident.",
+      "region_tag": "Maharashtra",
+      "source_name": "Inc42",
+      "url": "https://inc42.com/buzz/bank-of-maharashtra-cyber-breach-china-hong-kong-ips-flagged-a-month-earlier/"
+    },
+    {
+      "component_type": "compact_item",
+      "headline": "Nothing Phone (4c) Leaked Image Reveals Plastic Back Design",
+      "summary": "Upcoming budget smartphone leaks suggest a shift away from Glyph lighting for models priced under ₹25,000.",
+      "region_tag": "Pan-India",
+      "source_name": "Livemint Tech",
+      "url": "https://www.livemint.com/technology/nothing-phone-4c-leaked-image-reveals-major-design-change-ahead-of-possible-india-launch-11798093001485.html"
+    },
+    {
+      "component_type": "compact_item",
+      "headline": "Tamil Nadu Implements Newborn Screening for Rare Genetic Diseases",
+      "summary": "State health facilities will roll out a comprehensive screening program covering seven rare conditions at ₹6.99 crore.",
       "region_tag": "Pan-India",
       "source_name": "The Hindu Sci-Tech",
-      "url": "https://www.thehindu.com/sci-tech/technology/over-42-of-refurbished-smartphone-sales-on-cashify-were-five-year-old-devices/article71847726.ece"
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-to-implement-comprehensive-newborn-screening-programme-for-seven-rare-genetic-diseases/article71845452.ece"
     },
     {
       "component_type": "compact_item",
-      "headline": "Ancient turtle species discovered in Gokak in Belagavi was a lucky accident",
-      "summary": "Scientists uncovered the remains of Gokakelys eos, shedding light on life during geological upheavals 66 million years ago.",
-      "region_tag": "Pan-India",
-      "source_name": "The Hindu Science",
-      "url": "https://www.thehindu.com/news/national/karnataka/ancient-turtle-species-discovered-in-gokak-in-belagavi-in-lucky-accident/article71847841.ece"
-    },
-    {
-      "component_type": "compact_item",
-      "headline": "How Cashfree and Littl are bringing agentic payments to Indian households",
-      "summary": "India's homegrown personal AI agent Littl can now execute bill payments securely on user behalf via Cashfree Wallets and UPI.",
-      "region_tag": "Pan-India",
-      "source_name": "YourStory",
-      "url": "https://yourstory.com/2026/12/cashfree-littl-bringing-agentic-payments-indian-households"
-    },
-    {
-      "component_type": "compact_item",
-      "headline": "CCMB unlocks African catfish survival secrets",
-      "summary": "Researchers detailed how the invasive catfish species breathes air, burrows into mud, and travels across land during adverse conditions.",
-      "region_tag": "Pan-India",
-      "source_name": "The Hindu Science",
-      "url": "https://www.thehindu.com/sci-tech/science/ccmb-unlocks-african-catfishs-survival-secrets/article71844936.ece"
-    },
-    {
-      "component_type": "compact_item",
-      "headline": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "summary": "Mistral AI released its newest discovery model aimed at accelerating scientific research workflows globally.",
+      "headline": "Shellvetica",
+      "summary": "Shellvetica highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "https://mistral.ai/news/mistral-discovery/"
+      "url": "https://eieio.games/shellvetica/"
     },
     {
       "component_type": "compact_item",
-      "headline": "Starship Caught",
-      "summary": "Starship Caught highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
+      "headline": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "summary": "Opus 5.6 passes Opus 5.5 as most condescending model highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/"
     },
     {
       "component_type": "compact_item",
-      "headline": "Tell HN: Upvote interesting stories on /newest",
-      "summary": "Friendly reminder: You can influence what appears on the HN frontpage.Use the \"upvote\" triangle button next to any story to boost its points.",
+      "headline": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "summary": "Show HN: Tracking HN sentiment on AI labs and their models highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=51008888"
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
     },
     {
       "component_type": "compact_item",
-      "headline": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "summary": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
+      "headline": "A sonnet for another machine",
+      "summary": "A sonnet for another machine highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=51016411"
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
     },
     {
       "component_type": "compact_item",
-      "headline": "The Blood programming language",
-      "summary": "The Blood programming language highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
+      "headline": "Beating optimized CUDA with ordinary Rust",
+      "summary": "Beating optimized CUDA with ordinary Rust highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "https://github.com/anomalyco/blood"
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
     },
     {
       "component_type": "compact_item",
-      "headline": "Verified ZDR",
-      "summary": "Verified ZDR highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
+      "headline": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "summary": "Neon vs. Opus: we measured what benchmarks can't tell you highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr/"
+      "url": "https://devin.ai/blog/neon-vs-opus"
     },
     {
       "component_type": "compact_item",
-      "headline": "Google got Gemini back to the frontier",
-      "summary": "Google got Gemini back to the frontier highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
+      "headline": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "summary": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+      "url": "https://www.fermionresearch.com/research/neutrino-2/"
     },
     {
       "component_type": "compact_item",
-      "headline": "Ask HN: Best book you read in 2026?",
-      "summary": "Ask HN: Best book you read in 2026? highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
+      "headline": "Paged Out Issue #10 [pdf]",
+      "summary": "Paged Out Issue #10 [pdf] highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=51008021"
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf"
     },
     {
       "component_type": "compact_item",
-      "headline": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "summary": "Mistral launching new Max-Tier: $1.8k in Vibe usage highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
+      "headline": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "summary": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021) highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "https://mistral.ai/pricing/"
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html"
     },
     {
       "component_type": "compact_item",
-      "headline": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "summary": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
+      "headline": "What happened to SkyMall's IP addresses?",
+      "summary": "What happened to SkyMall's IP addresses? highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8"
+      "url": "https://quin.fyi/posts/skymall.html"
     },
     {
       "component_type": "compact_item",
-      "headline": "The bitter lesson is still upon us",
-      "summary": "The bitter lesson is still upon us highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
+      "headline": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "summary": "Firecracker vs. GVisor for AI Agent Sandboxes highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/"
-    },
-    {
-      "component_type": "compact_item",
-      "headline": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-      "summary": "VioletOS: Smartphone operating system built on the seL4 microkernel highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
-      "region_tag": "Global",
-      "source_name": "Hacker News",
-      "url": "https://tellviolet.com/"
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
     }
   ],
   "hackathons": [
@@ -248,48 +248,6 @@
       "score": 108
     },
     {
-      "title": "ETHChiangmai & Longevity Hackathon 2026",
-      "url": "https://chiangmai.devfolio.co/",
-      "source": "Devfolio",
-      "place": "Chang Wat Chiang Mai, Thailand",
-      "city": "Pan-India",
-      "mode": "Hybrid",
-      "is_india": true,
-      "status": "closing_soon",
-      "status_label": "Closing Soon",
-      "is_closing_soon": true,
-      "deadline": "Dec 23, 2026",
-      "deadline_iso": "2026-12-23T16:59:00Z",
-      "starts_at": "2026-12-26T01:00:00.000Z",
-      "ends_at": "2026-12-27T01:00:00.000Z",
-      "prize_pool": null,
-      "summary": "Themes: Blockchain, AI, HealthTech.",
-      "is_featured": false,
-      "badge": null,
-      "score": 120
-    },
-    {
-      "title": "DATAXSCAPE 2.0",
-      "url": "https://unstop.com/hackathons/dataxscape-20-panimalar-engineering-college-pec-chennai-1882093",
-      "source": "Unstop",
-      "place": "Chennai",
-      "city": "Chennai",
-      "mode": "In-Person",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Dec 25, 2026",
-      "deadline_iso": "2026-12-25T18:29:00Z",
-      "starts_at": null,
-      "ends_at": "2026-12-25T23:59:00+05:30",
-      "prize_pool": null,
-      "summary": "Organized by Panimalar Engineering College (PEC), Chennai on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 107
-    },
-    {
       "title": "Hacksprint 3.0",
       "url": "https://hacksprint-3.devfolio.co/",
       "source": "Devfolio",
@@ -308,7 +266,7 @@
       "summary": "Themes: No Restrictions.",
       "is_featured": false,
       "badge": null,
-      "score": 119
+      "score": 120
     },
     {
       "title": "hack-mas",
@@ -329,7 +287,28 @@
       "summary": "Themes: No Restrictions.",
       "is_featured": false,
       "badge": null,
-      "score": 118
+      "score": 119
+    },
+    {
+      "title": "DV Python Debugging Test",
+      "url": "https://unstop.com/hackathons/dv-python-debugging-test-abes-engineering-college-1883172",
+      "source": "Unstop",
+      "place": "Online · India",
+      "city": "Online · India",
+      "mode": "Online",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Dec 30, 2026",
+      "deadline_iso": "2026-12-30T04:05:00Z",
+      "starts_at": null,
+      "ends_at": "2026-12-30T09:35:00+05:30",
+      "prize_pool": null,
+      "summary": "Organized by ABES Engineering College on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 99
     },
     {
       "title": "Innerve 11.0",
@@ -350,7 +329,7 @@
       "summary": "Themes: No Restrictions.",
       "is_featured": false,
       "badge": null,
-      "score": 117
+      "score": 118
     },
     {
       "title": "Winter of Code 6.0",
@@ -371,49 +350,7 @@
       "summary": "Themes: No Restrictions.",
       "is_featured": false,
       "badge": null,
-      "score": 116
-    },
-    {
-      "title": "INNERVE 11",
-      "url": "https://unstop.com/hackathons/innerve-11-army-institute-of-technology-ait-pune-1879265",
-      "source": "Unstop",
-      "place": "Pune",
-      "city": "Pune",
-      "mode": "In-Person",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Dec 31, 2026",
-      "deadline_iso": "2026-12-30T18:30:00Z",
-      "starts_at": null,
-      "ends_at": "2026-12-31T00:00:00+05:30",
-      "prize_pool": null,
-      "summary": "Organized by Army Institute of Technology (AIT), Pune on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 96
-    },
-    {
-      "title": "Brand Rebrand 2026",
-      "url": "https://unstop.com/hackathons/brand-rebrand-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1878816",
-      "source": "Unstop",
-      "place": "Online · India",
-      "city": "Online · India",
-      "mode": "Online",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Dec 31, 2026",
-      "deadline_iso": "2026-12-31T16:59:00Z",
-      "starts_at": null,
-      "ends_at": "2026-12-31T22:29:00+05:30",
-      "prize_pool": "Note: The Prize money is part of the OpenCode Subevent Prize...",
-      "summary": "Organized by Indian Institute of Information Technology (IIIT), Allahabad on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 96
+      "score": 117
     },
     {
       "title": "HACK WITH GDG S4",
@@ -434,7 +371,7 @@
       "summary": "Themes: No Restrictions.",
       "is_featured": false,
       "badge": null,
-      "score": 115
+      "score": 116
     },
     {
       "title": "Hack Nexus 2027",
@@ -455,7 +392,7 @@
       "summary": "Themes: No Restrictions.",
       "is_featured": false,
       "badge": null,
-      "score": 114
+      "score": 115
     },
     {
       "title": "GOA BUILDATHON 27",
@@ -476,7 +413,7 @@
       "summary": "Themes: No Restrictions.",
       "is_featured": false,
       "badge": null,
-      "score": 113
+      "score": 114
     },
     {
       "title": "Techacks 5.0",
@@ -497,11 +434,32 @@
       "summary": "Themes: AI, HealthTech, Hardware.",
       "is_featured": false,
       "badge": null,
-      "score": 112
+      "score": 113
     },
     {
-      "title": "DREAMSPARK 2026 – Open Innovation Hackathon",
-      "url": "https://unstop.com/hackathons/dreamspark-2026-open-innovation-hackathon-infotechiezz-1880853",
+      "title": "Neural Vault: The Black-Box ML Challenge | Neural Nexus'27",
+      "url": "https://unstop.com/hackathons/neural-vault-the-black-box-ml-challenge-neural-nexus27-neural-nexus27-the-ai-bootcamp-dy-patil-ramrao-adik-in-1880095",
+      "source": "Unstop",
+      "place": "Mumbai",
+      "city": "Mumbai",
+      "mode": "In-Person",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Jan 02, 2027",
+      "deadline_iso": "2027-01-01T18:48:00Z",
+      "starts_at": null,
+      "ends_at": "2027-01-02T00:18:00+05:30",
+      "prize_pool": "INR 8000",
+      "summary": "Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 107
+    },
+    {
+      "title": "DV Python Debugging Test - Unit 5 Set A (Visualization Best Practices and Case Studies)",
+      "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-a-visualization-best-practices-and-case-studies-abes-engineering-college-1875904",
       "source": "Unstop",
       "place": "Online · India",
       "city": "Online · India",
@@ -511,14 +469,56 @@
       "status_label": "Upcoming",
       "is_closing_soon": false,
       "deadline": "Jan 03, 2027",
-      "deadline_iso": "2027-01-03T12:30:00Z",
+      "deadline_iso": "2027-01-02T18:30:00Z",
       "starts_at": null,
-      "ends_at": "2027-01-03T18:00:00+05:30",
+      "ends_at": "2027-01-03T00:00:00+05:30",
       "prize_pool": null,
-      "summary": "Organized by InfoTechiezz on Unstop.",
+      "summary": "Organized by ABES Engineering College on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 102
+      "score": 94
+    },
+    {
+      "title": "DV Python Debugging Test - Unit 5 Set B (Visualization Best Practices and Case Studies)",
+      "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-5-set-b-visualization-best-practices-and-case-studies-abes-engineering-college-1875971",
+      "source": "Unstop",
+      "place": "Online · India",
+      "city": "Online · India",
+      "mode": "Online",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Jan 03, 2027",
+      "deadline_iso": "2027-01-02T18:30:00Z",
+      "starts_at": null,
+      "ends_at": "2027-01-03T00:00:00+05:30",
+      "prize_pool": null,
+      "summary": "Organized by ABES Engineering College on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 93
+    },
+    {
+      "title": "UNBound 1.0: 24-Hour Hackathon",
+      "url": "https://unstop.com/hackathons/unbound-10-24-hour-hackathon-vit-bhopal-university-vit-bhopal-1882095",
+      "source": "Unstop",
+      "place": "Pan-India",
+      "city": "Pan-India",
+      "mode": "Hybrid",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Jan 03, 2027",
+      "deadline_iso": "2027-01-03T09:30:00Z",
+      "starts_at": null,
+      "ends_at": "2027-01-03T15:00:00+05:30",
+      "prize_pool": null,
+      "summary": "Organized by VIT Bhopal University (VIT), Bhopal on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 105
     },
     {
       "title": "HACK 6.0",
@@ -539,7 +539,7 @@
       "summary": "Themes: No Restrictions.",
       "is_featured": false,
       "badge": null,
-      "score": 111
+      "score": 112
     },
     {
       "title": "Startup Sengal 2027",
@@ -560,53 +560,11 @@
       "summary": "Themes: No Restrictions.",
       "is_featured": false,
       "badge": null,
-      "score": 110
+      "score": 111
     },
     {
-      "title": "Winter Data analytics Hackathon",
-      "url": "https://unstop.com/hackathons/winter-data-analytics-hackathon-product-space-1881048",
-      "source": "Unstop",
-      "place": "Online · India",
-      "city": "Online · India",
-      "mode": "Online",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Jan 03, 2027",
-      "deadline_iso": "2027-01-03T18:29:00Z",
-      "starts_at": null,
-      "ends_at": "2027-01-03T23:59:00+05:30",
-      "prize_pool": "INR 25000",
-      "summary": "Organized by Product Space on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 107
-    },
-    {
-      "title": "Data Analytics Hackathon",
-      "url": "https://unstop.com/hackathons/data-analytics-hackathon-product-space-1878413",
-      "source": "Unstop",
-      "place": "Online · India",
-      "city": "Online · India",
-      "mode": "Online",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Jan 03, 2027",
-      "deadline_iso": "2027-01-03T18:29:00Z",
-      "starts_at": null,
-      "ends_at": "2027-01-03T23:59:00+05:30",
-      "prize_pool": "INR 30000",
-      "summary": "Organized by Product Space on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 98
-    },
-    {
-      "title": "YSEC ARENA 2027 | International CTF | ₹1,05,000 Cash Prize Pool",
-      "url": "https://unstop.com/hackathons/yseccyber-beginner-ctf-20-challenges-one-night-yseccyber-institute-1874207",
+      "title": "DV Python Debugging Test - Unit 4 Set 1 (Interactive Visualization)",
+      "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-1-interactive-visualization-abes-engineering-college-1877348",
       "source": "Unstop",
       "place": "Online · India",
       "city": "Online · India",
@@ -616,14 +574,35 @@
       "status_label": "Upcoming",
       "is_closing_soon": false,
       "deadline": "Jan 04, 2027",
-      "deadline_iso": "2027-01-03T19:30:00Z",
+      "deadline_iso": "2027-01-03T18:30:00Z",
       "starts_at": null,
-      "ends_at": "2027-01-04T01:00:00+05:30",
-      "prize_pool": "₹50,000 cash + LinkedIn Premium (3 Months) + 1 Year Mobile...",
-      "summary": "Organized by YSecCyber Institute on Unstop.",
+      "ends_at": "2027-01-04T00:00:00+05:30",
+      "prize_pool": null,
+      "summary": "Organized by ABES Engineering College on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 95
+      "score": 91
+    },
+    {
+      "title": "DV Python Debugging Test - Unit 4 Set 2 (Interactive Visualization)",
+      "url": "https://unstop.com/hackathons/dv-python-debugging-test-unit-4-set-2-interactive-visualization-abes-engineering-college-1877356",
+      "source": "Unstop",
+      "place": "Online · India",
+      "city": "Online · India",
+      "mode": "Online",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Jan 04, 2027",
+      "deadline_iso": "2027-01-03T18:30:00Z",
+      "starts_at": null,
+      "ends_at": "2027-01-04T00:00:00+05:30",
+      "prize_pool": null,
+      "summary": "Organized by ABES Engineering College on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 90
     },
     {
       "title": "Code Relay",
@@ -644,7 +623,7 @@
       "summary": "Organized by Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 109
+      "score": 87
     },
     {
       "title": "Makeathon 9.0",
@@ -661,6 +640,48 @@
       "deadline_iso": "2027-01-05T18:29:00Z",
       "starts_at": "2027-01-30T05:30:00.000Z",
       "ends_at": "2027-01-31T04:00:00.000Z",
+      "prize_pool": null,
+      "summary": "Themes: No Restrictions.",
+      "is_featured": false,
+      "badge": null,
+      "score": 110
+    },
+    {
+      "title": "INVERTIX'27",
+      "url": "https://unstop.com/hackathons/invertix27-jeppiaar-engineering-college-jec-chennai-1883068",
+      "source": "Unstop",
+      "place": "Chennai",
+      "city": "Chennai",
+      "mode": "Hybrid",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Jan 06, 2027",
+      "deadline_iso": "2027-01-05T18:30:00Z",
+      "starts_at": null,
+      "ends_at": "2027-01-06T00:00:00+05:30",
+      "prize_pool": null,
+      "summary": "Organized by Jeppiaar Engineering College (JEC), Chennai on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 100
+    },
+    {
+      "title": "Flat Hack",
+      "url": "https://flat-hack.devfolio.co/",
+      "source": "Devfolio",
+      "place": "Noida",
+      "city": "Delhi NCR",
+      "mode": "In-Person",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Jan 06, 2027",
+      "deadline_iso": "2027-01-06T18:29:00Z",
+      "starts_at": "2027-01-09T04:30:00.000Z",
+      "ends_at": "2027-01-10T16:30:00.000Z",
       "prize_pool": null,
       "summary": "Themes: No Restrictions.",
       "is_featured": false,
@@ -684,6 +705,48 @@
       "ends_at": "2027-01-07T18:00:00+05:30",
       "prize_pool": null,
       "summary": "Organized by JM VERTEX TECHNOLOGIES PVT LTD on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 88
+    },
+    {
+      "title": "UEC BuildFest Hackathon 2027",
+      "url": "https://unstop.com/hackathons/uec-buildfest-hackathon-2027-uec-buildfest-ujjain-engineering-college-uec-ujjain-1857225",
+      "source": "Unstop",
+      "place": "Pan-India",
+      "city": "Pan-India",
+      "mode": "Hybrid",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Jan 07, 2027",
+      "deadline_iso": "2027-01-07T16:43:00Z",
+      "starts_at": null,
+      "ends_at": "2027-01-07T22:13:00+05:30",
+      "prize_pool": null,
+      "summary": "Organized by Ujjain Engineering College (UEC), Ujjain on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 104
+    },
+    {
+      "title": "Beyond Tomorrow Summit Chapter 2",
+      "url": "https://unstop.com/hackathons/beyond-tomorrow-summit-chapter-2-datanovathon-1874525",
+      "source": "Unstop",
+      "place": "Online · India",
+      "city": "Online · India",
+      "mode": "Online",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Jan 08, 2027",
+      "deadline_iso": "2027-01-08T05:22:00Z",
+      "starts_at": null,
+      "ends_at": "2027-01-08T10:52:00+05:30",
+      "prize_pool": "USD 1000",
+      "summary": "Organized by DataNovathon on Unstop.",
       "is_featured": false,
       "badge": null,
       "score": 110
@@ -729,48 +792,6 @@
       "is_featured": false,
       "badge": null,
       "score": 106
-    },
-    {
-      "title": "DOOMVERSE Hackathon 2026",
-      "url": "https://unstop.com/hackathons/doomverse-hackathon-2026-invoqe-1876152",
-      "source": "Unstop",
-      "place": "Online · India",
-      "city": "Online · India",
-      "mode": "Online",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Jan 11, 2027",
-      "deadline_iso": "2027-01-11T15:30:00Z",
-      "starts_at": null,
-      "ends_at": "2027-01-11T21:00:00+05:30",
-      "prize_pool": "Winners Certificate + Networking Opportunities + Open Source...",
-      "summary": "Organized by Invoqe on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 95
-    },
-    {
-      "title": "National Level Hackathon 2027",
-      "url": "https://unstop.com/hackathons/national-level-hackathon-2027-thakur-institute-of-management-studies-career-development-and-research-timscdr--1747444",
-      "source": "Unstop",
-      "place": "Mumbai",
-      "city": "Mumbai",
-      "mode": "In-Person",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Jan 15, 2027",
-      "deadline_iso": "2027-01-14T18:31:00Z",
-      "starts_at": null,
-      "ends_at": "2027-01-15T00:01:00+05:30",
-      "prize_pool": null,
-      "summary": "Organized by Thakur Institute of Management Studies, Career Development and Research (TIMSCDR), Mumbai on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 98
     },
     {
       "title": "CODERAVE 2.0",
@@ -962,11 +983,74 @@
       "score": 97
     },
     {
-      "title": "KU Hackathon 2027 : A 24-Hour Non-Stop Innovation Challenge",
-      "url": "https://unstop.com/hackathons/ku-hackathon-2027-a-24-hour-non-stop-innovation-challenge-kalinga-university-raipur-1878358",
+      "title": "QuantAI Hackathon",
+      "url": "https://unstop.com/hackathons/quantai-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884813",
       "source": "Unstop",
-      "place": "Pan-India",
-      "city": "Pan-India",
+      "place": "Jaipur",
+      "city": "Jaipur",
+      "mode": "In-Person",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Jan 21, 2027",
+      "deadline_iso": "2027-01-20T18:30:00Z",
+      "starts_at": null,
+      "ends_at": "2027-01-21T00:00:00+05:30",
+      "prize_pool": "INR 15000",
+      "summary": "Organized by LNM Institute of Information Technology (LNMIIT), Jaipur on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 102
+    },
+    {
+      "title": "Product Management Hackathon",
+      "url": "https://unstop.com/hackathons/product-management-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884677",
+      "source": "Unstop",
+      "place": "Jaipur",
+      "city": "Jaipur",
+      "mode": "In-Person",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Jan 21, 2027",
+      "deadline_iso": "2027-01-20T18:30:00Z",
+      "starts_at": null,
+      "ends_at": "2027-01-21T00:00:00+05:30",
+      "prize_pool": "INR 15000",
+      "summary": "Organized by LNM Institute of Information Technology (LNMIIT), Jaipur on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 101
+    },
+    {
+      "title": "Alice, Bob, Go!",
+      "url": "https://unstop.com/hackathons/alice-bob-go-lnm-institute-of-information-technology-lnmiit-jaipur-1883946",
+      "source": "Unstop",
+      "place": "Jaipur",
+      "city": "Jaipur",
+      "mode": "In-Person",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Jan 21, 2027",
+      "deadline_iso": "2027-01-20T18:30:00Z",
+      "starts_at": null,
+      "ends_at": "2027-01-21T00:00:00+05:30",
+      "prize_pool": null,
+      "summary": "Organized by LNM Institute of Information Technology (LNMIIT), Jaipur on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 98
+    },
+    {
+      "title": "LNMHacks 9.0: CTF 4.O",
+      "url": "https://unstop.com/hackathons/lnmhacks-90-ctf-4o-lnm-institute-of-information-technology-lnmiit-jaipur-1883952",
+      "source": "Unstop",
+      "place": "Jaipur",
+      "city": "Jaipur",
       "mode": "Hybrid",
       "is_india": true,
       "status": "upcoming",
@@ -977,52 +1061,52 @@
       "starts_at": null,
       "ends_at": "2027-01-21T00:00:00+05:30",
       "prize_pool": null,
-      "summary": "Organized by Kalinga University, Raipur on Unstop.",
+      "summary": "Organized by LNM Institute of Information Technology (LNMIIT), Jaipur on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 101
+      "score": 97
     },
     {
-      "title": "OpenGrid 1.0",
-      "url": "https://unstop.com/hackathons/opengrid-10-hackhire-1879273",
+      "title": "Coding Cascade",
+      "url": "https://unstop.com/hackathons/coding-cascade-lnm-institute-of-information-technology-lnmiit-jaipur-1883942",
       "source": "Unstop",
-      "place": "Online · India",
-      "city": "Online · India",
-      "mode": "Online",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Jan 21, 2027",
-      "deadline_iso": "2027-01-21T06:30:00Z",
-      "starts_at": null,
-      "ends_at": "2027-01-21T12:00:00+05:30",
-      "prize_pool": null,
-      "summary": "Organized by HackHire on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 99
-    },
-    {
-      "title": "NIRMAAN Hackathon",
-      "url": "https://unstop.com/hackathons/nirmaan-hackathon-gh-raisoni-college-of-engineering-and-management-pune-1874095",
-      "source": "Unstop",
-      "place": "Pune",
-      "city": "Pune",
+      "place": "Jaipur",
+      "city": "Jaipur",
       "mode": "In-Person",
       "is_india": true,
       "status": "upcoming",
       "status_label": "Upcoming",
       "is_closing_soon": false,
-      "deadline": "Jan 23, 2027",
-      "deadline_iso": "2027-01-23T15:30:00Z",
+      "deadline": "Jan 21, 2027",
+      "deadline_iso": "2027-01-20T18:30:00Z",
       "starts_at": null,
-      "ends_at": "2027-01-23T21:00:00+05:30",
-      "prize_pool": "INR 10000",
-      "summary": "Raisoni College of Engineering and Management, Pune on Unstop.",
+      "ends_at": "2027-01-21T00:00:00+05:30",
+      "prize_pool": "INR 5000",
+      "summary": "Organized by LNM Institute of Information Technology (LNMIIT), Jaipur on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 94
+      "score": 96
+    },
+    {
+      "title": "LNMHacks 9.0: Hackathon",
+      "url": "https://unstop.com/hackathons/lnmhacks-90-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1883949",
+      "source": "Unstop",
+      "place": "Jaipur",
+      "city": "Jaipur",
+      "mode": "In-Person",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Jan 21, 2027",
+      "deadline_iso": "2027-01-20T18:30:00Z",
+      "starts_at": null,
+      "ends_at": "2027-01-21T00:00:00+05:30",
+      "prize_pool": null,
+      "summary": "Organized by LNM Institute of Information Technology (LNMIIT), Jaipur on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 95
     },
     {
       "title": "Astrathon",
@@ -1046,151 +1130,25 @@
       "score": 96
     },
     {
-      "title": "Evolvers Hyderabad Season 2",
-      "url": "https://unstop.com/hackathons/evolvers-hyderabad-season-2-evolvers-hyderabad-1858148",
-      "source": "Unstop",
-      "place": "Hyderabad",
-      "city": "Hyderabad",
-      "mode": "In-Person",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Jan 26, 2027",
-      "deadline_iso": "2027-01-26T18:29:00Z",
-      "starts_at": null,
-      "ends_at": "2027-01-26T23:59:00+05:30",
-      "prize_pool": "Internship opportunities",
-      "summary": "Organized by Evolvers Hyderabad on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 96
-    },
-    {
-      "title": "XYRON FLAGFALL 2027",
-      "url": "https://unstop.com/hackathons/xyron-flagfall-2027-xyronone-1881178",
+      "title": "DataQuest 2027",
+      "url": "https://unstop.com/hackathons/dataquest-2027-iit-kharagpur-1883713",
       "source": "Unstop",
       "place": "Online · India",
       "city": "Online · India",
-      "mode": "Online",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Jan 27, 2027",
-      "deadline_iso": "2027-01-26T20:30:00Z",
-      "starts_at": null,
-      "ends_at": "2027-01-27T02:00:00+05:30",
-      "prize_pool": "Winner Certificate",
-      "summary": "Organized by Xyron.one on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 105
-    },
-    {
-      "title": "Hackcelerate '27 - National Level 24-Hour Innovation Hackathon",
-      "url": "https://unstop.com/hackathons/hackcelerate-27-national-level-24-hour-innovation-hackathon-srm-university-ramapuram-chennai-1876816",
-      "source": "Unstop",
-      "place": "Chennai",
-      "city": "Chennai",
-      "mode": "In-Person",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Jan 30, 2027",
-      "deadline_iso": "2027-01-30T04:30:00Z",
-      "starts_at": null,
-      "ends_at": "2027-01-30T10:00:00+05:30",
-      "prize_pool": "INR 50000",
-      "summary": "Organized by SRM University, Ramapuram, Chennai on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 100
-    },
-    {
-      "title": "BuildAndBreak India National Hackathon",
-      "url": "https://unstop.com/hackathons/buildandbreak-india-national-hackathon-buildx-1881636",
-      "source": "Unstop",
-      "place": "Online · India",
-      "city": "Online · India",
-      "mode": "Online",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Jan 30, 2027",
-      "deadline_iso": "2027-01-30T04:31:24Z",
-      "starts_at": null,
-      "ends_at": "2027-01-30T10:01:24+05:30",
-      "prize_pool": "10,000 Rs Prize Pool | Paid Internship opportunities",
-      "summary": "Organized by BuildX on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 106
-    },
-    {
-      "title": "DEAD NOCTIS CTF",
-      "url": "https://unstop.com/hackathons/dead-noctis-ctf-koneru-lakshmaiah-education-foundation-kl-university-guntur-1866684",
-      "source": "Unstop",
-      "place": "Pan-India",
-      "city": "Pan-India",
       "mode": "Hybrid",
       "is_india": true,
       "status": "upcoming",
       "status_label": "Upcoming",
       "is_closing_soon": false,
-      "deadline": "Jan 31, 2027",
-      "deadline_iso": "2027-01-31T03:30:00Z",
+      "deadline": "Jan 24, 2027",
+      "deadline_iso": "2027-01-24T18:29:00Z",
       "starts_at": null,
-      "ends_at": "2027-01-31T09:00:00+05:30",
-      "prize_pool": "INR 50000",
-      "summary": "Organized by Koneru Lakshmaiah Education Foundation (K.L. University), Guntur on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 94
-    },
-    {
-      "title": "आRAMBH",
-      "url": "https://unstop.com/hackathons/aarambh-catalyst-crew-dev-community-1877113",
-      "source": "Unstop",
-      "place": "Online · India",
-      "city": "Online · India",
-      "mode": "Online",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Feb 07, 2027",
-      "deadline_iso": "2027-02-07T04:30:00Z",
-      "starts_at": null,
-      "ends_at": "2027-02-07T10:00:00+05:30",
+      "ends_at": "2027-01-24T23:59:00+05:30",
       "prize_pool": null,
-      "summary": "Organized by Catalyst Crew Dev Community on Unstop.",
+      "summary": "Organized by Indian Institute of Technology (IIT), Kharagpur on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 87
-    },
-    {
-      "title": "UI/UX Showdown",
-      "url": "https://unstop.com/hackathons/uiux-showdown-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-bhuba-1881125",
-      "source": "Unstop",
-      "place": "Bhubaneswar",
-      "city": "Bhubaneswar",
-      "mode": "Hybrid",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Feb 07, 2027",
-      "deadline_iso": "2027-02-07T08:00:14Z",
-      "starts_at": null,
-      "ends_at": "2027-02-07T13:30:14+05:30",
-      "prize_pool": "INR 15000",
-      "summary": "Organized by International Institute of Information Technology (IIIT), Bhubaneswar on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 107
+      "score": 95
     },
     {
       "title": "NeuraMorphix HackForge 2.0",
@@ -1211,70 +1169,112 @@
       "summary": "Organized by SRM Institute of Science and Technology (SRMIST), Kattankulathur, Chennai on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 108
+      "score": 86
     },
     {
-      "title": "ML Open | Enyugma '27-IIIT Bhagalpur",
-      "url": "https://unstop.com/hackathons/ml-open-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874965",
+      "title": "ZECKATHON | Mega-Hackathon 2027 – Win to Get Hired | ₹30 Lakhs Worth of Stipends",
+      "url": "https://unstop.com/hackathons/zeckathon-mega-hackathon-2027-win-to-get-hired-rs30-lakhs-worth-of-stipends-zetheta-algorithms-pvt-ltd-1877958",
       "source": "Unstop",
-      "place": "Pan-India",
-      "city": "Pan-India",
-      "mode": "Hybrid",
+      "place": "Online · India",
+      "city": "Online · India",
+      "mode": "Online",
       "is_india": true,
       "status": "upcoming",
       "status_label": "Upcoming",
       "is_closing_soon": false,
-      "deadline": "Feb 20, 2027",
-      "deadline_iso": "2027-02-20T08:30:00Z",
+      "deadline": "Feb 17, 2027",
+      "deadline_iso": "2027-02-17T18:29:00Z",
       "starts_at": null,
-      "ends_at": "2027-02-20T14:00:00+05:30",
-      "prize_pool": "INR 35000",
-      "summary": "Organized by Indian Institute of Information Technology (IIIT), Bhagalpur on Unstop.",
+      "ends_at": "2027-02-17T23:59:00+05:30",
+      "prize_pool": "INR 250000",
+      "summary": "Organized by Zetheta Algorithms Pvt.",
       "is_featured": false,
       "badge": null,
-      "score": 88
+      "score": 106
     },
     {
-      "title": "DotSlash 10.0 – Beyond the Binary",
-      "url": "https://unstop.com/hackathons/dotslash-100-beyond-the-binary-acm-nit-surat-1873255",
+      "title": "MatruCare AI: 36-Hour National-Level Online Hackathon 2027",
+      "url": "https://unstop.com/hackathons/matrucare-ai-36-hour-national-level-online-hackathon-2027-matrucare-ai-1886805",
       "source": "Unstop",
-      "place": "Pan-India",
-      "city": "Pan-India",
-      "mode": "Hybrid",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Feb 21, 2027",
-      "deadline_iso": "2027-02-21T16:30:00Z",
-      "starts_at": null,
-      "ends_at": "2027-02-21T22:00:00+05:30",
-      "prize_pool": "The Infinity Award, plus swag. CodeCrafters VIP 2 years ($720)...",
-      "summary": "Organized by ACM NIT Surat on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 91
-    },
-    {
-      "title": "HackRift",
-      "url": "https://unstop.com/hackathons/hackrift-hoollow-1865420",
-      "source": "Unstop",
-      "place": "Pan-India",
-      "city": "Pan-India",
-      "mode": "Hybrid",
+      "place": "Online · India",
+      "city": "Online · India",
+      "mode": "Online",
       "is_india": true,
       "status": "upcoming",
       "status_label": "Upcoming",
       "is_closing_soon": false,
       "deadline": "Feb 25, 2027",
-      "deadline_iso": "2027-02-25T06:29:00Z",
+      "deadline_iso": "2027-02-24T18:30:00Z",
       "starts_at": null,
-      "ends_at": "2027-02-25T11:59:00+05:30",
-      "prize_pool": "Claude Pro Subscription & 3 months of ElevenLabs Pro (600K...",
-      "summary": "Organized by Hoollow on Unstop.",
+      "ends_at": "2027-02-25T00:00:00+05:30",
+      "prize_pool": "Paid Internship",
+      "summary": "Organized by MatruCare AI on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 97
+      "score": 109
+    },
+    {
+      "title": "Algo15 – 24-Hour SDG Challenge (Software Edition)",
+      "url": "https://unstop.com/hackathons/algo15-24-hour-sdg-challenge-software-edition-kpr-institute-of-engineering-and-technology-kpriet-coimbatore-1882198",
+      "source": "Unstop",
+      "place": "Pan-India",
+      "city": "Pan-India",
+      "mode": "Hybrid",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Feb 26, 2027",
+      "deadline_iso": "2027-02-26T04:30:00Z",
+      "starts_at": null,
+      "ends_at": "2027-02-26T10:00:00+05:30",
+      "prize_pool": "INR 30,000 cash prize pool for Round 2 Finale winners, plus...",
+      "summary": "Organized by KPR Institute of Engineering and Technology (KPRIET), Coimbatore on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 108
+    },
+    {
+      "title": "Agentic AI Hackathon | Ignisia '27 : MIT-WPU International Tech Fest",
+      "url": "https://unstop.com/hackathons/agentic-ai-hackathon-ignisia27-mit-wpu-international-tech-fest-ignisia-international-tech-fest-mit-world-peac-1882169",
+      "source": "Unstop",
+      "place": "Pune",
+      "city": "Pune",
+      "mode": "In-Person",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Feb 27, 2027",
+      "deadline_iso": "2027-02-27T06:30:00Z",
+      "starts_at": null,
+      "ends_at": "2027-02-27T12:00:00+05:30",
+      "prize_pool": null,
+      "summary": "Organized by MIT World Peace University, Pune, Maharashtra on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 103
+    },
+    {
+      "title": "India AI Fest 2027 | AI Hackathon",
+      "url": "https://unstop.com/hackathons/crp-india-ai-fest-2027-ai-hackathon-internet-and-mobile-association-of-india-1814354",
+      "source": "Unstop",
+      "place": "Online · India",
+      "city": "Online · India",
+      "mode": "Online",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Mar 31, 2027",
+      "deadline_iso": "2027-03-31T18:29:00Z",
+      "starts_at": null,
+      "ends_at": "2027-03-31T23:59:00+05:30",
+      "prize_pool": null,
+      "summary": "Organized by Internet and Mobile Association of India on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 106
     },
     {
       "title": "SLAY HACKS",
@@ -1284,9 +1284,9 @@
       "city": "Online",
       "mode": "Online",
       "is_india": false,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
+      "status": "closing_soon",
+      "status_label": "Closing Soon",
+      "is_closing_soon": true,
       "deadline": "Nov 07 - Dec 25, 2026",
       "deadline_iso": "2026-12-25T23:59:59Z",
       "starts_at": null,
@@ -1295,7 +1295,7 @@
       "summary": "Themes: Beginner Friendly, Open Ended, Machine Learning/AI.",
       "is_featured": false,
       "badge": null,
-      "score": 1770
+      "score": 1823
     },
     {
       "title": "GenHacks",
@@ -1316,7 +1316,7 @@
       "summary": "Themes: Beginner Friendly, IoT, Machine Learning/AI.",
       "is_featured": false,
       "badge": null,
-      "score": 1914
+      "score": 1985
     },
     {
       "title": "ForgeHacks December 2026",
@@ -1337,7 +1337,7 @@
       "summary": "Themes: Beginner Friendly, Machine Learning/AI, Social Good.",
       "is_featured": false,
       "badge": null,
-      "score": 2042
+      "score": 2206
     },
     {
       "title": "Open Agentic Web Challenge",
@@ -1358,7 +1358,7 @@
       "summary": "Themes: Machine Learning/AI, Web, Social Good.",
       "is_featured": false,
       "badge": null,
-      "score": 8285
+      "score": 8674
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
@@ -1379,7 +1379,7 @@
       "summary": "Themes: Databases, Gaming, Machine Learning/AI.",
       "is_featured": false,
       "badge": null,
-      "score": 5287
+      "score": 5554
     },
     {
       "title": "Cosmo Hacks 2026",
@@ -1400,7 +1400,7 @@
       "summary": "Themes: Beginner Friendly, Open Ended, Education.",
       "is_featured": false,
       "badge": null,
-      "score": 4045
+      "score": 4204
     },
     {
       "title": "Twilio Voice AI Hackathon",
@@ -1421,7 +1421,7 @@
       "summary": "Themes: Machine Learning/AI, Communication, Voice skills.",
       "is_featured": false,
       "badge": null,
-      "score": 7204
+      "score": 7663
     },
     {
       "title": "Build with AI - PICO Space Program",
@@ -1442,7 +1442,7 @@
       "summary": "Themes: AR/VR, Machine Learning/AI, Web.",
       "is_featured": false,
       "badge": null,
-      "score": 1850
+      "score": 1962
     },
     {
       "title": "Nebius AI Builder Hackathon",
@@ -1463,7 +1463,7 @@
       "summary": "Themes: Machine Learning/AI, Beginner Friendly, Robotic Process Automation.",
       "is_featured": false,
       "badge": null,
-      "score": 1034
+      "score": 1451
     }
   ],
   "counts": {
@@ -1477,30 +1477,30 @@
   "cities": [
     {
       "city": "Pan-India",
-      "count": 24
+      "count": 21
     },
     {
       "city": "Online · India",
       "count": 12
     },
     {
-      "city": "Chennai",
-      "count": 5
+      "city": "Jaipur",
+      "count": 6
     },
     {
-      "city": "Pune",
-      "count": 3
+      "city": "Chennai",
+      "count": 4
     },
     {
       "city": "Mumbai",
       "count": 2
     },
     {
-      "city": "Bhubaneswar",
-      "count": 1
+      "city": "Pune",
+      "count": 2
     },
     {
-      "city": "Hyderabad",
+      "city": "Delhi NCR",
       "count": 1
     },
     {
@@ -1543,9 +1543,9 @@
     }
   ],
   "teaser": {
-    "generated_at": "2026-12-23T08:58:08Z",
-    "edition_date": "2026-12-23",
-    "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition) - Dec 23, 2026",
+    "generated_at": "2026-12-24T09:06:54Z",
+    "edition_date": "2026-12-24",
+    "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition)",
     "counts": {
       "total_hackathons": 59,
       "india_hackathons": 50,
@@ -1557,30 +1557,30 @@
     "cities": [
       {
         "city": "Pan-India",
-        "count": 24
+        "count": 21
       },
       {
         "city": "Online · India",
         "count": 12
       },
       {
-        "city": "Chennai",
-        "count": 5
+        "city": "Jaipur",
+        "count": 6
       },
       {
-        "city": "Pune",
-        "count": 3
+        "city": "Chennai",
+        "count": 4
       },
       {
         "city": "Mumbai",
         "count": 2
       },
       {
-        "city": "Bhubaneswar",
-        "count": 1
+        "city": "Pune",
+        "count": 2
       },
       {
-        "city": "Hyderabad",
+        "city": "Delhi NCR",
         "count": 1
       },
       {
@@ -1606,30 +1606,6 @@
         "is_featured": false
       },
       {
-        "title": "ETHChiangmai & Longevity Hackathon 2026",
-        "source": "Devfolio",
-        "place": "Chang Wat Chiang Mai, Thailand",
-        "city": "Pan-India",
-        "mode": "Hybrid",
-        "status": "closing_soon",
-        "status_label": "Closing Soon",
-        "deadline": "Dec 23, 2026",
-        "prize_pool": null,
-        "is_featured": false
-      },
-      {
-        "title": "DATAXSCAPE 2.0",
-        "source": "Unstop",
-        "place": "Chennai",
-        "city": "Chennai",
-        "mode": "In-Person",
-        "status": "upcoming",
-        "status_label": "Upcoming",
-        "deadline": "Dec 25, 2026",
-        "prize_pool": null,
-        "is_featured": false
-      },
-      {
         "title": "Hacksprint 3.0",
         "source": "Devfolio",
         "place": "Pan-India",
@@ -1640,26 +1616,50 @@
         "deadline": "Dec 28, 2026",
         "prize_pool": null,
         "is_featured": false
+      },
+      {
+        "title": "hack-mas",
+        "source": "Devfolio",
+        "place": "Online · India",
+        "city": "Online · India",
+        "mode": "Online",
+        "status": "upcoming",
+        "status_label": "Upcoming",
+        "deadline": "Dec 30, 2026",
+        "prize_pool": null,
+        "is_featured": false
+      },
+      {
+        "title": "DV Python Debugging Test",
+        "source": "Unstop",
+        "place": "Online · India",
+        "city": "Online · India",
+        "mode": "Online",
+        "status": "upcoming",
+        "status_label": "Upcoming",
+        "deadline": "Dec 30, 2026",
+        "prize_pool": null,
+        "is_featured": false
       }
     ],
     "preview_signals": [
       {
         "component_type": "hero_card",
-        "headline": "AI agents challenge online travel platforms with stronger trip planning and execution",
+        "headline": "AI Agents Behind Virtual Wedding Showed Independent Behaviour Beyond User Prompts",
         "region_tag": "Pan-India",
         "source_name": "Livemint Tech"
       },
       {
         "component_type": "metric_card",
-        "headline": "Jio Financial Services and Allianz Infuse Capital Into Reinsurance JV",
+        "headline": "Unacademy Cofounders Launch AI and Deeptech Fund Longshot Capital",
         "region_tag": "Pan-India",
         "source_name": "Inc42"
       },
       {
         "component_type": "metric_card",
-        "headline": "Over 42% of Refurbished Smartphone Sales on Cashify Comprise Five-Year-Old Devices",
+        "headline": "MobiKwik, Pine Labs, and Paytm Fall After UPI MDR Update",
         "region_tag": "Pan-India",
-        "source_name": "The Hindu Sci-Tech"
+        "source_name": "Inc42"
       }
     ],
     "active_sponsor": {
