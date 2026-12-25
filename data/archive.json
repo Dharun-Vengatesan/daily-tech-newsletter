@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-12-24T09:06:54Z",
+  "updated_at": "2026-12-25T09:18:36Z",
   "editions": [
+    {
+      "edition_date": "2026-12-25",
+      "generated_at": "2026-12-25T09:18:36Z",
+      "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition) - Dec 25, 2026",
+      "intro_note": "Welcome to today's edition highlighting major developments across Indian tech, enterprise artificial intelligence, science, and upcoming hackathons tailored for developers.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "Big Tech's $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?",
+          "summary": "Amazon, Microsoft, and Google parent Alphabet have announced about $81 billion in investment plans for India over periods spanning 2026 to 2030. These massive capital deployments prioritize building foundational digital infrastructure before scaling cheaper compute accessibility for local enterprises.",
+          "why_it_matters": "This unprecedented infrastructure surge will drastically lower latency and expand specialized GPU availability for Indian AI startups.",
+          "metric_badge": "$81B Investment",
+          "region_tag": "Pan-India",
+          "source_name": "Inc42",
+          "url": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹201.2 Cr",
+            "stat_label": "H1 FY27 Net Profit",
+            "headline": "PhonePe's financials: what the numbers show beyond UPI scale",
+            "one_line_hook": "PhonePe posted its first net profit as merchant payments and lending grow rapidly ahead of its planned IPO.",
+            "region_tag": "Pan-India",
+            "source_name": "YourStory",
+            "url": "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹3,406 Cr",
+            "stat_label": "TDB Disbursed Funds",
+            "headline": "Technology Development Board approves second cohort of 23 firms",
+            "one_line_hook": "The Technology Development Board has disbursed significant funding to 45 companies, heavily supporting deep-tech start-ups.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/technology/technology-development-board-approves-second-cohort-of-23-firms/article71853388.ece"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "AI to change IT services business models, create bigger opportunities for India: Anand Mahindra",
+            "one_line_hook": "Anand Mahindra noted in his New Year message that artificial intelligence will transform IT service models rather than eliminate the sector.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/ai-to-change-it-services-business-models-create-bigger-opportunities-for-india-anand-mahindra-11798185856091.html"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Data Quality Turned Out to Be the Real Bottleneck for Enterprise AI in 2026",
+            "one_line_hook": "Discussions at DES 2026 highlighted that data governance, lineage, and overall quality remained the primary hurdles for enterprise AI implementations.",
+            "region_tag": "Pan-India",
+            "source_name": "Analytics India Mag",
+            "url": "https://analyticsindiamag.com/ai-highlights/data-quality-was-the-ai-bottleneck-des-2026"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "IT Ministry publishes 'online safety' consultation paper mooting VPN registration, WhatsApp interoperability",
+            "one_line_hook": "The IT Ministry is actively seeking public input on regulatory frameworks regarding online safety, cyber frauds, and virtual private network use.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/technology/it-ministry-publishes-online-safety-consultation-paper-mooting-vpn-registration-whatsapp-interoperability/article71853571.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities",
+            "one_line_hook": "Foodtech major Eternal, the parent company of Zomato and Blinkit, received a substantial goods and services tax demand notice.",
+            "region_tag": "Maharashtra",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-24",
       "generated_at": "2026-12-24T09:06:54Z",
