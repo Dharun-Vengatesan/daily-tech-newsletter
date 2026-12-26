@@ -1,6 +1,73 @@
 {
-  "updated_at": "2026-12-25T09:18:36Z",
+  "updated_at": "2026-12-26T08:53:38Z",
   "editions": [
+    {
+      "edition_date": "2026-12-26",
+      "generated_at": "2026-12-26T08:53:38Z",
+      "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition)",
+      "intro_note": "Welcome to today's edition of the Daily Tech, Science & Hackathon Radar, bringing you crucial updates spanning Indian spacetech expansions, artificial intelligence research breakthroughs, and active developer competitions.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
+          "summary": "Spacetech unicorn Skyroot Aerospace has initiated development on its massive 300-acre rocket manufacturing and testing facility named Xpanse in Andhra Pradesh. The ambitious infrastructure project aims to ramp up annual production capacity to 40 orbital launch vehicles.",
+          "why_it_matters": "This strategic manufacturing hub significantly strengthens India's private commercial space capabilities and accelerates launch frequency for global payload customers.",
+          "metric_badge": "105 HN Points",
+          "region_tag": "Pan-India",
+          "source_name": "Inc42",
+          "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "$184.7M",
+            "stat_label": "Startup Funding • ₹1,535 Cr",
+            "headline": "Indian Startups Secure Strong Funding Week Led by Traya and Yu Foods",
+            "one_line_hook": "Homegrown new-age technology companies maintained steady deal flow with significant capital injections throughout the fourth week of December.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "45%",
+            "stat_label": "Clinical Trial Metric",
+            "headline": "Structured Exercise Drastically Cuts Irregular Heartbeats",
+            "one_line_hook": "Patients participating in a structured annual exercise regimen experienced significantly fewer abnormal heart rhythm episodes compared to standard care control groups.",
+            "region_tag": "Global",
+            "source_name": "ScienceDaily",
+            "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "Now Agentic AI Can Perform Complex Lab Research at Lower Costs",
+            "one_line_hook": "Researchers in Shanghai published findings on 'AutoDNA', an autonomous laboratory platform utilizing artificial intelligence agents to execute complex wet-lab experiments.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/education/now-agentic-ai-can-perform-complex-lab-research-and-maybe-cheaper-too/article71692756.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Why Bengaluru Captures Half of India's Artificial Intelligence Startup Funding",
+            "one_line_hook": "Data reveals that three of India's five largest AI funding rounds over the past nine months maintain deep headquarters or engineering ties to Bengaluru.",
+            "region_tag": "Bengaluru",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Freenet 1.0 Reaches Public Release Milestone",
+            "one_line_hook": "The decentralized censorship-resistant communication network has officially climbed to the top of Hacker News discussions with wide open-source adoption.",
+            "region_tag": "Global",
+            "source_name": "Hacker News",
+            "url": "https://freenet.org/about/news/freenet-1-0/"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-25",
       "generated_at": "2026-12-25T09:18:36Z",
