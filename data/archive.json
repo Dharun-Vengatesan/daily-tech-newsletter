@@ -1,6 +1,101 @@
 {
-  "updated_at": "2026-12-26T08:53:38Z",
+  "updated_at": "2026-12-27T09:09:16Z",
   "editions": [
+    {
+      "edition_date": "2026-12-27",
+      "generated_at": "2026-12-27T09:09:16Z",
+      "issue_title": "India Tech, Science & Hackathon Radar — Dec 27, 2026",
+      "intro_note": "Good morning! Today's India-first briefing distills 9 curated tech and science signals alongside 4 upcoming hackathons with verified links and deadlines.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "summary": "Frontier AI arrives in laptop-sized open models approximately 11 months later highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News. Teams building in Global can watch how this milestone shifts tooling, deployment economics, and ecosystem adoption.",
+          "why_it_matters": "Teams building in Global can watch how this milestone shifts tooling, deployment economics, and ecosystem adoption.",
+          "metric_badge": "1012 pts HN Engagement",
+          "region_tag": "Global",
+          "source_name": "Hacker News",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹1,53",
+            "stat_label": "Revenue Metric",
+            "headline": "Discounts on Apple products: Vijay Sales offers for premium iPhones and MacBooks; check no-cost EMI options and more",
+            "one_line_hook": "Vijay Sales is offering discounts of up to 10% on select iPhone 18 Pro and Pro Max models, with prices starting at ₹1,53,390 and a listed ₹12,000 bank offer.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/discounts-on-apple-products-vijay-sales-offers-for-premium-iphones-and-macbooks-check-no-cost-emi-options-and-more-11798356644328.html"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹3.6 Cr",
+            "stat_label": "INR Milestone",
+            "headline": "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report",
+            "one_line_hook": "Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of ₹3.6 Cr.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹25,768",
+            "stat_label": "INR Milestone",
+            "headline": "Meta’s €259 ( ₹25,768) smart glasses banned in the Netherlands: Why has a court called them a privacy risk?",
+            "one_line_hook": "A Dutch court has ordered Meta to stop selling its camera-equipped smart glasses in the Netherlands over fears of secret filming.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/metas-259-25-768-smart-glasses-banned-in-the-netherlands-why-has-a-court-called-them-a-privacy-risk-11798299117746.html"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "105 pts",
+            "stat_label": "Signal Score",
+            "headline": "Ola’s Financial Troubles Are Coming Full Circle",
+            "one_line_hook": "Ola’s Financial Troubles Are Coming Full Circle highlights active engineering and product momentum across Pan-India ecosystems, detailed in Inc42.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "Health Wrap Episode 65 looks back at 2026’s major health developments, advances and challenges",
+            "one_line_hook": "New research covered in The Hindu Sci-Tech examines Health Wrap Episode 65 looks back at 2026’s major health developments, advances and challenges and its implications across Pan-India scientific communities.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/health/health-wrap-episode-65-looks-back-at-2026s-major-health-developments-advances-and-challenges/article71861349.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Why extreme heat hits India’s women harder",
+            "one_line_hook": "New research covered in The Hindu Sci-Tech examines Why extreme heat hits India’s women harder and its implications across Pan-India scientific communities.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/health/extreme-heat-and-womens-health/article71830325.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "The invisible population: how India erases intersex persons",
+            "one_line_hook": "Delimitation converts population into political voice, reserved seats, and the distribution of public resources.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/health/the-invisible-population-how-india-erases-intersex-persons/article71807379.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Brazil swelters under intense Christmas Day heat wave",
+            "one_line_hook": "Residents of Brazil's major cities celebrated Christmas on Friday by visiting beaches and seeking to cool off amid a heat wave that has prompted authorities to issue public health warnings.",
+            "region_tag": "Global",
+            "source_name": "Phys.org",
+            "url": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-26",
       "generated_at": "2026-12-26T08:53:38Z",
