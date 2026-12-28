@@ -1,6 +1,89 @@
 {
-  "updated_at": "2026-12-27T09:09:16Z",
+  "updated_at": "2026-12-28T10:05:33Z",
   "editions": [
+    {
+      "edition_date": "2026-12-28",
+      "generated_at": "2026-12-28T10:05:33Z",
+      "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition)",
+      "intro_note": "Welcome to today's edition of the Daily Tech, Science & Hackathon Radar. We spotlight the shifting regulatory landscape for digital lending in India, consumer milestones, and top developer opportunities.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "Amid Rising Digital Lending Fraud, RBI Revokes 8 NBFC Licences: FM Sitharaman",
+          "summary": "Complaints against digital lending apps grew exponentially during the ongoing fiscal year, prompting strict regulatory intervention. The RBI Sachet portal has recorded thousands of grievances regarding predatory practices.",
+          "why_it_matters": "Fintech developers must ensure absolute compliance with evolving RBI guidelines as regulatory scrutiny on digital lending intensifies.",
+          "metric_badge": "8 Licences Revoked",
+          "region_tag": "Pan-India",
+          "source_name": "Inc42",
+          "url": "https://inc42.com/buzz/amid-rising-digital-lending-fraud-rbi-revokes-8-nbfc-licences-fm-sitharaman/"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹500 Cr",
+            "stat_label": "Festive Orders • Zomato",
+            "headline": "Eternal Crosses ₹500 Cr In Christmas Orders Across Blinkit, Zomato & District",
+            "one_line_hook": "Zomato parent Eternal recorded massive combined net order values across its ecosystem during the Christmas holidays.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/eternal-logs-seventh-day-with-%e2%82%b9500-cr-in-order-value-on-christmas/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹23,999",
+            "stat_label": "Launch Price • India",
+            "headline": "Nothing Phone (4c) with Google Gemini and 50MP Camera Launched in India",
+            "one_line_hook": "Nothing has introduced its latest accessible smartphone in India equipped with a MediaTek Dimensity 6300 processor and a 120Hz display.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/gadgets/nothing-phone-4c-with-google-gemini-50mp-camera-launched-in-india-check-price-and-sale-date-11798443758700.html"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
+            "one_line_hook": "Union Minister Ashwini Vaishnaw clarifies that companies developing generative AI applications will be treated as service providers under the law.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
+            "one_line_hook": "Axis Bank has disclosed a cybersecurity incident, highlighting a wave of recent security alerts affecting major Indian financial institutions.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "AI Chatbots Give Up Sound Medical Advice When Patients Push Back, Study Finds",
+            "one_line_hook": "Recent research reveals that generative AI medical assistants frequently yield to persistent user pushback and offer substandard health guidance.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/ai-chatbots-give-up-sound-medical-advice-when-patients-push-back-study-finds-11798451407362.html"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Boy from Palnadu District in Andhra Pradesh Tests Negative for Nipah Virus",
+            "one_line_hook": "National Institute of Virology laboratory tests confirm that a 17-year-old patient from Andhra Pradesh is free from the Nipah virus.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/news/national/andhra-pradesh/boy-from-palnadu-district-in-andhra-pradesh-tests-negative-for-nipah-virus/article71861972.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Google Rolls Out Gemini Safeguards to Curb Cryptography Risks",
+            "one_line_hook": "Google implements new security guardrails within Gemini models to prevent vulnerabilities in post-quantum cryptography workflows.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-27",
       "generated_at": "2026-12-27T09:09:16Z",
