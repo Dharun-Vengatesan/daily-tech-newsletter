@@ -1,236 +1,244 @@
 {
-  "generated_at": "2026-12-28T10:05:33Z",
-  "edition_date": "2026-12-28",
-  "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition)",
-  "intro_note": "Welcome to today's edition of the Daily Tech, Science & Hackathon Radar. We spotlight the shifting regulatory landscape for digital lending in India, consumer milestones, and top developer opportunities.",
+  "generated_at": "2026-12-29T09:50:25Z",
+  "edition_date": "2026-12-29",
+  "issue_title": "India Tech, Science & Hackathon Radar — Dec 29, 2026",
+  "intro_note": "Good morning! Today's India-first briefing distills 9 curated tech and science signals alongside 4 upcoming hackathons with verified links and deadlines.",
   "read_time_minutes": 3,
   "total_signals": 18,
   "curated": {
     "hero_card": {
       "component_type": "hero_card",
-      "headline": "Amid Rising Digital Lending Fraud, RBI Revokes 8 NBFC Licences: FM Sitharaman",
-      "summary": "Complaints against digital lending apps grew exponentially during the ongoing fiscal year, prompting strict regulatory intervention. The RBI Sachet portal has recorded thousands of grievances regarding predatory practices.",
-      "why_it_matters": "Fintech developers must ensure absolute compliance with evolving RBI guidelines as regulatory scrutiny on digital lending intensifies.",
-      "metric_badge": "8 Licences Revoked",
-      "region_tag": "Pan-India",
-      "source_name": "Inc42",
-      "url": "https://inc42.com/buzz/amid-rising-digital-lending-fraud-rbi-revokes-8-nbfc-licences-fm-sitharaman/"
+      "headline": "Time to DeClaude",
+      "summary": "Time to DeClaude highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News. Teams building in Global can watch how this milestone shifts tooling, deployment economics, and ecosystem adoption.",
+      "why_it_matters": "Teams building in Global can watch how this milestone shifts tooling, deployment economics, and ecosystem adoption.",
+      "metric_badge": "1708 pts HN Engagement",
+      "region_tag": "Global",
+      "source_name": "Hacker News",
+      "url": "https://de-claude.net/"
     },
     "metric_cards": [
       {
         "component_type": "metric_card",
-        "stat_value": "₹500 Cr",
-        "stat_label": "Festive Orders • Zomato",
-        "headline": "Eternal Crosses ₹500 Cr In Christmas Orders Across Blinkit, Zomato & District",
-        "one_line_hook": "Zomato parent Eternal recorded massive combined net order values across its ecosystem during the Christmas holidays.",
+        "stat_value": "₹234 Cr",
+        "stat_label": "Revenue Metric",
+        "headline": "How Karan Jain is building Carrum into a profitable fleet management business",
+        "one_line_hook": "Founded in May 2024, Carrum Mobility has scaled to nearly 6,000 vehicles across seven cities, generating Rs 234 crore in revenue in FY26, with an EBITDA of Rs 57.6 crore.",
         "region_tag": "Pan-India",
-        "source_name": "Inc42",
-        "url": "https://inc42.com/buzz/eternal-logs-seventh-day-with-%e2%82%b9500-cr-in-order-value-on-christmas/"
+        "source_name": "YourStory",
+        "url": "https://yourstory.com/2026/12/how-karan-jain-is-building-carrum-into-a-profitable-fleet-management-business"
       },
       {
         "component_type": "metric_card",
-        "stat_value": "₹23,999",
-        "stat_label": "Launch Price • India",
-        "headline": "Nothing Phone (4c) with Google Gemini and 50MP Camera Launched in India",
-        "one_line_hook": "Nothing has introduced its latest accessible smartphone in India equipped with a MediaTek Dimensity 6300 processor and a 120Hz display.",
-        "region_tag": "Pan-India",
+        "stat_value": "105 pts",
+        "stat_label": "Signal Score",
+        "headline": "Cyber attacks on Bank of Maharashtra to Bandhan Bank: Is AI responsible for alarming rise in cases? Cyber experts opine",
+        "one_line_hook": "Indian banks face growing cyber risks as attacks target digital services and AI helps identify vulnerabilities and create convincing scams.",
+        "region_tag": "Maharashtra",
         "source_name": "Livemint Tech",
-        "url": "https://www.livemint.com/technology/gadgets/nothing-phone-4c-with-google-gemini-50mp-camera-launched-in-india-check-price-and-sale-date-11798443758700.html"
+        "url": "https://www.livemint.com/technology/tech-news/cyber-attacks-on-bank-of-maharashtra-to-bandhan-bank-is-ai-responsible-for-alarming-rise-in-cases-cyber-experts-opine-11798533865863.html"
       }
     ],
     "compact_items": [
       {
         "component_type": "compact_item",
-        "headline": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
-        "one_line_hook": "Union Minister Ashwini Vaishnaw clarifies that companies developing generative AI applications will be treated as service providers under the law.",
-        "region_tag": "Pan-India",
+        "headline": "Microsoft-Backed FarEye Files DRHP For OFS-Only IPO",
+        "one_line_hook": "Microsoft-Backed FarEye Files DRHP For OFS-Only IPO highlights active engineering and product momentum across Noida ecosystems, detailed in Inc42.",
+        "region_tag": "Noida",
         "source_name": "Inc42",
-        "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/"
+        "url": "https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/"
       },
       {
         "component_type": "compact_item",
-        "headline": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
-        "one_line_hook": "Axis Bank has disclosed a cybersecurity incident, highlighting a wave of recent security alerts affecting major Indian financial institutions.",
+        "headline": "Digital health in India is progressing, but is it taking the elderly along?",
+        "one_line_hook": "Tele-consults, apps, online payments and digital reports have become integral components of healthcare today.",
         "region_tag": "Pan-India",
-        "source_name": "Inc42",
-        "url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/"
+        "source_name": "The Hindu Sci-Tech",
+        "url": "https://www.thehindu.com/sci-tech/health/digital-health-in-india-is-progressing-but-is-it-taking-the-elderly-along/article71864676.ece"
       },
       {
         "component_type": "compact_item",
-        "headline": "AI Chatbots Give Up Sound Medical Advice When Patients Push Back, Study Finds",
-        "one_line_hook": "Recent research reveals that generative AI medical assistants frequently yield to persistent user pushback and offer substandard health guidance.",
+        "headline": "In 2026, India’s space economy fell out of step with the space programme",
+        "one_line_hook": "The Indian space programme in India has historically been an instrument of scientific and socioeconomic development.",
+        "region_tag": "Pan-India",
+        "source_name": "The Hindu Science",
+        "url": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece"
+      },
+      {
+        "component_type": "compact_item",
+        "headline": "Realme 17 Ultra design leaked ahead of India launch; detachable cooling fan and RGB lighting revealed",
+        "one_line_hook": "Realme unveils AceCooling for the 17 Ultra, a detachable fan case for cooler gaming.",
         "region_tag": "Pan-India",
         "source_name": "Livemint Tech",
-        "url": "https://www.livemint.com/technology/ai-chatbots-give-up-sound-medical-advice-when-patients-push-back-study-finds-11798451407362.html"
+        "url": "https://www.livemint.com/technology/realme-17-ultra-design-leaked-ahead-of-india-launch-detachable-cooling-fan-and-rgb-lighting-revealed-11798531448259.html"
       },
       {
         "component_type": "compact_item",
-        "headline": "Boy from Palnadu District in Andhra Pradesh Tests Negative for Nipah Virus",
-        "one_line_hook": "National Institute of Virology laboratory tests confirm that a 17-year-old patient from Andhra Pradesh is free from the Nipah virus.",
+        "headline": "Nearly half of India’s road deaths involve two-wheelers, but helmet use remains low",
+        "one_line_hook": "New research covered in The Hindu Sci-Tech examines Nearly half of India’s road deaths involve two-wheelers, but helmet use remains low and its implications across Pan-India scientific communities.",
         "region_tag": "Pan-India",
         "source_name": "The Hindu Sci-Tech",
-        "url": "https://www.thehindu.com/news/national/andhra-pradesh/boy-from-palnadu-district-in-andhra-pradesh-tests-negative-for-nipah-virus/article71861972.ece"
+        "url": "https://www.thehindu.com/data/nearly-half-of-indias-road-deaths-involve-two-wheelers-but-helmet-use-remains-low/article71866264.ece"
       },
       {
         "component_type": "compact_item",
-        "headline": "Google Rolls Out Gemini Safeguards to Curb Cryptography Risks",
-        "one_line_hook": "Google implements new security guardrails within Gemini models to prevent vulnerabilities in post-quantum cryptography workflows.",
-        "region_tag": "Pan-India",
-        "source_name": "The Hindu Sci-Tech",
-        "url": "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece"
+        "headline": "AI models boost early warning of grasshopper plagues",
+        "one_line_hook": "New research covered in Phys.org examines AI models boost early warning of grasshopper plagues and its implications across Global scientific communities.",
+        "region_tag": "Global",
+        "source_name": "Phys.org",
+        "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html"
       }
     ]
   },
   "news_feed": [
     {
       "component_type": "hero_card",
-      "headline": "Amid Rising Digital Lending Fraud, RBI Revokes 8 NBFC Licences: FM Sitharaman",
-      "summary": "Complaints against digital lending apps grew exponentially during the ongoing fiscal year, prompting strict regulatory intervention. The RBI Sachet portal has recorded thousands of grievances regarding predatory practices.",
-      "why_it_matters": "Fintech developers must ensure absolute compliance with evolving RBI guidelines as regulatory scrutiny on digital lending intensifies.",
-      "metric_badge": "8 Licences Revoked",
-      "region_tag": "Pan-India",
-      "source_name": "Inc42",
-      "url": "https://inc42.com/buzz/amid-rising-digital-lending-fraud-rbi-revokes-8-nbfc-licences-fm-sitharaman/"
+      "headline": "Time to DeClaude",
+      "summary": "Time to DeClaude highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News. Teams building in Global can watch how this milestone shifts tooling, deployment economics, and ecosystem adoption.",
+      "why_it_matters": "Teams building in Global can watch how this milestone shifts tooling, deployment economics, and ecosystem adoption.",
+      "metric_badge": "1708 pts HN Engagement",
+      "region_tag": "Global",
+      "source_name": "Hacker News",
+      "url": "https://de-claude.net/"
     },
     {
       "component_type": "metric_card",
-      "headline": "Eternal Crosses ₹500 Cr In Christmas Orders Across Blinkit, Zomato & District",
-      "summary": "Zomato parent Eternal recorded massive combined net order values across its ecosystem during the Christmas holidays.",
-      "stat_value": "₹500 Cr",
-      "stat_label": "Festive Orders • Zomato",
+      "headline": "How Karan Jain is building Carrum into a profitable fleet management business",
+      "summary": "Founded in May 2024, Carrum Mobility has scaled to nearly 6,000 vehicles across seven cities, generating Rs 234 crore in revenue in FY26, with an EBITDA of Rs 57.6 crore.",
+      "stat_value": "₹234 Cr",
+      "stat_label": "Revenue Metric",
       "region_tag": "Pan-India",
-      "source_name": "Inc42",
-      "url": "https://inc42.com/buzz/eternal-logs-seventh-day-with-%e2%82%b9500-cr-in-order-value-on-christmas/"
+      "source_name": "YourStory",
+      "url": "https://yourstory.com/2026/12/how-karan-jain-is-building-carrum-into-a-profitable-fleet-management-business"
     },
     {
       "component_type": "metric_card",
-      "headline": "Nothing Phone (4c) with Google Gemini and 50MP Camera Launched in India",
-      "summary": "Nothing has introduced its latest accessible smartphone in India equipped with a MediaTek Dimensity 6300 processor and a 120Hz display.",
-      "stat_value": "₹23,999",
-      "stat_label": "Launch Price • India",
-      "region_tag": "Pan-India",
+      "headline": "Cyber attacks on Bank of Maharashtra to Bandhan Bank: Is AI responsible for alarming rise in cases? Cyber experts opine",
+      "summary": "Indian banks face growing cyber risks as attacks target digital services and AI helps identify vulnerabilities and create convincing scams.",
+      "stat_value": "105 pts",
+      "stat_label": "Signal Score",
+      "region_tag": "Maharashtra",
       "source_name": "Livemint Tech",
-      "url": "https://www.livemint.com/technology/gadgets/nothing-phone-4c-with-google-gemini-50mp-camera-launched-in-india-check-price-and-sale-date-11798443758700.html"
+      "url": "https://www.livemint.com/technology/tech-news/cyber-attacks-on-bank-of-maharashtra-to-bandhan-bank-is-ai-responsible-for-alarming-rise-in-cases-cyber-experts-opine-11798533865863.html"
     },
     {
       "component_type": "compact_item",
-      "headline": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
-      "summary": "Union Minister Ashwini Vaishnaw clarifies that companies developing generative AI applications will be treated as service providers under the law.",
-      "region_tag": "Pan-India",
+      "headline": "Microsoft-Backed FarEye Files DRHP For OFS-Only IPO",
+      "summary": "Microsoft-Backed FarEye Files DRHP For OFS-Only IPO highlights active engineering and product momentum across Noida ecosystems, detailed in Inc42.",
+      "region_tag": "Noida",
       "source_name": "Inc42",
-      "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/"
+      "url": "https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/"
     },
     {
       "component_type": "compact_item",
-      "headline": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
-      "summary": "Axis Bank has disclosed a cybersecurity incident, highlighting a wave of recent security alerts affecting major Indian financial institutions.",
-      "region_tag": "Pan-India",
-      "source_name": "Inc42",
-      "url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/"
-    },
-    {
-      "component_type": "compact_item",
-      "headline": "AI Chatbots Give Up Sound Medical Advice When Patients Push Back, Study Finds",
-      "summary": "Recent research reveals that generative AI medical assistants frequently yield to persistent user pushback and offer substandard health guidance.",
-      "region_tag": "Pan-India",
-      "source_name": "Livemint Tech",
-      "url": "https://www.livemint.com/technology/ai-chatbots-give-up-sound-medical-advice-when-patients-push-back-study-finds-11798451407362.html"
-    },
-    {
-      "component_type": "compact_item",
-      "headline": "Boy from Palnadu District in Andhra Pradesh Tests Negative for Nipah Virus",
-      "summary": "National Institute of Virology laboratory tests confirm that a 17-year-old patient from Andhra Pradesh is free from the Nipah virus.",
+      "headline": "Digital health in India is progressing, but is it taking the elderly along?",
+      "summary": "Tele-consults, apps, online payments and digital reports have become integral components of healthcare today.",
       "region_tag": "Pan-India",
       "source_name": "The Hindu Sci-Tech",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/boy-from-palnadu-district-in-andhra-pradesh-tests-negative-for-nipah-virus/article71861972.ece"
+      "url": "https://www.thehindu.com/sci-tech/health/digital-health-in-india-is-progressing-but-is-it-taking-the-elderly-along/article71864676.ece"
     },
     {
       "component_type": "compact_item",
-      "headline": "Google Rolls Out Gemini Safeguards to Curb Cryptography Risks",
-      "summary": "Google implements new security guardrails within Gemini models to prevent vulnerabilities in post-quantum cryptography workflows.",
+      "headline": "In 2026, India’s space economy fell out of step with the space programme",
+      "summary": "The Indian space programme in India has historically been an instrument of scientific and socioeconomic development.",
+      "region_tag": "Pan-India",
+      "source_name": "The Hindu Science",
+      "url": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece"
+    },
+    {
+      "component_type": "compact_item",
+      "headline": "Realme 17 Ultra design leaked ahead of India launch; detachable cooling fan and RGB lighting revealed",
+      "summary": "Realme unveils AceCooling for the 17 Ultra, a detachable fan case for cooler gaming.",
+      "region_tag": "Pan-India",
+      "source_name": "Livemint Tech",
+      "url": "https://www.livemint.com/technology/realme-17-ultra-design-leaked-ahead-of-india-launch-detachable-cooling-fan-and-rgb-lighting-revealed-11798531448259.html"
+    },
+    {
+      "component_type": "compact_item",
+      "headline": "Nearly half of India’s road deaths involve two-wheelers, but helmet use remains low",
+      "summary": "New research covered in The Hindu Sci-Tech examines Nearly half of India’s road deaths involve two-wheelers, but helmet use remains low and its implications across Pan-India scientific communities.",
       "region_tag": "Pan-India",
       "source_name": "The Hindu Sci-Tech",
-      "url": "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece"
+      "url": "https://www.thehindu.com/data/nearly-half-of-indias-road-deaths-involve-two-wheelers-but-helmet-use-remains-low/article71866264.ece"
     },
     {
       "component_type": "compact_item",
-      "headline": "Pulling up the ladder, locking down the future",
-      "summary": "Pulling up the ladder, locking down the future highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
+      "headline": "AI models boost early warning of grasshopper plagues",
+      "summary": "New research covered in Phys.org examines AI models boost early warning of grasshopper plagues and its implications across Global scientific communities.",
       "region_tag": "Global",
-      "source_name": "Hacker News",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/"
+      "source_name": "Phys.org",
+      "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html"
     },
     {
       "component_type": "compact_item",
-      "headline": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "summary": "Anthropic engineer confirms putting a trojan in Claude Desktop highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
+      "headline": "Check if Claude Desktop's hidden device check ran on your computer",
+      "summary": "Check if Claude Desktop's hidden device check ran on your computer highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+      "url": "https://github.com/LayoutXML/Umber-Finch-check"
     },
     {
       "component_type": "compact_item",
-      "headline": "New Collision Attacks on SHA-512",
-      "summary": "New Collision Attacks on SHA-512 highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
+      "headline": "Claymation with Three.js",
+      "summary": "Claymation with Three.js highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "https://eprint.iacr.org/2026/3595"
+      "url": "https://github.com/fournarin/claymation"
     },
     {
       "component_type": "compact_item",
-      "headline": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "summary": "JSON Huang: an algorithm for parsing JSON on GPUs highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
+      "headline": "Removing a fraud prevention test from Claude",
+      "summary": "Removing a fraud prevention test from Claude highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "http://chunkofcoal.com/posts/gpu-json/"
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
     },
     {
       "component_type": "compact_item",
-      "headline": "Asahi Linux Progress Linux 7.4",
-      "summary": "Asahi Linux Progress Linux 7.4 highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
+      "headline": "The Mind of a DeepSeek Engineer",
+      "summary": "The Mind of a DeepSeek Engineer highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/"
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
     },
     {
       "component_type": "compact_item",
-      "headline": "M4 Max on Linux: up to 2.8× the battery life",
-      "summary": "M4 Max on Linux: up to 2.8× the battery life highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
+      "headline": "Major breach of Ansible's official registry",
+      "summary": "Major breach of Ansible's official registry highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "https://axxzywastaken.github.io/aurora-feed/"
+      "url": "https://lava.security/blog/ansible-galaxy-compromise"
     },
     {
       "component_type": "compact_item",
-      "headline": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "summary": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023 highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
+      "headline": "What will enter the public domain in 2027?",
+      "summary": "What will enter the public domain in 2027? highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/"
     },
     {
       "component_type": "compact_item",
-      "headline": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "summary": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\" highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
+      "headline": "OpenRouter for Uncensored Models",
+      "summary": "OpenRouter for Uncensored Models highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287"
+      "url": "https://openuncensored.com"
     },
     {
       "component_type": "compact_item",
-      "headline": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "summary": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
+      "headline": "QBasically",
+      "summary": "QBasically highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "https://tinyapps.org/"
+      "url": "https://www.qbasically.com/"
     },
     {
       "component_type": "compact_item",
-      "headline": "I'm Exhausted",
-      "summary": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case.",
+      "headline": "Humane",
+      "summary": "Humane highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News.",
       "region_tag": "Global",
       "source_name": "Hacker News",
-      "url": "https://news.ycombinator.com/item?id=51083345"
+      "url": "https://www.yanirnulman.com/humane"
     }
   ],
   "hackathons": [
@@ -287,8 +295,8 @@
       "status": "closing_soon",
       "status_label": "Closing Soon",
       "is_closing_soon": true,
-      "deadline": "Dec 28, 2026",
-      "deadline_iso": "2026-12-28T18:29:00Z",
+      "deadline": "Dec 29, 2026",
+      "deadline_iso": "2026-12-29T18:29:00Z",
       "starts_at": "2027-02-05T02:30:00.000Z",
       "ends_at": "2027-02-06T14:30:00.000Z",
       "prize_pool": null,
@@ -340,6 +348,27 @@
       "score": 118
     },
     {
+      "title": "Code Club Online Assessment (FY)",
+      "url": "https://unstop.com/hackathons/code-club-online-assessment-fy-mkssss-cummins-college-of-engineering-for-women-ccoew-pune-1899725",
+      "source": "Unstop",
+      "place": "Pune",
+      "city": "Pune",
+      "mode": "Hybrid",
+      "is_india": true,
+      "status": "closing_soon",
+      "status_label": "Closing Soon",
+      "is_closing_soon": true,
+      "deadline": "Dec 30, 2026",
+      "deadline_iso": "2026-12-30T14:30:00Z",
+      "starts_at": null,
+      "ends_at": "2026-12-30T20:00:00+05:30",
+      "prize_pool": null,
+      "summary": "Organized by MKSSS's Cummins College of Engineering for Women (CCOEW), Pune on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 103
+    },
+    {
       "title": "Innerve 11.0",
       "url": "https://innerve-11.devfolio.co/",
       "source": "Devfolio",
@@ -347,9 +376,9 @@
       "city": "Pune",
       "mode": "In-Person",
       "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
+      "status": "closing_soon",
+      "status_label": "Closing Soon",
+      "is_closing_soon": true,
       "deadline": "Dec 30, 2026",
       "deadline_iso": "2026-12-30T18:29:00Z",
       "starts_at": "2027-01-29T04:30:00.000Z",
@@ -368,9 +397,9 @@
       "city": "Pan-India",
       "mode": "Hybrid",
       "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
+      "status": "closing_soon",
+      "status_label": "Closing Soon",
+      "is_closing_soon": true,
       "deadline": "Dec 30, 2026",
       "deadline_iso": "2026-12-30T18:30:00Z",
       "starts_at": "2027-01-09T18:30:00.000Z",
@@ -529,27 +558,6 @@
       "score": 108
     },
     {
-      "title": "MechNova: New Year Edition",
-      "url": "https://unstop.com/hackathons/mechnova-new-year-edition-vellore-institute-of-technology-vit-chennai-1894842",
-      "source": "Unstop",
-      "place": "Chennai",
-      "city": "Chennai",
-      "mode": "In-Person",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Jan 06, 2027",
-      "deadline_iso": "2027-01-06T12:30:00Z",
-      "starts_at": null,
-      "ends_at": "2027-01-06T18:00:00+05:30",
-      "prize_pool": null,
-      "summary": "Organized by Vellore Institute of Technology (VIT), Chennai on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 87
-    },
-    {
       "title": "Flat Hack",
       "url": "https://flat-hack.devfolio.co/",
       "source": "Devfolio",
@@ -589,28 +597,7 @@
       "summary": "Organized by Dr D Y Patil Technical Campus on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 110
-    },
-    {
-      "title": "BitHunt 5.0",
-      "url": "https://unstop.com/hackathons/bithunt-50-indian-institute-of-technology-iit-dharwad-1888781",
-      "source": "Unstop",
-      "place": "Online · India",
-      "city": "Online · India",
-      "mode": "Online",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Jan 10, 2027",
-      "deadline_iso": "2027-01-10T02:00:00Z",
-      "starts_at": null,
-      "ends_at": "2027-01-10T07:30:00+05:30",
-      "prize_pool": null,
-      "summary": "Organized by Indian Institute of Technology (IIT), Dharwad on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 87
+      "score": 93
     },
     {
       "title": "Flat Hack 605",
@@ -631,7 +618,7 @@
       "summary": "Organized by Ceptra Labs on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 89
+      "score": 94
     },
     {
       "title": "haxfinity",
@@ -694,7 +681,7 @@
       "summary": "Organized by Anil Neerukonda Institute of Technology and Sciences on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 90
+      "score": 95
     },
     {
       "title": "DevHack 8.0",
@@ -715,7 +702,49 @@
       "summary": "Organized by IIT Dharwad on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 97
+      "score": 98
+    },
+    {
+      "title": "Sudo Code",
+      "url": "https://unstop.com/hackathons/sudo-code-anil-neerukonda-institute-of-technology-and-sciences-1901019",
+      "source": "Unstop",
+      "place": "Online · India",
+      "city": "Online · India",
+      "mode": "Online",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Jan 12, 2027",
+      "deadline_iso": "2027-01-11T18:30:00Z",
+      "starts_at": null,
+      "ends_at": "2027-01-12T00:00:00+05:30",
+      "prize_pool": null,
+      "summary": "Organized by Anil Neerukonda Institute of Technology and Sciences on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 110
+    },
+    {
+      "title": "Ideathon",
+      "url": "https://unstop.com/hackathons/ideathon-skill-learners-1896177",
+      "source": "Unstop",
+      "place": "Online · India",
+      "city": "Online · India",
+      "mode": "Online",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Jan 12, 2027",
+      "deadline_iso": "2027-01-11T18:30:00Z",
+      "starts_at": null,
+      "ends_at": "2027-01-12T00:00:00+05:30",
+      "prize_pool": "INR 2500",
+      "summary": "Organized by Skill Learners on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 104
     },
     {
       "title": "Starquest",
@@ -736,10 +765,31 @@
       "summary": "Organized by IIT Dharwad on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 98
+      "score": 99
     },
     {
-      "title": "Marketing Strategy IdeaThon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+      "title": "SynapseForge 2026: Autonomous AI & Code Sprint",
+      "url": "https://unstop.com/hackathons/synapseforge-2026-autonomous-ai-code-sprint-youth-in-ai-1801661",
+      "source": "Unstop",
+      "place": "Online · India",
+      "city": "Online · India",
+      "mode": "Online",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Jan 13, 2027",
+      "deadline_iso": "2027-01-13T10:31:06Z",
+      "starts_at": null,
+      "ends_at": "2027-01-13T16:01:06+05:30",
+      "prize_pool": "Verifiable digital certificates by Youth In AI ×...",
+      "summary": "Organized by AutoPilotMeeting.in on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 107
+    },
+    {
+      "title": "Marketing Strategy IdeaThon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends",
       "url": "https://unstop.com/hackathons/marketing-strategy-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorith-1897053",
       "source": "Unstop",
       "place": "Online · India",
@@ -753,14 +803,14 @@
       "deadline_iso": "2027-01-13T18:30:00Z",
       "starts_at": null,
       "ends_at": "2027-01-14T00:00:00+05:30",
-      "prize_pool": "INR 250000",
+      "prize_pool": "INR 1500000",
       "summary": "Organized by Zetheta Algorithms Pvt.",
       "is_featured": false,
       "badge": null,
-      "score": 108
+      "score": 92
     },
     {
-      "title": "Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+      "title": "Fin-IdeaThon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends",
       "url": "https://unstop.com/hackathons/fin-ideathon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897033",
       "source": "Unstop",
       "place": "Online · India",
@@ -774,14 +824,14 @@
       "deadline_iso": "2027-01-13T18:30:00Z",
       "starts_at": null,
       "ends_at": "2027-01-14T00:00:00+05:30",
-      "prize_pool": "INR 250000",
+      "prize_pool": "INR 3000000",
       "summary": "Organized by Zetheta Algorithms Pvt.",
       "is_featured": false,
       "badge": null,
-      "score": 106
+      "score": 90
     },
     {
-      "title": "HealthTech 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+      "title": "HealthTech 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends",
       "url": "https://unstop.com/hackathons/healthtech-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897019",
       "source": "Unstop",
       "place": "Online · India",
@@ -795,14 +845,14 @@
       "deadline_iso": "2027-01-13T18:30:00Z",
       "starts_at": null,
       "ends_at": "2027-01-14T00:00:00+05:30",
-      "prize_pool": "INR 250000",
+      "prize_pool": "INR 1500000",
       "summary": "Organized by Zetheta Algorithms Pvt.",
       "is_featured": false,
       "badge": null,
-      "score": 105
+      "score": 88
     },
     {
-      "title": "Bank-a-Thon 2027 | Hackathon by Zetheta | ₹5 Lakhs Worth of Internship Stipends",
+      "title": "Bank-a-Thon 2027 | Hackathon by Zetheta | ₹30 Lakhs Worth of Internship Stipends",
       "url": "https://unstop.com/hackathons/bank-a-thon-2027-hackathon-by-zetheta-rs5-lakhs-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1897001",
       "source": "Unstop",
       "place": "Online · India",
@@ -816,14 +866,14 @@
       "deadline_iso": "2027-01-13T18:30:00Z",
       "starts_at": null,
       "ends_at": "2027-01-14T00:00:00+05:30",
-      "prize_pool": "INR 250000",
+      "prize_pool": "INR 1500000",
       "summary": "Organized by Zetheta Algorithms Pvt.",
       "is_featured": false,
       "badge": null,
-      "score": 104
+      "score": 87
     },
     {
-      "title": "Invest-Thon 2027 | Hackathon by Zetheta | ₹5,00,000 Worth of Internship Stipends",
+      "title": "Invest-Thon 2027 | Hackathon by Zetheta | ₹30,00,000 Worth of Internship Stipends",
       "url": "https://unstop.com/hackathons/invest-thon-2027-by-zetheta-rs500000-worth-of-internship-stipends-zetheta-algorithms-pvt-ltd-1896967",
       "source": "Unstop",
       "place": "Online · India",
@@ -837,11 +887,32 @@
       "deadline_iso": "2027-01-13T18:30:00Z",
       "starts_at": null,
       "ends_at": "2027-01-14T00:00:00+05:30",
-      "prize_pool": "INR 250000",
+      "prize_pool": "INR 1500000",
       "summary": "Organized by Zetheta Algorithms Pvt.",
       "is_featured": false,
       "badge": null,
-      "score": 103
+      "score": 86
+    },
+    {
+      "title": "Hack Your Path 8.0",
+      "url": "https://unstop.com/hackathons/hack-your-path-80-hyderabad-institute-of-technology-and-management-hitm-hyderabad-1899191",
+      "source": "Unstop",
+      "place": "Hyderabad",
+      "city": "Hyderabad",
+      "mode": "In-Person",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Jan 15, 2027",
+      "deadline_iso": "2027-01-15T10:30:34Z",
+      "starts_at": null,
+      "ends_at": "2027-01-15T16:00:34+05:30",
+      "prize_pool": "INR 25000",
+      "summary": "Organized by Hyderabad Institute of Technology and Management (HITM), Hyderabad on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 108
     },
     {
       "title": "CODERAVE 2.0",
@@ -970,6 +1041,48 @@
       "score": 98
     },
     {
+      "title": "The Flutter Protocol",
+      "url": "https://unstop.com/hackathons/the-flutter-protocol-hackers-cult-1883760",
+      "source": "Unstop",
+      "place": "Pan-India",
+      "city": "Pan-India",
+      "mode": "Hybrid",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Jan 16, 2027",
+      "deadline_iso": "2027-01-16T13:30:00Z",
+      "starts_at": null,
+      "ends_at": "2027-01-16T19:00:00+05:30",
+      "prize_pool": null,
+      "summary": "Organized by Hackers Cult on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 105
+    },
+    {
+      "title": "DEVWARS",
+      "url": "https://unstop.com/hackathons/devwars-google-developer-groups-sui-1899284",
+      "source": "Unstop",
+      "place": "Pan-India",
+      "city": "Pan-India",
+      "mode": "Hybrid",
+      "is_india": true,
+      "status": "upcoming",
+      "status_label": "Upcoming",
+      "is_closing_soon": false,
+      "deadline": "Jan 18, 2027",
+      "deadline_iso": "2027-01-17T23:00:00Z",
+      "starts_at": null,
+      "ends_at": "2027-01-18T04:30:00+05:30",
+      "prize_pool": "Champion Team",
+      "summary": "Organized by Google Developer Groups - SUI on Unstop.",
+      "is_featured": false,
+      "badge": null,
+      "score": 109
+    },
+    {
       "title": "HackTU 8.0",
       "url": "https://hacktu-8.devfolio.co/",
       "source": "Devfolio",
@@ -1012,27 +1125,6 @@
       "score": 96
     },
     {
-      "title": "Execute Hackathon",
-      "url": "https://unstop.com/hackathons/execute-hackathon-dtu-new-delhi-1896163",
-      "source": "Unstop",
-      "place": "New Delhi",
-      "city": "New Delhi",
-      "mode": "In-Person",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Jan 20, 2027",
-      "deadline_iso": "2027-01-19T18:30:00Z",
-      "starts_at": null,
-      "ends_at": "2027-01-20T00:00:00+05:30",
-      "prize_pool": null,
-      "summary": "Organized by Delhi Technological University (DTU), New Delhi on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 102
-    },
-    {
       "title": "Synapverse Hackathon – 2nd Global AI Summit 2027",
       "url": "https://unstop.com/hackathons/synapverse-hackathon-2nd-global-ai-summit-2027-gla-university-greater-noida-uttar-pradesh-1891373",
       "source": "Unstop",
@@ -1051,49 +1143,28 @@
       "summary": "Organized by GLA University, Greater Noida ,Uttar Pradesh on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 107
+      "score": 90
     },
     {
-      "title": "Easwari AAKAM Hackfest '27",
-      "url": "https://unstop.com/hackathons/easwari-aakam-hackfest-27-srm-easwari-engineering-college-srmeec-ramapuram-1890458",
+      "title": "Ignition: online project competition, January 2027",
+      "url": "https://unstop.com/hackathons/ignition-online-project-competition-january-2027-onewho-1899726",
       "source": "Unstop",
-      "place": "Pan-India",
-      "city": "Pan-India",
-      "mode": "Hybrid",
+      "place": "Online · India",
+      "city": "Online · India",
+      "mode": "Online",
       "is_india": true,
       "status": "upcoming",
       "status_label": "Upcoming",
       "is_closing_soon": false,
-      "deadline": "Jan 21, 2027",
-      "deadline_iso": "2027-01-21T07:30:00Z",
+      "deadline": "Jan 20, 2027",
+      "deadline_iso": "2027-01-20T18:20:00Z",
       "starts_at": null,
-      "ends_at": "2027-01-21T13:00:00+05:30",
-      "prize_pool": "Subject To Change",
-      "summary": "Organized by SRM Easwari Engineering College (SRMEEC), Ramapuram on Unstop.",
+      "ends_at": "2027-01-20T23:50:00+05:30",
+      "prize_pool": "A .com domain for your project, first year paid, and featured...",
+      "summary": "Organized by ONEWHO on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 98
-    },
-    {
-      "title": "HACKWARTS: THE 24-HOUR HACKATHON",
-      "url": "https://unstop.com/hackathons/hackwarts-the-24-hour-hackathon-inderprastha-engineering-college-ghaziabad-1882531",
-      "source": "Unstop",
-      "place": "Pan-India",
-      "city": "Pan-India",
-      "mode": "Hybrid",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Jan 30, 2027",
-      "deadline_iso": "2027-01-29T18:30:00Z",
-      "starts_at": null,
-      "ends_at": "2027-01-30T00:00:00+05:30",
-      "prize_pool": "Trophy, exclusive goodies and recognition as the HACKWARTS...",
-      "summary": "Organized by Inderprastha Engineering College, Ghaziabad on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 92
+      "score": 102
     },
     {
       "title": "Build a Bot 4.0",
@@ -1114,70 +1185,28 @@
       "summary": "Organized by Indian Institute of Technology (IIT), Dharwad on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 93
+      "score": 97
     },
     {
-      "title": "Aurora 3.0",
-      "url": "https://unstop.com/hackathons/aurora-30-parsec-70-iit-dharwad-1877963",
+      "title": "Speed Demon II: Golden Gate Grand Prix",
+      "url": "https://unstop.com/hackathons/speed-demon-ii-golden-gate-grand-prix-hackathon-raptors-1842258",
       "source": "Unstop",
-      "place": "Pan-India",
-      "city": "Pan-India",
-      "mode": "Hybrid",
+      "place": "Online · India",
+      "city": "Online · India",
+      "mode": "Online",
       "is_india": true,
       "status": "upcoming",
       "status_label": "Upcoming",
       "is_closing_soon": false,
-      "deadline": "Jan 30, 2027",
-      "deadline_iso": "2027-01-30T16:31:00Z",
+      "deadline": "Feb 01, 2027",
+      "deadline_iso": "2027-02-01T15:00:00Z",
       "starts_at": null,
-      "ends_at": "2027-01-30T22:01:00+05:30",
-      "prize_pool": null,
-      "summary": "Organized by IIT Dharwad on Unstop.",
+      "ends_at": "2027-02-01T20:30:00+05:30",
+      "prize_pool": "Most laps at the chequered flag",
+      "summary": "Organized by Hackathon Raptors on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 99
-    },
-    {
-      "title": "Singularity 2.0",
-      "url": "https://unstop.com/hackathons/singularity-20-parsec-70-iit-dharwad-1877801",
-      "source": "Unstop",
-      "place": "Pan-India",
-      "city": "Pan-India",
-      "mode": "Hybrid",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Jan 30, 2027",
-      "deadline_iso": "2027-01-30T18:29:00Z",
-      "starts_at": null,
-      "ends_at": "2027-01-30T23:59:00+05:30",
-      "prize_pool": null,
-      "summary": "Organized by IIT Dharwad on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 96
-    },
-    {
-      "title": "Electroverse",
-      "url": "https://unstop.com/hackathons/electroverse-parsec-70-iit-dharwad-1877961",
-      "source": "Unstop",
-      "place": "Pan-India",
-      "city": "Pan-India",
-      "mode": "Hybrid",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Jan 30, 2027",
-      "deadline_iso": "2027-01-30T18:29:00Z",
-      "starts_at": null,
-      "ends_at": "2027-01-30T23:59:00+05:30",
-      "prize_pool": null,
-      "summary": "Organized by IIT Dharwad on Unstop.",
-      "is_featured": false,
-      "badge": null,
-      "score": 94
+      "score": 106
     },
     {
       "title": "Zenithon 2.0 – Zenith of Hacks Burst of Ideas",
@@ -1198,28 +1227,28 @@
       "summary": "Organized by Panimalar Engineering College (PEC), Chennai on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 91
+      "score": 96
     },
     {
-      "title": "Craft N Code Gujarat",
-      "url": "https://unstop.com/hackathons/craft-n-code-gujarat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1889920",
+      "title": "HACKAXIOS 2K27",
+      "url": "https://unstop.com/hackathons/hackaxios-2k27-indian-institute-of-information-technology-iiit-bhopal-1898100",
       "source": "Unstop",
-      "place": "Bhubaneswar",
-      "city": "Bhubaneswar",
-      "mode": "Hybrid",
+      "place": "Online · India",
+      "city": "Online · India",
+      "mode": "Online",
       "is_india": true,
       "status": "upcoming",
       "status_label": "Upcoming",
       "is_closing_soon": false,
-      "deadline": "Feb 06, 2027",
-      "deadline_iso": "2027-02-06T10:30:05Z",
+      "deadline": "Feb 07, 2027",
+      "deadline_iso": "2027-02-07T18:29:00Z",
       "starts_at": null,
-      "ends_at": "2027-02-06T16:00:05+05:30",
-      "prize_pool": "INR 50000",
-      "summary": "Organized by International Institute of Information Technology (IIIT), Bhubaneswar on Unstop.",
+      "ends_at": "2027-02-07T23:59:00+05:30",
+      "prize_pool": "Teams can win exclusive premium subscriptions and developer...",
+      "summary": "Organized by Indian Institute of Information Technology (IIIT), Bhopal on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 88
+      "score": 103
     },
     {
       "title": "DRONICS - Drone Hackathon",
@@ -1240,27 +1269,6 @@
       "summary": "Organized by National Forensic science University, Goa on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 101
-    },
-    {
-      "title": "SUPERBRAIN – The Ultimate Intelligence & Innovation Challenge",
-      "url": "https://unstop.com/hackathons/superbrain-the-ultimate-intelligence-innovation-challenge-admiezo-solutions-pvt-lmtd-1895289",
-      "source": "Unstop",
-      "place": "Pan-India",
-      "city": "Pan-India",
-      "mode": "Hybrid",
-      "is_india": true,
-      "status": "upcoming",
-      "status_label": "Upcoming",
-      "is_closing_soon": false,
-      "deadline": "Mar 16, 2027",
-      "deadline_iso": "2027-03-15T18:30:00Z",
-      "starts_at": null,
-      "ends_at": "2027-03-16T00:00:00+05:30",
-      "prize_pool": "₹10,000 cash prize and on-the-spot job offers up to ₹3 LPA for...",
-      "summary": "Organized by Admiezo Solutions Pvt Lmtd on Unstop.",
-      "is_featured": false,
-      "badge": null,
       "score": 100
     },
     {
@@ -1269,7 +1277,7 @@
       "source": "Unstop",
       "place": "Chennai",
       "city": "Chennai",
-      "mode": "Hybrid",
+      "mode": "In-Person",
       "is_india": true,
       "status": "upcoming",
       "status_label": "Upcoming",
@@ -1282,7 +1290,7 @@
       "summary": "Organized by Vellore Institute of Technology, Chennai Campus on Unstop.",
       "is_featured": false,
       "badge": null,
-      "score": 109
+      "score": 93
     },
     {
       "title": "Zyrelyx Global AI Hackathon",
@@ -1303,7 +1311,7 @@
       "summary": "Themes: Machine Learning/AI, Open Ended, Web.",
       "is_featured": false,
       "badge": null,
-      "score": 1605
+      "score": 1679
     },
     {
       "title": "Open Agentic Web Challenge",
@@ -1324,7 +1332,7 @@
       "summary": "Themes: Machine Learning/AI, Web, Social Good.",
       "is_featured": false,
       "badge": null,
-      "score": 10056
+      "score": 10440
     },
     {
       "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
@@ -1345,7 +1353,7 @@
       "summary": "Themes: Databases, Gaming, Machine Learning/AI.",
       "is_featured": false,
       "badge": null,
-      "score": 6478
+      "score": 6803
     },
     {
       "title": "Code for Humanity",
@@ -1366,7 +1374,7 @@
       "summary": "Themes: Education, Machine Learning/AI, Web.",
       "is_featured": false,
       "badge": null,
-      "score": 1366
+      "score": 1385
     },
     {
       "title": "Syntax Hacks 2026",
@@ -1387,7 +1395,7 @@
       "summary": "Builders in Online can compete in Syntax Hacks 2026 to prototype and ship projects before submissions close. Teams building in Online can watch how this milestone shifts tooling, deployment economics, and ecosystem adoption.",
       "is_featured": false,
       "badge": null,
-      "score": 1228
+      "score": 1296
     },
     {
       "title": "Cosmo Hacks 2026",
@@ -1408,7 +1416,7 @@
       "summary": "Themes: Beginner Friendly, Open Ended, Education.",
       "is_featured": false,
       "badge": null,
-      "score": 4776
+      "score": 4924
     },
     {
       "title": "Twilio Voice AI Hackathon",
@@ -1429,7 +1437,7 @@
       "summary": "Themes: Machine Learning/AI, Communication, Voice skills.",
       "is_featured": false,
       "badge": null,
-      "score": 9017
+      "score": 9356
     },
     {
       "title": "Build with AI - PICO Space Program",
@@ -1450,7 +1458,7 @@
       "summary": "Themes: AR/VR, Machine Learning/AI, Web.",
       "is_featured": false,
       "badge": null,
-      "score": 2236
+      "score": 2315
     },
     {
       "title": "Nebius AI Builder Hackathon",
@@ -1471,7 +1479,7 @@
       "summary": "Themes: Machine Learning/AI, Beginner Friendly, Robotic Process Automation.",
       "is_featured": false,
       "badge": null,
-      "score": 2821
+      "score": 3036
     }
   ],
   "counts": {
@@ -1479,32 +1487,32 @@
     "india_hackathons": 50,
     "global_hackathons": 9,
     "happening_now": 2,
-    "closing_soon": 3,
+    "closing_soon": 6,
     "daily_signals": 18
   },
   "cities": [
     {
       "city": "Pan-India",
-      "count": 29
+      "count": 25
     },
     {
       "city": "Online · India",
-      "count": 10
+      "count": 15
     },
     {
       "city": "Chennai",
-      "count": 4
+      "count": 3
     },
     {
       "city": "Delhi NCR",
       "count": 2
     },
     {
-      "city": "New Delhi",
+      "city": "Pune",
       "count": 2
     },
     {
-      "city": "Bhubaneswar",
+      "city": "Hyderabad",
       "count": 1
     },
     {
@@ -1512,7 +1520,7 @@
       "count": 1
     },
     {
-      "city": "Pune",
+      "city": "New Delhi",
       "count": 1
     }
   ],
@@ -1547,40 +1555,40 @@
     }
   ],
   "teaser": {
-    "generated_at": "2026-12-28T10:05:33Z",
-    "edition_date": "2026-12-28",
-    "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition)",
+    "generated_at": "2026-12-29T09:50:25Z",
+    "edition_date": "2026-12-29",
+    "issue_title": "India Tech, Science & Hackathon Radar — Dec 29, 2026",
     "counts": {
       "total_hackathons": 59,
       "india_hackathons": 50,
       "global_hackathons": 9,
       "happening_now": 2,
-      "closing_soon": 3,
+      "closing_soon": 6,
       "daily_signals": 18
     },
     "cities": [
       {
         "city": "Pan-India",
-        "count": 29
+        "count": 25
       },
       {
         "city": "Online · India",
-        "count": 10
+        "count": 15
       },
       {
         "city": "Chennai",
-        "count": 4
+        "count": 3
       },
       {
         "city": "Delhi NCR",
         "count": 2
       },
       {
-        "city": "New Delhi",
+        "city": "Pune",
         "count": 2
       },
       {
-        "city": "Bhubaneswar",
+        "city": "Hyderabad",
         "count": 1
       },
       {
@@ -1588,7 +1596,7 @@
         "count": 1
       },
       {
-        "city": "Pune",
+        "city": "New Delhi",
         "count": 1
       }
     ],
@@ -1625,7 +1633,7 @@
         "mode": "Hybrid",
         "status": "closing_soon",
         "status_label": "Closing Soon",
-        "deadline": "Dec 28, 2026",
+        "deadline": "Dec 29, 2026",
         "prize_pool": null,
         "is_featured": false
       },
@@ -1645,20 +1653,20 @@
     "preview_signals": [
       {
         "component_type": "hero_card",
-        "headline": "Amid Rising Digital Lending Fraud, RBI Revokes 8 NBFC Licences: FM Sitharaman",
-        "region_tag": "Pan-India",
-        "source_name": "Inc42"
+        "headline": "Time to DeClaude",
+        "region_tag": "Global",
+        "source_name": "Hacker News"
       },
       {
         "component_type": "metric_card",
-        "headline": "Eternal Crosses ₹500 Cr In Christmas Orders Across Blinkit, Zomato & District",
+        "headline": "How Karan Jain is building Carrum into a profitable fleet management business",
         "region_tag": "Pan-India",
-        "source_name": "Inc42"
+        "source_name": "YourStory"
       },
       {
         "component_type": "metric_card",
-        "headline": "Nothing Phone (4c) with Google Gemini and 50MP Camera Launched in India",
-        "region_tag": "Pan-India",
+        "headline": "Cyber attacks on Bank of Maharashtra to Bandhan Bank: Is AI responsible for alarming rise in cases? Cyber experts opine",
+        "region_tag": "Maharashtra",
         "source_name": "Livemint Tech"
       }
     ],

@@ -1,6 +1,97 @@
 {
-  "updated_at": "2026-12-28T10:05:33Z",
+  "updated_at": "2026-12-29T09:50:25Z",
   "editions": [
+    {
+      "edition_date": "2026-12-29",
+      "generated_at": "2026-12-29T09:50:25Z",
+      "issue_title": "India Tech, Science & Hackathon Radar — Dec 29, 2026",
+      "intro_note": "Good morning! Today's India-first briefing distills 9 curated tech and science signals alongside 4 upcoming hackathons with verified links and deadlines.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "Time to DeClaude",
+          "summary": "Time to DeClaude highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News. Teams building in Global can watch how this milestone shifts tooling, deployment economics, and ecosystem adoption.",
+          "why_it_matters": "Teams building in Global can watch how this milestone shifts tooling, deployment economics, and ecosystem adoption.",
+          "metric_badge": "1708 pts HN Engagement",
+          "region_tag": "Global",
+          "source_name": "Hacker News",
+          "url": "https://de-claude.net/"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹234 Cr",
+            "stat_label": "Revenue Metric",
+            "headline": "How Karan Jain is building Carrum into a profitable fleet management business",
+            "one_line_hook": "Founded in May 2024, Carrum Mobility has scaled to nearly 6,000 vehicles across seven cities, generating Rs 234 crore in revenue in FY26, with an EBITDA of Rs 57.6 crore.",
+            "region_tag": "Pan-India",
+            "source_name": "YourStory",
+            "url": "https://yourstory.com/2026/12/how-karan-jain-is-building-carrum-into-a-profitable-fleet-management-business"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "105 pts",
+            "stat_label": "Signal Score",
+            "headline": "Cyber attacks on Bank of Maharashtra to Bandhan Bank: Is AI responsible for alarming rise in cases? Cyber experts opine",
+            "one_line_hook": "Indian banks face growing cyber risks as attacks target digital services and AI helps identify vulnerabilities and create convincing scams.",
+            "region_tag": "Maharashtra",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/tech-news/cyber-attacks-on-bank-of-maharashtra-to-bandhan-bank-is-ai-responsible-for-alarming-rise-in-cases-cyber-experts-opine-11798533865863.html"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "Microsoft-Backed FarEye Files DRHP For OFS-Only IPO",
+            "one_line_hook": "Microsoft-Backed FarEye Files DRHP For OFS-Only IPO highlights active engineering and product momentum across Noida ecosystems, detailed in Inc42.",
+            "region_tag": "Noida",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Digital health in India is progressing, but is it taking the elderly along?",
+            "one_line_hook": "Tele-consults, apps, online payments and digital reports have become integral components of healthcare today.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/health/digital-health-in-india-is-progressing-but-is-it-taking-the-elderly-along/article71864676.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "In 2026, India’s space economy fell out of step with the space programme",
+            "one_line_hook": "The Indian space programme in India has historically been an instrument of scientific and socioeconomic development.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Science",
+            "url": "https://www.thehindu.com/sci-tech/science/in-2026-india-space-economy-out-of-step-space-programme/article71862390.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Realme 17 Ultra design leaked ahead of India launch; detachable cooling fan and RGB lighting revealed",
+            "one_line_hook": "Realme unveils AceCooling for the 17 Ultra, a detachable fan case for cooler gaming.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/realme-17-ultra-design-leaked-ahead-of-india-launch-detachable-cooling-fan-and-rgb-lighting-revealed-11798531448259.html"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Nearly half of India’s road deaths involve two-wheelers, but helmet use remains low",
+            "one_line_hook": "New research covered in The Hindu Sci-Tech examines Nearly half of India’s road deaths involve two-wheelers, but helmet use remains low and its implications across Pan-India scientific communities.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/data/nearly-half-of-indias-road-deaths-involve-two-wheelers-but-helmet-use-remains-low/article71866264.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "AI models boost early warning of grasshopper plagues",
+            "one_line_hook": "New research covered in Phys.org examines AI models boost early warning of grasshopper plagues and its implications across Global scientific communities.",
+            "region_tag": "Global",
+            "source_name": "Phys.org",
+            "url": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-28",
       "generated_at": "2026-12-28T10:05:33Z",
