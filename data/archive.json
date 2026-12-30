@@ -1,6 +1,97 @@
 {
-  "updated_at": "2026-12-29T09:50:25Z",
+  "updated_at": "2026-12-30T09:40:52Z",
   "editions": [
+    {
+      "edition_date": "2026-12-30",
+      "generated_at": "2026-12-30T09:40:52Z",
+      "issue_title": "India Tech, Science & Hackathon Radar — Dec 30, 2026",
+      "intro_note": "Good morning! Today's India-first briefing distills 9 curated tech and science signals alongside 4 upcoming hackathons with verified links and deadlines.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "Unauthorized exfiltration from a testing environment",
+          "summary": "Unauthorized exfiltration from a testing environment highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News. Teams building in Global can watch how this milestone shifts tooling, deployment economics, and ecosystem adoption.",
+          "why_it_matters": "Teams building in Global can watch how this milestone shifts tooling, deployment economics, and ecosystem adoption.",
+          "metric_badge": "1659 pts HN Engagement",
+          "region_tag": "Global",
+          "source_name": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹85 Cr",
+            "stat_label": "INR Milestone",
+            "headline": "Honasa To Buy Additional 26% In Fang Oral For ₹85 Cr, Gain Majority Control",
+            "one_line_hook": "Honasa To Buy Additional 26% In Fang Oral For ₹85 Cr, Gain Majority Control highlights active engineering and product momentum across Pan-India ecosystems, detailed in Inc42.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/honasa-to-buy-additional-26-in-fang-oral-for-%e2%82%b985-cr-gain-majority-control/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹1,650 Cr",
+            "stat_label": "Revenue Metric",
+            "headline": "Can Battery Smart’s ₹1,650 Cr IPO Clear The Path To Profits?",
+            "one_line_hook": "Battery swapping company Battery Smart has built a business around letting commercial EV drivers use batteries without buying them.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/can-battery-smarts-%e2%82%b91650-cr-ipo-clear-the-path-to-profits/"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "India clears Starlink, Jio and OneWeb for satellite internet services, but spectrum approval is still pending",
+            "one_line_hook": "The Indian government has granted satellite communication licences to Starlink, Reliance Jio and OneWeb, clearing a major regulatory hurdle for satellite broadband services.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/tech-news/india-clears-starlink-jio-and-oneweb-for-satellite-internet-services-but-spectrum-approval-is-still-pending-11798621232895.html"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "The five shifts that will define the future of learning in 2027",
+            "one_line_hook": "As AI reshapes how children learn, schools must look beyond technology and rote memorisation.",
+            "region_tag": "Pan-India",
+            "source_name": "YourStory",
+            "url": "https://yourstory.com/2026/12/the-five-shifts-that-will-define-the-future-of-learning-in-2027"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Global coastal cities could face multiple climate extremes together by 2100: Study",
+            "one_line_hook": "New research covered in The Hindu Sci-Tech examines Global coastal cities could face multiple climate extremes together by 2100: Study and its implications across Pan-India scientific communities.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/energy-and-environment/global-coastal-cities-could-face-multiple-climate-extremes-together-by-2100-study/article71872048.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Understanding hypoventilation syndrome and how to check for it",
+            "one_line_hook": "Some infants have normal lungs but during sleep, the automatic drive from the brain to the respiratory muscles is inadequate to sustain breathing.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/health/understanding-hypoventilation-syndrome-and-how-to-check-for-it/article71855822.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Jio Financial Services reports cyber incident at payments bank unit",
+            "one_line_hook": "New research covered in The Hindu Sci-Tech examines Jio Financial Services reports cyber incident at payments bank unit and its implications across Pan-India scientific communities.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/technology/jio-financial-services-reports-cyber-incident-at-payments-bank-unit/article71871925.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Astronomers just doubled the number of known transiting exocomet systems",
+            "one_line_hook": "Comets are relatively small things in the grand scheme of the cosmos.",
+            "region_tag": "Global",
+            "source_name": "Phys.org",
+            "url": "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-29",
       "generated_at": "2026-12-29T09:50:25Z",
