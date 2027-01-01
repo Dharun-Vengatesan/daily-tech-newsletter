@@ -1,6 +1,101 @@
 {
-  "updated_at": "2026-12-31T09:42:15Z",
+  "updated_at": "2027-01-01T09:59:31Z",
   "editions": [
+    {
+      "edition_date": "2027-01-01",
+      "generated_at": "2027-01-01T09:59:31Z",
+      "issue_title": "Daily Tech, Science & Hackathon Radar (India Edition) - Jan 01, 2027",
+      "intro_note": "Welcome to the India Edition of your daily tech and science radar. Today we cover massive milestones in UPI transactions, ISRO's latest data sharing initiatives, new messaging app regulations, and active hackathons across the country.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "UPI Transactions Hit Record High of Rs 32.4 Lakh Crore in December 2026",
+          "summary": "India's unified payments interface achieved an unprecedented milestone by crossing Rs 32.4 lakh crore in transaction value during December 2026. On a year-on-year basis, transaction volume expanded by 20 percent while overall transaction value grew by 16 percent.",
+          "why_it_matters": "Demonstrates relentless scaling of indigenous digital public infrastructure, solidifying India's position as the global leader in real-time digital payments.",
+          "metric_badge": "₹32.4 Lakh Cr Record",
+          "region_tag": "Pan-India",
+          "source_name": "YourStory",
+          "url": "https://yourstory.com/2027/01/upi-transactions-hit-record-high-of-rs-324-lakh-cr-in-december-2026"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "-60%",
+            "stat_label": "SaaS Funding Slump",
+            "headline": "Indian SaaS Funding Slumps to $520 Mn in 2026",
+            "one_line_hook": "Indian SaaS startups experienced a challenging year with total funding declining 60 percent year-on-year to $520 million.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "₹5,820 Cr",
+            "stat_label": "Spinny FY26 Revenue",
+            "headline": "Spinny Reports 25 Percent Growth in Operating Revenue",
+            "one_line_hook": "Valuedrive Technologies reported its consolidated operating revenue surging to ₹5,820.5 crore for the fiscal year 2026.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/spinnys-revenue-jumps-25-yoy-to-%e2%82%b95820-cr-in-fy26/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "60%",
+            "stat_label": "XPoSat Open Time",
+            "headline": "ISRO Invites Proposals to Study XPoSat Mission Data",
+            "one_line_hook": "The Indian Space Research Organisation has allocated 60 percent of total observing time for domestic researchers and academic institutions.",
+            "region_tag": "ISRO · Sriharikota",
+            "source_name": "The Hindu Science",
+            "url": "https://www.thehindu.com/sci-tech/science/isro-invites-proposals-to-study-data-from-xposat-mission/article71879459.ece"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "$11.1 Bn",
+            "stat_label": "Four-Year Funding High",
+            "headline": "India Startup Funding Rises 8 Percent in 2026",
+            "one_line_hook": "Overall Indian startup funding reached a four-year high of $11.1 billion in 2026, recovering from previous market contractions.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/from-3one4-to-antler-who-backed-the-most-startups-in-2026/"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "New WhatsApp and Telegram SIM-Binding Rules Take Effect",
+            "one_line_hook": "India's mandatory SIM-binding regulations for messaging apps officially went live on January 1, 2027, to curb online scams.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/will-your-whatsapp-and-telegram-stop-working-starting-today-check-new-sim-binding-rules-from-january-1-2027-11798784507337.html"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Indian Railways Launches Door-to-Door Rail Parcel Service in Eight Cities",
+            "one_line_hook": "Customers can now book online pickups, rail transit, and door-to-door delivery starting January 15 through the new railway service.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/rail-parcel-app-how-to-book-online-as-indian-railways-rolls-out-door-to-door-service-in-8-cities-from-jan-15-features-11798724591339.html"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "ICICI Bank Restores iMobile and Digital Banking Services",
+            "one_line_hook": "ICICI Bank successfully resolved an internal technical outage that temporarily disrupted mobile banking logins and digital transactions.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/tech-news/icici-bank-outage-resolved-imobile-app-and-digital-banking-services-fully-restored-after-december-31-disruption-11798787043744.html"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "New Open-Access Database Maps Tick-Borne Diseases in India",
+            "one_line_hook": "Scientists at IMSc Chennai and ICMR-NIVCR launched an open-access platform tracking 72 species and 53 pathogens to close surveillance gaps.",
+            "region_tag": "Chennai",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/health/database-created-to-address-gaps-in-tick-borne-disease-surveillance-in-india/article71862927.ece"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2026-12-31",
       "generated_at": "2026-12-31T09:42:15Z",
