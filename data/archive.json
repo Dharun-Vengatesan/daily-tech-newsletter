@@ -1,6 +1,97 @@
 {
-  "updated_at": "2027-01-01T09:59:31Z",
+  "updated_at": "2027-01-02T09:27:20Z",
   "editions": [
+    {
+      "edition_date": "2027-01-02",
+      "generated_at": "2027-01-02T09:27:20Z",
+      "issue_title": "India Tech, Science & Hackathon Radar — Jan 02, 2027",
+      "intro_note": "Good morning! Today's India-first briefing distills 9 curated tech and science signals alongside 4 upcoming hackathons with verified links and deadlines.",
+      "curated": {
+        "hero_card": {
+          "component_type": "hero_card",
+          "headline": "TRELLIS.3",
+          "summary": "TRELLIS.3 highlights active engineering and product momentum across Global ecosystems, detailed in Hacker News. Teams building in Global can watch how this milestone shifts tooling, deployment economics, and ecosystem adoption.",
+          "why_it_matters": "Teams building in Global can watch how this milestone shifts tooling, deployment economics, and ecosystem adoption.",
+          "metric_badge": "796 pts HN Engagement",
+          "region_tag": "Global",
+          "source_name": "Hacker News",
+          "url": "https://microsoft.github.io/TRELLIS.3/"
+        },
+        "metric_cards": [
+          {
+            "component_type": "metric_card",
+            "stat_value": "$91",
+            "stat_label": "Funding Raised",
+            "headline": "Edtech’s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn",
+            "one_line_hook": "Edtech’s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn highlights active engineering and product momentum across Pan-India ecosystems, detailed in Inc42.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn/"
+          },
+          {
+            "component_type": "metric_card",
+            "stat_value": "$12.1",
+            "stat_label": "Funding Raised",
+            "headline": "From UNMANND To Drivers4Me — Indian Startups Raised About $12.1 Mn This Week",
+            "one_line_hook": "From UNMANND To Drivers4Me — Indian Startups Raised About $12.1 Mn This Week highlights active engineering and product momentum across Pan-India ecosystems, detailed in Inc42.",
+            "region_tag": "Pan-India",
+            "source_name": "Inc42",
+            "url": "https://inc42.com/buzz/from-unmannd-to-drivers4me-indian-startups-raised-about-12-1-mn-this-week/"
+          }
+        ],
+        "compact_items": [
+          {
+            "component_type": "compact_item",
+            "headline": "From Xiaomi 18 Pro to Redmi’s special edition Note 17: Here’s a list of smartphones expected to launch next week",
+            "one_line_hook": "The first week of January will see several smartphone launches in India across price segments.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/tech-news/from-xiaomi-18-pro-to-redmi-s-special-edition-note-17-here-s-a-list-of-smartphones-expected-to-launch-next-week-11798879833258.html"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "The mental health cost of opaque campus inquiries",
+            "one_line_hook": "New research covered in The Hindu Sci-Tech examines The mental health cost of opaque campus inquiries and its implications across Pan-India scientific communities.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/sci-tech/health/the-mental-health-cost-of-opaque-campus-inquiries/article71871842.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Will Trump’s bunker buster bombs punch through Iran’s Pickaxe Mountain?",
+            "one_line_hook": "faces a complex challenge at Iran’s Pickaxe Mountain, where powerful bunker buster bombs face hardy geological formations.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Science",
+            "url": "https://www.thehindu.com/sci-tech/science/trump-bunker-buster-bombs-punch-through-iran-pickaxe-mountain-centrifuges/article71256189.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "We would have 10 solutions ready if Twitter pulls out of India: Union IT Minister",
+            "one_line_hook": "We would have 10 solutions ready if Twitter pulls out of India: Union IT Minister highlights active engineering and product momentum across Pan-India ecosystems, detailed in Livemint Tech.",
+            "region_tag": "Pan-India",
+            "source_name": "Livemint Tech",
+            "url": "https://www.livemint.com/technology/we-would-have-10-solutions-ready-if-twitter-pulls-out-of-india-union-it-minister-11798870872718.html"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "What are the mitigation plans for drought-hit States? | Explained",
+            "one_line_hook": "New research covered in The Hindu Sci-Tech examines What are the mitigation plans for drought-hit States? | Explained and its implications across Pan-India scientific communities.",
+            "region_tag": "Pan-India",
+            "source_name": "The Hindu Sci-Tech",
+            "url": "https://www.thehindu.com/news/national/what-are-the-mitigation-plans-for-drought-hit-states-explained/article71882667.ece"
+          },
+          {
+            "component_type": "compact_item",
+            "headline": "Common bacteria can mess with the timing of biological clocks, new study finds",
+            "one_line_hook": "New research at the University of California, Santa Cruz, reveals that—along with light, darkness and time of day—common bacteria can control our biological clocks.",
+            "region_tag": "Global",
+            "source_name": "Phys.org",
+            "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+          }
+        ]
+      },
+      "total_signals": 18
+    },
     {
       "edition_date": "2027-01-01",
       "generated_at": "2027-01-01T09:59:31Z",
